@@ -1,5 +1,7 @@
 # How many giant sea animals are still undescribed? Scoring the 1998 forecast, 30 years on
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25134223.svg)](https://doi.org/10.5281/zenodo.25134223)
+
 Status: **candidate result, failed-validation.** Controls C0 (coverage of the published upper bound) and C3 (fidelity to Paxton's record) failed, and the method failed its own 1995 hindcast (C2), so the frozen rule withholds a headline new forecast. One blind AI referee round: ACCEPT_WITH_EDITS, nothing fatal. Those edits are applied here.
 
 ![Description curve](figures/fig1_description_curve.png)
