@@ -1,0 +1,17 @@
+valid_name,year,include,maxlen_cm,ltype,set_b,taxgrp,kind,source,reason
+Fontitrygon colarensis,2004,1,261.0,TL,True,elasmobranchs,new,"Santos & Charvet-Almeida 2007 (female 261 cm TL; male holotype 207 cm TL); orig. Santos, Gomes & Charvet-Almeida 2004",TL mostly tail; passes I3 as reported TL
+Rhynchobatus palpebratus,2008,1,262.0,TL,False,elasmobranchs,new,FishBase citing Last et al. 2016 Rays of the World; orig. Compagno & Last 2008,secondary size source
+Glyphis garricki,2008,1,251.0,TL,True,elasmobranchs,new,"Fishes of Australia (~251 cm TL); orig. Compagno, White & Last 2008",marginal; estuarine/marine
+Rhynchobatus springeri,2010,1,215.0,TL,True,elasmobranchs,new,FishBase citing original Compagno & Last 2010,marginal
+Ginglymostoma unami,2015,1,208.0,TL,True,elasmobranchs,new,Shark-References: type specimens to 2080 mm TL; orig. Del Moral-Flores et al. 2015,marginal; split from G. cirratum
+Rhynchorhina mauritaniensis,2016,1,224.0,TL,True,elasmobranchs,new,FishBase citing original Seret & Naylor 2016 (holotype 204 cm TL),
+Mola tecta,2017,1,242.0,TL,True,bony_fish,new,Nyegaard et al. 2017 Zool J Linn Soc doi:10.1093/zoolinnean/zlx040 (specimens 50-242 cm TL),
+Mobula yarae,2025,1,248.0,WD,True,elasmobranchs,new,Bucair & Marshall 2025 Environ Biol Fishes 108:1801 doi:10.1007/s10641-025-01727-2 (holotype 248 cm DW),lag sweep: not in FishBase v25.04
+Coelorinchus shcherbachevi,1997,0,46.0,TL,False,bony_fish,new,Fishes of Australia (46+ cm TL),FishBase 460 cm is a 10x error
+Bythaelurus tenuicephalus,2015,0,29.1,TL,True,elasmobranchs,new,Shark-References 291 mm TL,FishBase 300 cm is a 10x error
+Ateleopus edentatus,2016,0,44.0,SL,True,bony_fish,new,Original paper holotype 440 mm SL,FishBase mm entered as cm
+Maculabatis astra,2008,1,180.0,TL,True,elasmobranchs,new,Fishes of Australia (>=180 cm TL; 80-92 cm DW),FishBase 180 'WD' is TL; <=200
+Rhynchobatus mononoke,2020,1,200.0,TL,True,elasmobranchs,new,FishBase citing original (200 cm TL),not strictly >200
+Urogymnus acanthobothrium,2016,1,161.0,WD,True,elasmobranchs,new,Original: 161 cm DW / 174 cm disc length,no TL > 200 published
+Evoxymetopon macrophthalmus,2006,1,162.0,SL,True,bony_fish,new,FishBase citing original (162 cm SL; one specimen),SL x1.2 = 194 < 200; TL unconfirmed
+Dipturus mennii,2001,1,167.0,TL,False,elasmobranchs,new,FishBase citing Rays of the World,<=200

@@ -1,0 +1,234 @@
+{
+ "sets": {
+  "SET_A": {
+   "N": 319,
+   "N_le1828": 125,
+   "N_1829_1995": 178,
+   "N_1951_1995": 22,
+   "N_1996_2026": 16,
+   "D": 86
+  },
+  "SET_B": {
+   "N": 204,
+   "N_le1828": 85,
+   "N_1829_1995": 105,
+   "N_1951_1995": 14,
+   "N_1996_2026": 14,
+   "D": 27
+  },
+  "S1_cut150": {
+   "N": 553,
+   "N_1996_2026": 21,
+   "N_1829_1995": 335
+  },
+  "S1_cut300": {
+   "N": 147,
+   "N_1996_2026": 5,
+   "N_1829_1995": 73
+  },
+  "S3_x1.2": {
+   "N": 336,
+   "N_1996_2026": 16,
+   "N_1829_1995": 191
+  },
+  "S6_drop2024_26": {
+   "N": 317,
+   "N_1996_2026": 14,
+   "N_1829_1995": 178
+  },
+  "S5_mammals": {
+   "N": 105,
+   "N_1996_2026": 7,
+   "N_1829_1995": 54
+  },
+  "S5_elasmobranchs": {
+   "N": 118,
+   "N_1996_2026": 8,
+   "N_1829_1995": 70
+  },
+  "S5_bony_fish": {
+   "N": 88,
+   "N_1996_2026": 1,
+   "N_1829_1995": 50
+  },
+  "S4_resurrections": {
+   "N": 319,
+   "N_1996_2026": 20,
+   "N_1829_1995": 174
+  }
+ },
+ "scoring_set": "SET_B",
+ "C3_fidelity": {
+  "N_1829_1995": 105,
+  "m_hat_1995": 24.143451278345545,
+  "PASS": false
+ },
+ "V1_published": {
+  "P-SS": {
+   "E": 3.402971614458921,
+   "q": 0.3396650378343383,
+   "PI": [
+    1.0,
+    6.0
+   ],
+   "N_obs": 14,
+   "verdict": "ABOVE"
+  },
+  "P-PAX": {
+   "E": 5.849056603773585,
+   "PI": [
+    2.0,
+    11.0
+   ],
+   "N_obs": 14,
+   "verdict": "ABOVE"
+  }
+ },
+ "V2_totals": {
+  "N_obs": 14,
+  "SS_upper16_exceeded": false,
+  "PAX_ceiling47_exceeded": false
+ },
+ "V3_method": {
+  "SET_A|C1|M1": {
+   "obs": 22,
+   "E": 7.246313827194575,
+   "PI": [
+    2.0,
+    16.0
+   ],
+   "verdict": "FAIL",
+   "direction": "ABOVE"
+  },
+  "SET_A|C1|M2": {
+   "obs": 22,
+   "E": 15.401920010239053,
+   "PI": [
+    18.0,
+    82.0
+   ],
+   "verdict": "PASS",
+   "direction": "CONSISTENT",
+   "posthoc_D6_PI": [
+    8.0,
+    24.0
+   ],
+   "posthoc_D6_direction": "CONSISTENT",
+   "frozen_PI_contains_own_E": false
+  },
+  "SET_A|C2|M1": {
+   "obs": 16,
+   "E": 8.432877667154264,
+   "PI": [
+    2.0,
+    14.0
+   ],
+   "verdict": "FAIL",
+   "direction": "ABOVE"
+  },
+  "SET_A|C2|M2": {
+   "obs": 16,
+   "E": 7.701312131938522,
+   "PI": [
+    10.975000000000001,
+    48.0
+   ],
+   "verdict": "PASS",
+   "direction": "CONSISTENT",
+   "posthoc_D6_PI": [
+    3.0,
+    14.0
+   ],
+   "posthoc_D6_direction": "ABOVE",
+   "frozen_PI_contains_own_E": false
+  },
+  "SET_B|C1|M1": {
+   "obs": 14,
+   "E": 5.566246501041698,
+   "PI": [
+    1.0,
+    14.0
+   ],
+   "verdict": "PASS",
+   "direction": "CONSISTENT"
+  },
+  "SET_B|C1|M2": {
+   "obs": 14,
+   "E": 10.692498124102087,
+   "PI": [
+    10.0,
+    47.0
+   ],
+   "verdict": "PASS",
+   "direction": "CONSISTENT",
+   "posthoc_D6_PI": [
+    5.0,
+    18.0
+   ],
+   "posthoc_D6_direction": "CONSISTENT",
+   "frozen_PI_contains_own_E": true
+  },
+  "SET_B|C2|M1": {
+   "obs": 14,
+   "E": 5.237386355623448,
+   "PI": [
+    1.0,
+    10.0
+   ],
+   "verdict": "FAIL",
+   "direction": "ABOVE"
+  },
+  "SET_B|C2|M2": {
+   "obs": 14,
+   "E": 5.610144827395928,
+   "PI": [
+    6.0,
+    29.0
+   ],
+   "verdict": "PASS",
+   "direction": "CONSISTENT",
+   "posthoc_D6_PI": [
+    2.0,
+    11.0
+   ],
+   "posthoc_D6_direction": "ABOVE",
+   "frozen_PI_contains_own_E": false
+  }
+ }
+}
+{
+ "headline_model": null,
+ "label": "the method failed its own hindcast",
+ "M1": {
+  "n": 119,
+  "theta": 115.54090316057693,
+  "beta": 9.999952257384444e-11,
+  "m_hat": 69.09229887491786,
+  "m_u": 88,
+  "P0": 0.6326681140684844,
+  "E_future": 6.016031615501683,
+  "PI": [
+   1.0,
+   11.0
+  ],
+  "m_boot_PI": [
+   5.45316163506574,
+   112.0915178758842
+  ],
+  "boot_mean": 5.2555
+ },
+ "M2": {
+  "a": 162.03946862410848,
+  "b": 87.19340691591809,
+  "remaining": 49.54102367572101,
+  "E_future": 4.715297584470406,
+  "PI": [
+   6.0,
+   28.0
+  ],
+  "remaining_PI": [
+   118.92650038720576,
+   7478914.891286363
+  ]
+ }
+}

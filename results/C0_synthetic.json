@@ -1,0 +1,10 @@
+{
+ "true_left_mean": 10.012,
+ "n_mean": 116.988,
+ "median_mhat": 8.693557936433878,
+ "mean_mhat": 14.357526472642219,
+ "coverage_upper": 0.736,
+ "PASS": false,
+ "published_P169": 0.921237341152649,
+ "published_mhat_n117": 10.003101994986443
+}

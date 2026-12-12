@@ -1,0 +1,579 @@
+valid_name,year,authority,aphia,group_class,order,maxlen_cm,ltype,db_names,src,MaxLengthRef,DemersPelag,set_b,excl,major_cm_s3,in_200,in_150,in_300,in_s3,ok,taxgrp
+Acanthocybium solandri,1832,"(Cuvier, 1832)",127014,Teleostei,Scombriformes,250.0,TL,Acanthocybium solandri,fb,30573.0,pelagic-oceanic,True,,250.0,True,True,False,True,True,bony_fish
+Achoerodus gouldii,1843,"(Richardson, 1843)",279497,Teleostei,Labriformes,175.0,TL,Achoerodus gouldii,fb,9563.0,reef-associated,False,,175.0,False,True,False,False,True,bony_fish
+Acipenser dauricus,1775,"Georgi, 1775",299284,Chondrostei,Acipenseriformes,560.0,TL,Huso dauricus,fb,40142.0,demersal,False,,560.0,True,True,True,True,True,bony_fish
+Acipenser gueldenstaedtii,1833,"Brandt & Ratzeburg, 1833",126275,Chondrostei,Acipenseriformes,236.0,TL,Acipenser gueldenstaedtii,fb,59043.0,demersal,False,,236.0,True,True,False,True,True,bony_fish
+Acipenser huso,1758,"Linnaeus, 1758",299295,Chondrostei,Acipenseriformes,800.0,TL,Huso huso,fb,59043.0,pelagic-neritic,True,,800.0,True,True,True,True,True,bony_fish
+Acipenser medirostris,1854,"Ayres, 1854",271695,Chondrostei,Acipenseriformes,270.0,TL,Acipenser medirostris,fb,96339.0,demersal,False,,270.0,True,True,False,True,True,bony_fish
+Acipenser naccarii,1836,"Bonaparte, 1836",126276,Chondrostei,Acipenseriformes,200.0,TL,Acipenser naccarii,fb,3397.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Acipenser nudiventris,1828,"Lovetsky, 1828",126277,Chondrostei,Acipenseriformes,211.0,TL,Acipenser nudiventris,fb,98365.0,demersal,False,,211.0,True,True,False,True,True,bony_fish
+Acipenser oxyrinchus,1815,"Mitchill, 1815",151802,Chondrostei,Acipenseriformes,430.0,TL,Acipenser oxyrinchus,fb,26938.0,demersal,False,,430.0,True,True,True,True,True,bony_fish
+Acipenser persicus,1897,"Borodin, 1897",238344,Chondrostei,Acipenseriformes,255.0,TL,Acipenser persicus,fb,98365.0,demersal,False,I2 not marine in WoRMS,255.0,True,True,False,True,False,bony_fish
+Acipenser schrenckii,1869,"Brandt, 1869",271698,Chondrostei,Acipenseriformes,300.0,TL,Acipenser schrenckii,fb,40142.0,demersal,False,,300.0,True,True,False,True,True,bony_fish
+Acipenser sinensis,1835,"Gray, 1835",271699,Chondrostei,Acipenseriformes,346.0,TL,Acipenser sinensis,fb,52325.0,demersal,False,,346.0,True,True,True,True,True,bony_fish
+Acipenser stellatus,1771,"Pallas, 1771",126278,Chondrostei,Acipenseriformes,250.0,TL,Acipenser stellatus,fb,98365.0,demersal,False,,250.0,True,True,False,True,True,bony_fish
+Acipenser sturio,1758,"Linnaeus, 1758",126279,Chondrostei,Acipenseriformes,600.0,TL,Acipenser sturio,fb,59043.0,demersal,False,,600.0,True,True,True,True,True,bony_fish
+Acipenser transmontanus,1836,"Richardson, 1836",238345,Chondrostei,Acipenseriformes,610.0,TL,Acipenser transmontanus,fb,1998.0,demersal,False,,610.0,True,True,True,True,True,bony_fish
+Aetobatus laticeps,1865,"Gill, 1865",712980,Elasmobranchii,Myliobatiformes,230.0,WD,Aetobatus laticeps,fb,114953.0,benthopelagic,True,,230.0,True,True,False,True,True,elasmobranchs
+Aetobatus narinari,1790,"(Euphrasen, 1790)",217426,Elasmobranchii,Myliobatiformes,230.0,WD,Aetobatus narinari,fb,114953.0,benthopelagic,True,,230.0,True,True,False,True,True,elasmobranchs
+Aetobatus ocellatus,1823,"(Kuhl, 1823)",278243,Elasmobranchii,Myliobatiformes,300.0,WD,Aetobatus ocellatus,fb,114953.0,benthopelagic,True,,300.0,True,True,False,True,True,elasmobranchs
+Aetomylaeus bovinus,1817,"(Geoffroy Saint-Hilaire, 1817)",871951,Elasmobranchii,Myliobatiformes,222.0,WD,Aetomylaeus bovinus,fb,85836.0,benthopelagic,True,,222.0,True,True,False,True,True,elasmobranchs
+Aetomylaeus maculatus,1834,"(Gray, 1834)",217428,Elasmobranchii,Myliobatiformes,200.0,WD,Aetomylaeus maculatus,fb,30573.0,reef-associated,False,,200.0,False,True,False,False,True,elasmobranchs
+Aetomylaeus vespertilio,1852,"(Bleeker, 1852)",217427,Elasmobranchii,Myliobatiformes,240.0,WD,Aetomylaeus vespertilio,fb,58048.0,benthopelagic,True,,240.0,True,True,False,True,True,elasmobranchs
+Agrostichthys parkeri,1904,"(Benham, 1904)",279523,Teleostei,Lampriformes,300.0,TL,Agrostichthys parkeri,fb,4171.0,pelagic-oceanic,True,,300.0,True,True,False,True,True,bony_fish
+Aipysurus laevis,1804,"Lacépède, 1804",344638,Reptilia/other,Squamata,200.0,TL,Aipysurus laevis,slb,2357.0,reef-associated,True,,200.0,False,True,False,False,True,reptiles
+Alepisaurus ferox,1833,"Lowe, 1833",126333,Teleostei,Aulopiformes,215.0,TL,Alepisaurus ferox,fb,7251.0,bathypelagic,True,,215.0,True,True,False,True,True,bony_fish
+Alopias pelagicus,1935,"Nakamura, 1935",220019,Elasmobranchii,Lamniformes,428.0,TL,Alopias pelagicus,fb,106604.0,pelagic-oceanic,True,,428.0,True,True,True,True,True,elasmobranchs
+Alopias superciliosus,1841,"Lowe, 1841",105835,Elasmobranchii,Lamniformes,488.0,TL,Alopias superciliosus,fb,40637.0,pelagic-oceanic,True,,488.0,True,True,True,True,True,elasmobranchs
+Alopias vulpinus,1788,"(Bonnaterre, 1788)",105836,Elasmobranchii,Lamniformes,573.2999877929688,TL,Alopias vulpinus,fb,106604.0,pelagic-oceanic,True,,573.2999877929688,True,True,True,True,True,elasmobranchs
+Anarhichas denticulatus,1845,"Krøyer, 1845",126757,Teleostei,Perciformes,180.0,TL,Anarhichas denticulatus,fb,7251.0,benthopelagic,True,,180.0,False,True,False,False,True,bony_fish
+Anarhichas minor,1772,"Olafsen, 1772",126759,Teleostei,Perciformes,180.0,TL,Anarhichas minor,fb,7251.0,demersal,False,,180.0,False,True,False,False,True,bony_fish
+Anarrhichthys ocellatus,1855,"Ayres, 1855",279605,Teleostei,Perciformes,240.0,TL,Anarrhichthys ocellatus,fb,4925.0,demersal,False,,240.0,True,True,False,True,True,bony_fish
+Anguilla bengalensis,1831,"(Gray, 1831)",217456,Teleostei,Anguilliformes,200.0,TL,Anguilla bengalensis,fb,85009.0,benthopelagic,True,,200.0,False,True,False,False,True,bony_fish
+Anguilla dieffenbachii,1842,"Gray, 1842",271703,Teleostei,Anguilliformes,185.0,TL,Anguilla dieffenbachii,fb,44724.0,demersal,False,,185.0,False,True,False,False,True,bony_fish
+Anguilla labiata,1852,"(Peters, 1852)",299369,Teleostei,Anguilliformes,175.0,TL,Anguilla labiata,fb,48660.0,demersal,False,,175.0,False,True,False,False,True,bony_fish
+Anguilla marmorata,1824,"Quoy & Gaimard, 1824",217457,Teleostei,Anguilliformes,200.0,TL,Anguilla marmorata,fb,57749.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Anguilla megastoma,1856,"Kaup, 1856",271707,Teleostei,Anguilliformes,165.0,SL,Anguilla megastoma,fb,9828.0,demersal,False,,198.0,False,True,False,False,True,bony_fish
+Anguilla reinhardtii,1867,"Steindachner, 1867",271711,Teleostei,Anguilliformes,165.0,TL,Anguilla reinhardtii,fb,82796.0,demersal,False,,165.0,False,True,False,False,True,bony_fish
+Anguilla rostrata,1817,"(Lesueur, 1817)",158562,Teleostei,Anguilliformes,152.0,TL,Anguilla rostrata,fb,26938.0,demersal,False,,152.0,False,True,False,False,True,bony_fish
+Anoxypristis cuspidata,1794,"(Latham, 1794)",217374,Elasmobranchii,Rhinopristiformes,470.0,TL,Anoxypristis cuspidata,fb,9859.0,benthopelagic,True,,470.0,True,True,True,True,True,elasmobranchs
+Aphanopus carbo,1839,"Lowe, 1839",127085,Teleostei,Scombriformes,151.0,TL,Aphanopus carbo,fb,108708.0,bathypelagic,True,,151.0,False,True,False,False,True,bony_fish
+Apristurus gibbosus,1985,"Meng, Chu & Li, 1985",271337,Elasmobranchii,Carcharhiniformes,410.0,TL,Apristurus gibbosus,fb,13119.0,bathydemersal,False,,410.0,True,True,True,True,True,elasmobranchs
+Architeuthis dux,1857,"Steenstrup, 1857",342218,Cephalopoda,Oegopsida,2000.0,TL,Architeuthis dux,slb,122362.0,bathypelagic,True,,2000.0,True,True,True,True,True,invertebrates
+Arctocephalus australis,1783,"(Zimmermann, 1783)",231435,Mammalia,Carnivora,190.0,TL,Arctocephalus australis,slb,1394.0,bathydemersal,True,,190.0,False,True,False,False,True,mammals
+Arctocephalus australis forsteri,1828,"(Lesson, 1828)",477318,Mammalia,Carnivora,200.0,TL,Arctocephalus forsteri,slb,1394.0,bathydemersal,True,,200.0,False,True,False,False,True,mammals
+Arctocephalus galapagoensis,1904,"Heller, 1904",255008,Mammalia,Carnivora,160.0,TL,Arctocephalus galapagoensis,slb,1394.0,bathydemersal,True,,160.0,False,True,False,False,True,mammals
+Arctocephalus gazella,1875,"(Peters, 1875)",231404,Mammalia,Carnivora,200.0,TL,Arctocephalus gazella,slb,1394.0,bathydemersal,True,,200.0,False,True,False,False,True,mammals
+Arctocephalus philippii,1866,"(Peters, 1866)",255006,Mammalia,Carnivora,210.0,TL,Arctocephalus philippii,slb,1394.0,bathydemersal,True,,210.0,True,True,False,True,True,mammals
+Arctocephalus philippii townsendi,1897,"(Merriam, 1897)",477319,Mammalia,Carnivora,190.0,TL,Arctocephalus townsendi,slb,1394.0,bathydemersal,True,,190.0,False,True,False,False,True,mammals
+Arctocephalus pusillus,1775,"(Schreber, 1775)",231410,Mammalia,Carnivora,230.0,TL,Arctocephalus pusillus,slb,1394.0,bathydemersal,True,,230.0,True,True,False,True,True,mammals
+Arctocephalus tropicalis,1872,"(Gray, 1872)",231432,Mammalia,Carnivora,180.0,TL,Arctocephalus tropicalis,slb,1394.0,pelagic,True,,180.0,False,True,False,False,True,mammals
+Argyrosomus coronus,1995,"Griffiths & Heemstra, 1995",273782,Teleostei,Eupercaria incertae sedis1,200.0,TL,Argyrosomus coronus,fb,36731.0,benthopelagic,True,,200.0,False,True,False,False,True,bony_fish
+Argyrosomus hololepidotus,1801,"(Lacepède, 1801)",218632,Teleostei,Eupercaria incertae sedis1,200.0,TL,Argyrosomus hololepidotus,fb,4336.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Argyrosomus japonicus,1843,"(Temminck & Schlegel, 1843)",218633,Teleostei,Eupercaria incertae sedis1,181.0,TL,Argyrosomus japonicus,fb,11025.0,benthopelagic,True,,181.0,False,True,False,False,True,bony_fish
+Argyrosomus regius,1801,"(Asso, 1801)",127007,Teleostei,Eupercaria incertae sedis1,230.0,TL,Argyrosomus regius,fb,5377.0,benthopelagic,True,,230.0,True,True,False,True,True,bony_fish
+Assurger anzac,1917,"(Alexander, 1917)",279766,Teleostei,Scombriformes,250.0,SL,Assurger anzac,fb,9351.0,benthopelagic,True,,300.0,True,True,False,True,True,bony_fish
+Ateleopus edentatus,2016,"Kaga, 2016",1493224,Teleostei,Ateleopodiformes,440.0,SL,Ateleopus edentatus,fb,122089.0,benthopelagic,True,,528.0,True,True,True,True,True,bony_fish
+Atractoscion nobilis,1860,"(Ayres, 1860)",278535,Teleostei,Eupercaria incertae sedis1,166.0,TL,Atractoscion nobilis,fb,40637.0,demersal,False,,166.0,False,True,False,False,True,bony_fish
+Bahaba taipingensis,1932,"(Herre, 1932)",279858,Teleostei,Eupercaria incertae sedis1,200.0,TL,Bahaba taipingensis,fb,75158.0,benthopelagic,True,,200.0,False,True,False,False,True,bony_fish
+Balaena mysticetus,1758,"Linnaeus, 1758",137086,Mammalia,Cetartiodactyla,2000.0,TL,Balaena mysticetus,slb,1394.0,pelagic,True,,2000.0,True,True,True,True,True,mammals
+Balaenoptera acutorostrata,1804,"Lacépède, 1804",137087,Mammalia,Cetartiodactyla,1070.0,TL,Balaenoptera acutorostrata,slb,1394.0,pelagic-neritic,True,,1070.0,True,True,True,True,True,mammals
+Balaenoptera bonaerensis,1867,"Burmeister, 1867",231405,Mammalia,Cetartiodactyla,890.0,TL,Balaenoptera bonaerensis,slb,79551.0,pelagic-oceanic,True,,890.0,True,True,True,True,True,mammals
+Balaenoptera borealis,1828,"Lesson, 1828",137088,Mammalia,Cetartiodactyla,1800.0,TL,Balaenoptera borealis,slb,1394.0,pelagic,True,,1800.0,True,True,True,True,True,mammals
+Balaenoptera brydei,1913,"Olsen, 1913",242603,Mammalia,Cetartiodactyla,1560.0,TL,Balaenoptera brydei,slb,1522.0,pelagic-oceanic,True,I1 not accepted in WoRMS;I1 mammal not on SMM list,1560.0,True,True,True,True,False,mammals
+Balaenoptera edeni,1878,"Anderson, 1878",137089,Mammalia,Cetartiodactyla,1550.0,TL,Balaenoptera edeni,slb,1394.0,pelagic,True,,1550.0,True,True,True,True,True,mammals
+Balaenoptera musculus,1758,"(Linnaeus, 1758)",137090,Mammalia,Cetartiodactyla,3300.0,TL,Balaenoptera musculus,slb,99323.0,pelagic,True,,3300.0,True,True,True,True,True,mammals
+Balaenoptera physalus,1758,"(Linnaeus, 1758)",137091,Mammalia,Cetartiodactyla,2700.0,TL,Balaenoptera physalus,slb,1394.0,pelagic,True,,2700.0,True,True,True,True,True,mammals
+Bathyraja abyssicola,1896,"(Gilbert, 1896)",271503,Elasmobranchii,Rajiformes,157.0,TL,Bathyraja abyssicola,fb,126515.0,bathydemersal,False,,157.0,False,True,False,False,True,elasmobranchs
+Bathyraja aleutica,1896,"(Gilbert, 1896)",271506,Elasmobranchii,Rajiformes,161.0,TL,Bathyraja aleutica,fb,56527.0,bathydemersal,False,,161.0,False,True,False,False,True,elasmobranchs
+Bathyraja hesperafricana,1995,"Stehmann, 1995",271513,Elasmobranchii,Rajiformes,342.0,TL,Bathyraja hesperafricana,fb,11284.0,bathydemersal,False,,342.0,True,True,True,True,True,elasmobranchs
+Bathyraja pallida,1967,"(Forster, 1967)",105866,Elasmobranchii,Rajiformes,160.0,TL,Bathyraja pallida,fb,3167.0,bathydemersal,False,,160.0,False,True,False,False,True,elasmobranchs
+Bathyraja richardsoni,1961,"(Garrick, 1961)",105867,Elasmobranchii,Rajiformes,175.0,TL,Bathyraja richardsoni,fb,3167.0,bathydemersal,False,,175.0,False,True,False,False,True,elasmobranchs
+Bathyraja spinicauda,1914,"(Jensen, 1914)",105868,Elasmobranchii,Rajiformes,170.0,TL,Bathyraja spinicauda,fb,3167.0,bathypelagic,True,,170.0,False,True,False,False,True,elasmobranchs
+Bathyraja spinosissima,1941,"(Beebe & Tee-Van, 1941)",271536,Elasmobranchii,Rajiformes,200.0,TL,Bathyraja spinosissima,fb,126515.0,bathydemersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Bathytoshia brevicaudata,1875,"(Hutton, 1875)",316573,Elasmobranchii,Myliobatiformes,430.0,TL,Bathytoshia brevicaudata,fb,5578.0,demersal,False,,430.0,True,True,True,True,True,elasmobranchs
+Bathytoshia centroura,1815,"(Mitchill, 1815)",1017389,Elasmobranchii,Myliobatiformes,300.0,TL,Bathytoshia centroura,fb,27549.0,demersal,False,,300.0,True,True,False,True,True,elasmobranchs
+Bathytoshia lata,1880,"(Garman, 1880)",1018707,Elasmobranchii,Myliobatiformes,260.0,WD,Bathytoshia lata,fb,114953.0,demersal,False,,260.0,True,True,False,True,True,elasmobranchs
+Benthodesmus simonyi,1891,"(Steindachner, 1891)",127087,Teleostei,Scombriformes,130.0,SL,Benthodesmus simonyi,fb,6181.0,benthopelagic,True,,156.0,False,False,False,False,True,bony_fish
+Benthodesmus tenuis,1877,"(Günther, 1877)",159834,Teleostei,Scombriformes,230.0,SL,Benthodesmus tenuis,fb,10818.0,benthopelagic,True,,276.0,True,True,False,True,True,bony_fish
+Berardius arnuxii,1851,"Duvernoy, 1851",242606,Mammalia,Cetartiodactyla,975.0,TL,Berardius arnuxii,slb,1394.0,pelagic-oceanic,True,,975.0,True,True,True,True,True,mammals
+Berardius bairdii,1883,"Stejneger, 1883",242608,Mammalia,Cetartiodactyla,1280.0,TL,Berardius bairdii,slb,1394.0,pelagic,True,,1280.0,True,True,True,True,True,mammals
+Beringraja binoculata,1855,"(Girard, 1855)",1021330,Elasmobranchii,Rajiformes,244.0,TL,Beringraja binoculata,fb,2850.0,demersal,False,,244.0,True,True,False,True,True,elasmobranchs
+Brachysomophis cirrocheilos,1857,"(Bleeker, 1857)",279125,Teleostei,Anguilliformes,159.0,TL,Brachysomophis cirrocheilos,fb,42180.0,reef-associated,False,,159.0,False,True,False,False,True,bony_fish
+Bythaelurus tenuicephalus,2015,"Kaschner, Weigmann & Thiel, 2015",1006810,Elasmobranchii,Carcharhiniformes,300.0,TL,Bythaelurus tenuicephalus,fb,106604.0,pelagic-oceanic,True,,300.0,True,True,False,True,True,elasmobranchs
+Caliraja rhina,1880,"(Jordan & Gilbert, 1880)",1909036,Elasmobranchii,Rajiformes,180.0,TL,Caliraja rhina,fb,96339.0,bathydemersal,False,,180.0,False,True,False,False,True,elasmobranchs
+Callechelys bilinearis,1952,"Kanazawa, 1952",275464,Teleostei,Anguilliformes,170.0,TL,Callechelys bilinearis,fb,26938.0,demersal,False,,170.0,False,True,False,False,True,bony_fish
+Callorhinus ursinus,1758,"(Linnaeus, 1758)",254997,Mammalia,Carnivora,210.0,TL,Callorhinus ursinus,slb,1394.0,bathydemersal,True,,210.0,True,True,False,True,True,mammals
+Caperea marginata,1846,"(Gray, 1846)",231424,Mammalia,Cetartiodactyla,650.0,TL,Caperea marginata,slb,1394.0,pelagic,True,,650.0,True,True,True,True,True,mammals
+Caranx ignobilis,1775,"(Forsskål, 1775)",218414,Teleostei,Carangiformes,170.0,TL,Caranx ignobilis,fb,9710.0,reef-associated,False,,170.0,False,True,False,False,True,bony_fish
+Carcharhinus acronotus,1860,"(Poey, 1860)",158508,Elasmobranchii,Carcharhiniformes,200.0,TL,Carcharhinus acronotus,fb,244.0,reef-associated,False,,200.0,False,True,False,False,True,elasmobranchs
+Carcharhinus albimarginatus,1837,"(Rüppell, 1837)",217352,Elasmobranchii,Carcharhiniformes,300.0,TL,Carcharhinus albimarginatus,fb,2334.0,reef-associated,False,,300.0,True,True,False,True,True,elasmobranchs
+Carcharhinus altimus,1950,"(Springer, 1950)",105787,Elasmobranchii,Carcharhiniformes,300.0,TL,Carcharhinus altimus,fb,2334.0,reef-associated,False,,300.0,True,True,False,True,True,elasmobranchs
+Carcharhinus amblyrhynchoides,1934,"(Whitley, 1934)",217350,Elasmobranchii,Carcharhiniformes,182.0,TL,Carcharhinus amblyrhynchoides,fb,106604.0,pelagic-neritic,True,,182.0,False,True,False,False,True,elasmobranchs
+Carcharhinus amblyrhynchos,1856,"(Bleeker, 1856)",217337,Elasmobranchii,Carcharhiniformes,255.0,TL,Carcharhinus amblyrhynchos,fb,2334.0,reef-associated,False,,255.0,True,True,False,True,True,elasmobranchs
+Carcharhinus amboinensis,1839,"(Müller & Henle, 1839)",217340,Elasmobranchii,Carcharhiniformes,280.0,TL,Carcharhinus amboinensis,fb,2334.0,reef-associated,False,,280.0,True,True,False,True,True,elasmobranchs
+Carcharhinus brachyurus,1870,"(Günther, 1870)",217341,Elasmobranchii,Carcharhiniformes,325.0,TL,Carcharhinus brachyurus,fb,2334.0,reef-associated,False,,325.0,True,True,True,True,True,elasmobranchs
+Carcharhinus brevipinna,1839,"(Müller & Henle, 1839)",105788,Elasmobranchii,Carcharhiniformes,309.0,TL,Carcharhinus brevipinna,fb,130455.0,reef-associated,False,,309.0,True,True,True,True,True,elasmobranchs
+Carcharhinus falciformis,1839,"(Müller & Henle, 1839)",105789,Elasmobranchii,Carcharhiniformes,350.0,TL,Carcharhinus falciformis,fb,9997.0,reef-associated,False,,350.0,True,True,True,True,True,elasmobranchs
+Carcharhinus galapagensis,1905,"(Snodgrass & Heller, 1905)",105790,Elasmobranchii,Carcharhiniformes,370.0,TL,Carcharhinus galapagensis,fb,1602.0,reef-associated,False,,370.0,True,True,True,True,True,elasmobranchs
+Carcharhinus hemiodon,1839,"(Müller & Henle, 1839)",271322,Elasmobranchii,Carcharhiniformes,200.0,TL,Carcharhinus hemiodon,fb,9997.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Carcharhinus isodon,1839,"(Valenciennes, 1839)",105791,Elasmobranchii,Carcharhiniformes,200.0,TL,Carcharhinus isodon,fb,106604.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Carcharhinus leiodon,1985,"Garrick, 1985",271323,Elasmobranchii,Carcharhiniformes,165.0,TL,Carcharhinus leiodon,fb,106604.0,demersal,False,,165.0,False,True,False,False,True,elasmobranchs
+Carcharhinus leucas,1839,"(Valenciennes, 1839)",105792,Elasmobranchii,Carcharhiniformes,400.0,TL,Carcharhinus leucas,fb,85726.0,reef-associated,False,,400.0,True,True,True,True,True,elasmobranchs
+Carcharhinus limbatus,1839,"(Valenciennes, 1839)",105793,Elasmobranchii,Carcharhiniformes,286.0,TL,Carcharhinus limbatus,fb,106604.0,reef-associated,False,,286.0,True,True,False,True,True,elasmobranchs
+Carcharhinus longimanus,1861,"(Poey, 1861)",105794,Elasmobranchii,Carcharhiniformes,400.0,TL,Carcharhinus longimanus,fb,89972.0,pelagic-oceanic,True,,400.0,True,True,True,True,True,elasmobranchs
+Carcharhinus melanopterus,1824,"(Quoy & Gaimard, 1824)",105795,Elasmobranchii,Carcharhiniformes,200.0,TL,Carcharhinus melanopterus,fb,5578.0,reef-associated,False,,200.0,False,True,False,False,True,elasmobranchs
+Carcharhinus obscurus,1818,"(Lesueur, 1818)",105796,Elasmobranchii,Carcharhiniformes,420.0,TL,Carcharhinus obscurus,fb,5578.0,reef-associated,False,,420.0,True,True,True,True,True,elasmobranchs
+Carcharhinus oxyrhynchus,1839,"(Valenciennes, 1839)",298437,Elasmobranchii,Carcharhiniformes,160.0,TL,Isogomphodon oxyrhynchus,fb,34266.0,demersal,False,,160.0,False,True,False,False,True,elasmobranchs
+Carcharhinus perezii,1876,"(Poey, 1876)",271324,Elasmobranchii,Carcharhiniformes,300.0,TL,Carcharhinus perezii,fb,9710.0,reef-associated,False,,300.0,True,True,False,True,True,elasmobranchs
+Carcharhinus plumbeus,1827,"(Nardo, 1827)",105797,Elasmobranchii,Carcharhiniformes,300.0,TL,Carcharhinus plumbeus,fb,124786.0,benthopelagic,True,,300.0,True,True,False,True,True,elasmobranchs
+Carcharhinus signatus,1868,"(Poey, 1868)",105798,Elasmobranchii,Carcharhiniformes,280.0,TL,Carcharhinus signatus,fb,244.0,benthopelagic,True,,280.0,True,True,False,True,True,elasmobranchs
+Carcharhinus sorrah,1839,"(Valenciennes, 1839)",217339,Elasmobranchii,Carcharhiniformes,160.0,TL,Carcharhinus sorrah,fb,2334.0,reef-associated,False,,160.0,False,True,False,False,True,elasmobranchs
+Carcharhinus tilstoni,1950,"(Whitley, 1950)",271325,Elasmobranchii,Carcharhiniformes,200.0,TL,Carcharhinus tilstoni,fb,9997.0,pelagic-neritic,True,,200.0,False,True,False,False,True,elasmobranchs
+Carcharias taurus,1810,"Rafinesque, 1810",105843,Elasmobranchii,Lamniformes,330.0,TL,Carcharias taurus,fb,27549.0,reef-associated,False,,330.0,True,True,True,True,True,elasmobranchs
+Carcharias tricuspidatus,1878,"Day, 1878",209411,Elasmobranchii,Lamniformes,370.0,TL,Carcharias tricuspidatus,fb,247.0,demersal,False,,370.0,True,True,True,True,True,elasmobranchs
+Carcharodon carcharias,1758,"(Linnaeus, 1758)",105838,Elasmobranchii,Lamniformes,640.0,TL,Carcharodon carcharias,fb,12489.0,pelagic-oceanic,True,,640.0,True,True,True,True,True,elasmobranchs
+Centrolophus niger,1789,"(Gmelin, 1789)",126831,Teleostei,Scombriformes,150.0,SL,Centrolophus niger,fb,4542.0,bathypelagic,True,,180.0,False,False,False,False,True,bony_fish
+Centrophorus granulosus,1801,"(Bloch & Schneider, 1801)",105899,Elasmobranchii,Squaliformes,165.0,TL,Centrophorus granulosus,fb,94782.0,bathydemersal,False,,165.0,False,True,False,False,True,elasmobranchs
+Centrophorus lusitanicus,1864,"Barbosa du Bocage & de Brito Capello, 1864",105900,Elasmobranchii,Squaliformes,160.0,TL,Centrophorus lusitanicus,fb,5578.0,bathydemersal,False,,160.0,False,True,False,False,True,elasmobranchs
+Centrophorus squamosus,1788,"(Bonnaterre, 1788)",105901,Elasmobranchii,Squaliformes,164.0,TL,Centrophorus squamosus,fb,58048.0,bathydemersal,False,,164.0,False,True,False,False,True,elasmobranchs
+Cephalorhynchus commersonii,1804,"(Lacépède, 1804)",254976,Mammalia,Cetartiodactyla,175.0,TL,Cephalorhynchus commersonii,slb,1394.0,pelagic,True,,175.0,False,True,False,False,True,mammals
+Cephalorhynchus eutropia,1846,"Gray, 1846",254977,Mammalia,Cetartiodactyla,170.0,TL,Cephalorhynchus eutropia,slb,1394.0,pelagic,True,,170.0,False,True,False,False,True,mammals
+Cephalorhynchus heavisidii,1828,"(Gray, 1828)",254978,Mammalia,Cetartiodactyla,170.0,TL,Cephalorhynchus heavisidii,slb,1394.0,pelagic,True,,170.0,False,True,False,False,True,mammals
+Cetomimus compunctus,1965,"Abe, Marumo & Kawaguchi, 1965",272240,Teleostei,Beryciformes,160.0,NG,Cetomimus compunctus,fb,35509.0,demersal,False,,160.0,False,True,False,False,True,bony_fish
+Cetorhinus maximus,1765,"(Gunnerus, 1765)",105837,Elasmobranchii,Lamniformes,1520.0,TL,Cetorhinus maximus,fb,247.0,pelagic-oceanic,True,,1520.0,True,True,True,True,True,elasmobranchs
+Chanos chanos,1775,"(Fabricius, 1775)",217625,Teleostei,Gonorynchiformes,180.0,SL,Chanos chanos,fb,9710.0,benthopelagic,True,,216.0,False,True,False,True,True,bony_fish
+Cheilinus undulatus,1835,"Rüppell, 1835",218945,Teleostei,Labriformes,229.0,SL,Cheilinus undulatus,fb,9823.0,reef-associated,False,,274.8,True,True,False,True,True,bony_fish
+Chirodactylus grandis,1860,"(Günther, 1860)",218870,Teleostei,Centrarchiformes,180.0,TL,Chirodactylus grandis,fb,9492.0,demersal,False,,180.0,False,True,False,False,True,bony_fish
+Chlamydoselachus anguineus,1884,"Garman, 1884",105831,Elasmobranchii,Hexanchiformes,200.0,TL,Chlamydoselachus anguineus,fb,26346.0,bathydemersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Coelorinchus shcherbachevi,1997,"Iwamoto & Merrett, 1997",280338,Teleostei,Gadiformes,460.0,TL,Coelorinchus shcherbachevi,fb,35908.0,bathydemersal,False,,460.0,True,True,True,True,True,bony_fish
+Conger conger,1758,"(Linnaeus, 1758)",126285,Teleostei,Anguilliformes,300.0,TL,Conger conger,fb,4453.0,demersal,False,,300.0,True,True,False,True,True,bony_fish
+Conger esculentus,1861,"Poey, 1861",271742,Teleostei,Anguilliformes,160.0,TL,Conger esculentus,fb,3715.0,reef-associated,False,,160.0,False,True,False,False,True,bony_fish
+Conger oceanicus,1818,"(Mitchill, 1818)",158566,Teleostei,Anguilliformes,230.0,TL,Conger oceanicus,fb,7251.0,demersal,False,,230.0,True,True,False,True,True,bony_fish
+Conger verreauxi,1856,"Kaup, 1856",271750,Teleostei,Anguilliformes,200.0,TL,Conger verreauxi,fb,33839.0,reef-associated,False,,200.0,False,True,False,False,True,bony_fish
+Congresox talabonoides,1853,"(Bleeker, 1853)",220036,Teleostei,Anguilliformes,250.0,TL,Congresox talabonoides,fb,7238.0,bathydemersal,False,,250.0,True,True,False,True,True,bony_fish
+Coryphaena hippurus,1758,"Linnaeus, 1758",126846,Teleostei,Carangiformes,210.0,TL,Coryphaena hippurus,fb,9846.0,pelagic-neritic,True,,210.0,True,True,False,True,True,bony_fish
+Coryphaenoides pectoralis,1892,"(Gilbert, 1892)",300976,Teleostei,Gadiformes,210.0,TL,Albatrossia pectoralis,fb,56527.0,bathydemersal,False,,210.0,True,True,False,True,True,bony_fish
+Crocodylus porosus,1801,"Schneider, 1801",344030,Crocodylia,,615.0,TL,Crocodylus porosus,slb,77094.0,pelagic,True,,615.0,True,True,True,True,True,invertebrates
+Cyanea capillata,1758,"(Linnaeus, 1758)",135301,Scyphozoa,Semaeostomeae,228.6,WD,Cyanea capillata,slb,99323.0,pelagic,True,,228.6,True,True,False,True,True,invertebrates
+Cynoponticus coniceps,1882,"(Jordan & Gilbert, 1882)",271797,Teleostei,Anguilliformes,202.0,TL,Cynoponticus coniceps,fb,38398.0,demersal,False,,202.0,True,True,False,True,True,bony_fish
+Cynoponticus ferox,1846,"Costa, 1846",126295,Teleostei,Anguilliformes,200.0,TL,Cynoponticus ferox,fb,4453.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Cystophora cristata,1777,"(Erxleben, 1777)",137078,Mammalia,Carnivora,260.0,TL,Cystophora cristata,slb,1394.0,bathydemersal,True,,260.0,True,True,False,True,True,mammals
+Dalatias licha,1788,"(Bonnaterre, 1788)",105910,Elasmobranchii,Squaliformes,182.0,TL,Dalatias licha,fb,10717.0,bathydemersal,False,,182.0,False,True,False,False,True,elasmobranchs
+Dasyatis gigantea,1930,"(Lindberg, 1930)",271433,Elasmobranchii,Myliobatiformes,178.0,WD,Dasyatis gigantea,fb,7445.0,demersal,False,,178.0,False,True,False,False,True,elasmobranchs
+Delphinapterus leucas,1776,"(Pallas, 1776)",137115,Mammalia,Cetartiodactyla,550.0,TL,Delphinapterus leucas,slb,1394.0,pelagic,True,,550.0,True,True,True,True,True,mammals
+Delphinus delphis,1758,"Linnaeus, 1758",137094,Mammalia,Cetartiodactyla,260.0,TL,Delphinus delphis,slb,1394.0,pelagic-oceanic,True,,260.0,True,True,False,True,True,mammals
+Dermochelys coriacea,1761,"(Vandelli, 1761)",137209,Reptilia/other,Testudines,256.5,CL,Dermochelys coriacea,slb,1397.0,benthopelagic,True,,307.8,True,True,False,True,True,reptiles
+Diastobranchus capensis,1923,"Barnard, 1923",158656,Teleostei,Anguilliformes,180.0,TL,Diastobranchus capensis,fb,57911.0,bathydemersal,False,,180.0,False,True,False,False,True,bony_fish
+Dipturus batis,1758,"(Linnaeus, 1758)",105869,Elasmobranchii,Rajiformes,285.0,TL,Dipturus batis,fb,35388.0,demersal,False,,285.0,True,True,False,True,True,elasmobranchs
+Dipturus chilensis,1848,"(Guichenot, 1848)",271542,Elasmobranchii,Rajiformes,152.0,TL,Zearaja chilensis,fb,120403.0,demersal,False,,152.0,False,True,False,False,True,elasmobranchs
+Dipturus gigas,1958,"(Ishiyama, 1958)",271547,Elasmobranchii,Rajiformes,186.0,TL,Dipturus gigas,fb,114953.0,bathydemersal,False,,186.0,False,True,False,False,True,elasmobranchs
+Dipturus gudgeri,1940,"(Whitley, 1940)",271548,Elasmobranchii,Rajiformes,184.0,TL,Dipturus gudgeri,fb,114953.0,bathydemersal,False,,184.0,False,True,False,False,True,elasmobranchs
+Dipturus innominatus,1974,"(Garrick & Paul, 1974)",271549,Elasmobranchii,Rajiformes,240.0,TL,Dipturus innominatus,fb,26346.0,demersal,False,,240.0,True,True,False,True,True,elasmobranchs
+Dipturus intermedius,1837,"(Parnell, 1837)",711846,Elasmobranchii,Rajiformes,285.0,TL,Dipturus intermedius,fb,114424.0,demersal,False,,285.0,True,True,False,True,True,elasmobranchs
+Dipturus laevis,1818,"(Mitchill, 1818)",158548,Elasmobranchii,Rajiformes,163.0,TL,Dipturus laevis,fb,114953.0,demersal,False,,163.0,False,True,False,False,True,elasmobranchs
+Dipturus mennii,2001,"Gomes & Paragó, 2001",271554,Elasmobranchii,Rajiformes,167.0,TL,Dipturus mennii,fb,114953.0,demersal,False,,167.0,False,True,False,False,True,elasmobranchs
+Dipturus nidarosiensis,1881,"(Storm, 1881)",105871,Elasmobranchii,Rajiformes,200.0,TL,Dipturus nidarosiensis,fb,4426.0,bathydemersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Dipturus springeri,1967,"(Wallace, 1967)",217392,Elasmobranchii,Rajiformes,192.0,TL,Dipturus springeri,fb,114953.0,bathydemersal,False,,192.0,False,True,False,False,True,elasmobranchs
+Dipturus trachyderma,1975,"(Krefft & Stehmann, 1975)",271562,Elasmobranchii,Rajiformes,264.0,TL,Dipturus trachyderma,fb,114953.0,bathydemersal,False,,264.0,True,True,False,True,True,elasmobranchs
+Dissostichus eleginoides,1898,"Smitt, 1898",234700,Teleostei,Perciformes,215.0,TL,Dissostichus eleginoides,fb,2121.0,pelagic-oceanic,True,,215.0,True,True,False,True,True,bony_fish
+Dissostichus mawsoni,1937,"Norman, 1937",234836,Teleostei,Perciformes,200.0,TL,Dissostichus mawsoni,fb,90825.0,pelagic-oceanic,True,,200.0,False,True,False,False,True,bony_fish
+Dosidicus gigas,1835,"(A. d'Orbigny, 1835)",342291,Cephalopoda,Oegopsida,400.0,TL,Dosidicus gigas,slb,275.0,pelagic,True,,400.0,True,True,True,True,True,invertebrates
+Dugong dugon,1895,"(Müller, 1776) Palmer, 1895",220227,Mammalia,Sirenia,406.0,TL,Dugong dugon,slb,91927.0,benthopelagic,True,,406.0,True,True,True,True,True,mammals
+Echidna catenata,1795,"(Bloch, 1795)",278676,Teleostei,Anguilliformes,165.0,TL,Echidna catenata,fb,26340.0,reef-associated,False,,165.0,False,True,False,False,True,bony_fish
+Echinorhinus brucus,1788,"(Bonnaterre, 1788)",105922,Elasmobranchii,Echinorhiniformes,310.0,TL,Echinorhinus brucus,fb,247.0,bathydemersal,False,,310.0,True,True,True,True,True,elasmobranchs
+Echinorhinus cookei,1928,"Pietschmann, 1928",271656,Elasmobranchii,Echinorhiniformes,400.0,TL,Echinorhinus cookei,fb,247.0,benthopelagic,True,,400.0,True,True,True,True,True,elasmobranchs
+Echiophis intertinctus,1848,"(Richardson, 1848)",158609,Teleostei,Anguilliformes,180.0,TL,Echiophis intertinctus,fb,5217.0,demersal,False,,180.0,False,True,False,False,True,bony_fish
+Echiophis punctifer,1859,"(Kaup, 1859)",158610,Teleostei,Anguilliformes,180.0,TL,Echiophis punctifer,fb,5217.0,reef-associated,False,,180.0,False,True,False,False,True,bony_fish
+Elagatis bipinnulata,1825,"(Quoy & Gaimard, 1825)",126809,Teleostei,Carangiformes,180.0,TL,Elagatis bipinnulata,fb,26340.0,reef-associated,False,,180.0,False,True,False,False,True,bony_fish
+Eleutheronema tetradactylum,1804,"(Shaw, 1804)",280639,Teleostei,Polynemiformes,200.0,TL,Eleutheronema tetradactylum,fb,3479.0,pelagic-neritic,True,,200.0,False,True,False,False,True,bony_fish
+Enchelynassa canina,1824,"(Quoy & Gaimard, 1824)",217475,Teleostei,Anguilliformes,250.0,TL,Enchelynassa canina,fb,30874.0,reef-associated,False,,250.0,True,True,False,True,True,bony_fish
+Epinephelus caninus,1843,"(Valenciennes, 1843)",127033,Teleostei,Perciformes,164.0,TL,Epinephelus caninus,fb,89707.0,demersal,False,,164.0,False,True,False,False,True,bony_fish
+Epinephelus costae,1878,"(Steindachner, 1878)",127034,Teleostei,Perciformes,140.0,SL,Epinephelus costae,fb,12382.0,demersal,False,,168.0,False,False,False,False,True,bony_fish
+Epinephelus daemelii,1876,"(Günther, 1876)",273846,Teleostei,Perciformes,200.0,TL,Epinephelus daemelii,fb,9710.0,reef-associated,False,,200.0,False,True,False,False,True,bony_fish
+Epinephelus itajara,1822,"(Lichtenstein, 1822)",159353,Teleostei,Perciformes,250.0,TL,Epinephelus itajara,fb,26550.0,reef-associated,False,,250.0,True,True,False,True,True,bony_fish
+Epinephelus lanceolatus,1790,"(Bloch, 1790)",218224,Teleostei,Perciformes,270.0,TL,Epinephelus lanceolatus,fb,5213.0,reef-associated,False,,270.0,True,True,False,True,True,bony_fish
+Epinephelus latifasciatus,1842,"(Temminck & Schlegel, 1842)",218214,Teleostei,Perciformes,137.0,SL,Epinephelus latifasciatus,fb,4787.0,demersal,False,,164.4,False,False,False,False,True,bony_fish
+Epinephelus malabaricus,1801,"(Bloch & Schneider, 1801)",218206,Teleostei,Perciformes,234.0,TL,Epinephelus malabaricus,fb,5213.0,reef-associated,False,,234.0,True,True,False,True,True,bony_fish
+Epinephelus quinquefasciatus,1868,"(Bocourt, 1868)",304761,Teleostei,Perciformes,250.0,TL,Epinephelus quinquefasciatus,fb,89707.0,reef-associated,False,,250.0,True,True,False,True,True,bony_fish
+Epinephelus tukula,1959,"Morgans, 1959",218246,Teleostei,Perciformes,200.0,TL,Epinephelus tukula,fb,2872.0,reef-associated,False,,200.0,False,True,False,False,True,bony_fish
+Eridacnis barbouri,1944,"(Bigelow & Schroeder, 1944)",278800,Elasmobranchii,Carcharhiniformes,200.0,TL,Eridacnis barbouri,fb,26340.0,bathydemersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Erignathus barbatus,1777,"(Erxleben, 1777)",137079,Mammalia,Carnivora,250.0,TL,Erignathus barbatus,slb,1394.0,bathydemersal,True,,250.0,True,True,False,True,True,mammals
+Erilepis zonifer,1880,"(Lockington, 1880)",280700,Teleostei,Perciformes,183.0,TL,Erilepis zonifer,fb,2850.0,bathydemersal,False,,183.0,False,True,False,False,True,bony_fish
+Eschrichtius robustus,1861,"(Lilljeborg, 1861)",137112,Mammalia,Cetartiodactyla,1500.0,TL,Eschrichtius robustus,slb,1394.0,pelagic,True,,1500.0,True,True,True,True,True,mammals
+Etelis carbunculus,1828,"Cuvier, 1828",212545,Teleostei,Eupercaria incertae sedis1,127.0,FL,Etelis carbunculus,fb,2016.0,benthopelagic,True,,152.4,False,False,False,False,True,bony_fish
+Eubalaena australis,1822,"(Desmoulins, 1822)",220222,Mammalia,Cetartiodactyla,1700.0,TL,Eubalaena australis,slb,1394.0,pelagic,True,,1700.0,True,True,True,True,True,mammals
+Eubalaena glacialis,1776,"(Müller, 1776)",159023,Mammalia,Cetartiodactyla,1800.0,TL,Eubalaena glacialis,slb,1394.0,pelagic,True,,1800.0,True,True,True,True,True,mammals
+Eucleoteuthis luminosa,1915,"(M. Sasaki, 1915)",342313,Cephalopoda,Oegopsida,180.0,ML,Eucleoteuthis luminosa,slb,104052.0,pelagic,True,,216.0,False,True,False,True,True,invertebrates
+Eucrossorhinus dasypogon,1867,"(Bleeker, 1867)",298163,Elasmobranchii,Orectolobiformes,366.0,TL,Eucrossorhinus dasypogon,fb,90102.0,reef-associated,False,,366.0,True,True,True,True,True,elasmobranchs
+Eumetopias jubatus,1776,"(Schreber, 1776)",254999,Mammalia,Carnivora,330.0,TL,Eumetopias jubatus,slb,1394.0,bathydemersal,True,,330.0,True,True,True,True,True,mammals
+Eusphyra blochii,1816,"(Cuvier, 1816)",280757,Elasmobranchii,Carcharhiniformes,186.0,TL,Eusphyra blochii,fb,6871.0,benthopelagic,True,,186.0,False,True,False,False,True,elasmobranchs
+Evoxymetopon macrophthalmus,2006,"Chakraborty, Yoshino & Iwatsuki, 2006",276573,Teleostei,Scombriformes,161.5,SL,Evoxymetopon macrophthalmus,fb,58273.0,benthopelagic,True,,193.79999999999998,False,True,False,False,True,bony_fish
+Evoxymetopon poeyi,1887,"Günther, 1887",219704,Teleostei,Scombriformes,200.0,SL,Evoxymetopon poeyi,fb,6181.0,benthopelagic,True,,240.0,False,True,False,True,True,bony_fish
+Evoxymetopon taeniatus,1863,"Gill, 1863",159836,Teleostei,Scombriformes,200.0,SL,Evoxymetopon taeniatum,fb,6181.0,benthopelagic,True,,240.0,False,True,False,True,True,bony_fish
+Feresa attenuata,1874,"Gray, 1874",137095,Mammalia,Cetartiodactyla,260.0,TL,Feresa attenuata,slb,1394.0,pelagic,True,,260.0,True,True,False,True,True,mammals
+Fistularia commersonii,1838,"Rüppell, 1838",217966,Teleostei,Syngnathiformes,160.0,TL,Fistularia commersonii,fb,9301.0,reef-associated,False,,160.0,False,True,False,False,True,bony_fish
+Fistularia petimba,1803,"Lacepède, 1803",159439,Teleostei,Syngnathiformes,200.0,TL,Fistularia petimba,fb,26999.0,reef-associated,False,,200.0,False,True,False,False,True,bony_fish
+Fistularia tabacaria,1758,"Linnaeus, 1758",159440,Teleostei,Syngnathiformes,200.0,TL,Fistularia tabacaria,fb,26938.0,reef-associated,False,,200.0,False,True,False,False,True,bony_fish
+Fontitrygon colarensis,2004,"(Santos, Gomes & Charvet-Almeida, 2004)",1042836,Elasmobranchii,Myliobatiformes,207.0,TL,Fontitrygon colarensis,fb,56441.0,pelagic-neritic,True,,207.0,True,True,False,True,True,elasmobranchs
+Furgaleus macki,1943,"(Whitley, 1943)",280805,Elasmobranchii,Carcharhiniformes,160.0,TL,Furgaleus macki,fb,6871.0,demersal,False,,160.0,False,True,False,False,True,elasmobranchs
+Gadus morhua,1758,"Linnaeus, 1758",126436,Teleostei,Gadiformes,200.0,TL,Gadus morhua,fb,1371.0,benthopelagic,True,,200.0,False,True,False,False,True,bony_fish
+Galeocerdo cuvier,1822,"(Péron & Lesueur, 1822)",105799,Elasmobranchii,Carcharhiniformes,750.0,TL,Galeocerdo cuvier,fb,58784.0,benthopelagic,True,,750.0,True,True,True,True,True,elasmobranchs
+Galeorhinus galeus,1758,"(Linnaeus, 1758)",105820,Elasmobranchii,Carcharhiniformes,195.0,TL,Galeorhinus galeus,fb,40637.0,benthopelagic,True,,195.0,False,True,False,False,True,elasmobranchs
+Gasterochisma melampus,1845,"Richardson, 1845",219709,Teleostei,Scombriformes,164.0,FL,Gasterochisma melampus,fb,168.0,pelagic-oceanic,True,,196.79999999999998,False,True,False,False,True,bony_fish
+Genypterus blacodes,1801,"(Forster, 1801)",278702,Teleostei,Ophidiiformes,200.0,SL,Genypterus blacodes,fb,34024.0,bathydemersal,False,,240.0,False,True,False,True,True,bony_fish
+Genypterus capensis,1847,"(Smith, 1847)",217800,Teleostei,Ophidiiformes,180.0,TL,Genypterus capensis,fb,3686.0,bathydemersal,False,,180.0,False,True,False,False,True,bony_fish
+Genypterus chilensis,1848,"(Guichenot, 1848)",278704,Teleostei,Ophidiiformes,150.0,SL,Genypterus chilensis,fb,34024.0,bathydemersal,False,,180.0,False,False,False,False,True,bony_fish
+Ginglymostoma cirratum,1788,"(Bonnaterre, 1788)",105846,Elasmobranchii,Orectolobiformes,430.0,TL,Ginglymostoma cirratum,fb,96339.0,reef-associated,False,,430.0,True,True,True,True,True,elasmobranchs
+Ginglymostoma unami,2015,"Del Moral-Flores, Ramírez-Antonio, Angulo & Pérez-Ponce de León, 2015",1006832,Elasmobranchii,Orectolobiformes,207.0,TL,Ginglymostoma unami,fb,113902.0,benthopelagic,True,,207.0,True,True,False,True,True,elasmobranchs
+Glaucostegus cemiculus,1817,"(Geoffroy Saint-Hilaire, 1817)",1016062,Elasmobranchii,Rhinopristiformes,242.0,TL,Glaucostegus cemiculus,fb,40637.0,demersal,False,,242.0,True,True,False,True,True,elasmobranchs
+Glaucostegus granulatus,1829,"(Cuvier, 1829)",280873,Elasmobranchii,Rhinopristiformes,280.0,SL,Glaucostegus granulatus,fb,30573.0,demersal,False,,336.0,True,True,False,True,True,elasmobranchs
+Glaucostegus thouin,1798,"(Anonymous [Lacepède], 1798)",712954,Elasmobranchii,Rhinopristiformes,300.0,TL,Glaucostegus thouin,fb,58048.0,benthopelagic,True,,300.0,True,True,False,True,True,elasmobranchs
+Glaucostegus typus,1830,"(Anonymous [Bennett], 1830)",280875,Elasmobranchii,Rhinopristiformes,270.0,TL,Glaucostegus typus,fb,9909.0,demersal,False,,270.0,True,True,False,True,True,elasmobranchs
+Globicephala macrorhynchus,1846,"Gray, 1846",137096,Mammalia,Cetartiodactyla,610.0,TL,Globicephala macrorhynchus,slb,1394.0,pelagic,True,,610.0,True,True,True,True,True,mammals
+Globicephala melas,1809,"(Traill, 1809)",137097,Mammalia,Cetartiodactyla,670.0,TL,Globicephala melas,slb,1394.0,pelagic,True,,670.0,True,True,True,True,True,mammals
+Glyphis gangeticus,1839,"(Müller & Henle, 1839)",277183,Elasmobranchii,Carcharhiniformes,204.0,TL,Glyphis gangeticus,fb,244.0,demersal,False,,204.0,True,True,False,True,True,elasmobranchs
+Glyphis garricki,2008,"Compagno, White & Last, 2008",398263,Elasmobranchii,Carcharhiniformes,251.0,TL,Glyphis garricki,fb,76952.0,pelagic-oceanic,True,,251.0,True,True,False,True,True,elasmobranchs
+Glyphis glyphis,1839,"(Müller & Henle, 1839)",277184,Elasmobranchii,Carcharhiniformes,175.0,TL,Glyphis glyphis,fb,244.0,demersal,False,,175.0,False,True,False,False,True,elasmobranchs
+Grampus griseus,1812,"(G. Cuvier, 1812)",137098,Mammalia,Cetartiodactyla,380.0,TL,Grampus griseus,slb,1394.0,pelagic,True,,380.0,True,True,True,True,True,mammals
+Guentherus altivela,1917,"Osório, 1917",272023,Teleostei,Ateleopodiformes,200.0,TL,Guentherus altivela,fb,5528.0,bathydemersal,False,,200.0,False,True,False,False,True,bony_fish
+Gymnosarda unicolor,1836,"(Rüppell, 1836)",219712,Teleostei,Scombriformes,248.0,FL,Gymnosarda unicolor,fb,40637.0,reef-associated,False,,297.59999999999997,True,True,False,True,True,bony_fish
+Gymnothorax dovii,1870,"(Günther, 1870)",271831,Teleostei,Anguilliformes,170.0,TL,Gymnothorax dovii,fb,5227.0,reef-associated,False,,170.0,False,True,False,False,True,bony_fish
+Gymnothorax favagineus,1801,"Bloch & Schneider, 1801",217509,Teleostei,Anguilliformes,300.0,TL,Gymnothorax favagineus,fb,9710.0,reef-associated,False,,300.0,True,True,False,True,True,bony_fish
+Gymnothorax flavimarginatus,1830,"(Rüppell, 1830)",217495,Teleostei,Anguilliformes,240.0,TL,Gymnothorax flavimarginatus,fb,48635.0,reef-associated,False,,240.0,True,True,False,True,True,bony_fish
+Gymnothorax funebris,1839,"Ranzani, 1839",158583,Teleostei,Anguilliformes,250.0,TL,Gymnothorax funebris,fb,7251.0,reef-associated,False,,250.0,True,True,False,True,True,bony_fish
+Gymnothorax isingteena,1845,"(Richardson, 1845)",271842,Teleostei,Anguilliformes,180.0,TL,Gymnothorax isingteena,fb,48635.0,reef-associated,False,,180.0,False,True,False,False,True,bony_fish
+Gymnothorax javanicus,1859,"(Bleeker, 1859)",217502,Teleostei,Anguilliformes,300.0,TL,Gymnothorax javanicus,fb,9710.0,reef-associated,False,,300.0,True,True,False,True,True,bony_fish
+Gymnothorax mordax,1859,"(Ayres, 1859)",271856,Teleostei,Anguilliformes,152.0,TL,Gymnothorax mordax,fb,2850.0,demersal,False,,152.0,False,True,False,False,True,bony_fish
+Gymnothorax moringa,1829,"(Cuvier, 1829)",158584,Teleostei,Anguilliformes,200.0,TL,Gymnothorax moringa,fb,57911.0,reef-associated,False,,200.0,False,True,False,False,True,bony_fish
+Gymnothorax nudivomer,1867,"(Günther, 1867)",217488,Teleostei,Anguilliformes,180.0,TL,Gymnothorax nudivomer,fb,9710.0,reef-associated,False,,180.0,False,True,False,False,True,bony_fish
+Gymnothorax obesus,1932,"(Whitley, 1932)",271864,Teleostei,Anguilliformes,180.0,TL,Gymnothorax obesus,fb,33839.0,reef-associated,False,,180.0,False,True,False,False,True,bony_fish
+Gymnura altavela,1758,"(Linnaeus, 1758)",105856,Elasmobranchii,Myliobatiformes,400.0,WD,Gymnura altavela,fb,3709.0,demersal,False,,400.0,True,True,True,True,True,elasmobranchs
+Gymnura hirundo,1843,"(Lowe, 1843)",271478,Elasmobranchii,Myliobatiformes,167.0,WD,Gymnura hirundo,fb,4439.0,demersal,False,,167.0,False,True,False,False,True,elasmobranchs
+Gymnura natalensis,1911,"(Gilchrist & Thompson, 1911)",215610,Elasmobranchii,Myliobatiformes,250.0,WD,Gymnura natalensis,fb,3263.0,demersal,False,,250.0,True,True,False,True,True,elasmobranchs
+Gymnura poecilura,1804,"(Shaw, 1804)",215611,Elasmobranchii,Myliobatiformes,250.0,WD,Gymnura poecilura,fb,30573.0,demersal,False,,250.0,True,True,False,True,True,elasmobranchs
+Halichoerus grypus,1791,"(Fabricius, 1791)",137080,Mammalia,Carnivora,230.0,TL,Halichoerus grypus,slb,1394.0,bathydemersal,True,,230.0,True,True,False,True,True,mammals
+Hemipristis elongata,1871,"(Klunzinger, 1871)",277427,Elasmobranchii,Carcharhiniformes,259.0,TL,Hemipristis elongata,fb,130455.0,demersal,False,,259.0,True,True,False,True,True,elasmobranchs
+Hemitrygon akajei,1841,"(Müller & Henle, 1841)",1042845,Elasmobranchii,Myliobatiformes,200.0,TL,Hemitrygon akajei,fb,637.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Heterodontus galeatus,1870,"(Günther, 1870)",276695,Elasmobranchii,Heterodontiformes,152.0,TL,Heterodontus galeatus,fb,247.0,reef-associated,False,,152.0,False,True,False,False,True,elasmobranchs
+Heterodontus mexicanus,1972,"Taylor & Castro-Aguirre, 1972",276697,Elasmobranchii,Heterodontiformes,170.0,TL,Heterodontus mexicanus,fb,96339.0,demersal,False,,170.0,False,True,False,False,True,elasmobranchs
+Heterodontus portusjacksoni,1793,"(Meyer, 1793)",276699,Elasmobranchii,Heterodontiformes,165.0,TL,Heterodontus portusjacksoni,fb,247.0,demersal,False,,165.0,False,True,False,False,True,elasmobranchs
+Hexanchus griseus,1788,"(Bonnaterre, 1788)",105833,Elasmobranchii,Hexanchiformes,600.0,TL,Hexanchus griseus,fb,124786.0,bathydemersal,False,,600.0,True,True,True,True,True,elasmobranchs
+Hexanchus nakamurai,1962,"Teng, 1962",105834,Elasmobranchii,Hexanchiformes,206.0,TL,Hexanchus nakamurai,fb,130455.0,bathydemersal,False,,206.0,True,True,False,True,True,elasmobranchs
+Hexanchus vitulus,1969,"Springer & Waller, 1969",217627,Elasmobranchii,Hexanchiformes,230.0,TL,Hexanchus vitulus,fb,124786.0,bathydemersal,False,,230.0,True,True,False,True,True,elasmobranchs
+Himantura marginata,1860,"(Blyth, 1860)",298785,Elasmobranchii,Myliobatiformes,179.0,WD,Himantura marginata,fb,9840.0,demersal,False,,179.0,False,True,False,False,True,elasmobranchs
+Himantura uarnak,1789,"(Gmelin, 1789)",105854,Elasmobranchii,Myliobatiformes,200.0,WD,Himantura uarnak,fb,3263.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Himantura undulata,1852,"(Bleeker, 1852)",217413,Elasmobranchii,Myliobatiformes,410.0,TL,Himantura undulata,fb,9840.0,demersal,False,,410.0,True,True,True,True,True,elasmobranchs
+Hippoglossus hippoglossus,1758,"(Linnaeus, 1758)",127138,Teleostei,Pleuronectiformes,470.0,TL,Hippoglossus hippoglossus,fb,7251.0,demersal,False,,470.0,True,True,True,True,True,bony_fish
+Hippoglossus stenolepis,1904,"Schmidt, 1904",274290,Teleostei,Pleuronectiformes,267.0,TL,Hippoglossus stenolepis,fb,40637.0,demersal,False,,267.0,True,True,False,True,True,bony_fish
+Histriophoca fasciata,1783,"(Zimmermann, 1783)",255017,Mammalia,Carnivora,180.0,TL,Histriophoca fasciata,slb,1394.0,bathydemersal,True,,180.0,False,True,False,False,True,mammals
+Holothuria (Thymiosycia) thomasi,1980,"Pawson & Caycedo, 1980",241876,Holothuroidea,Holothuriida,200.0,TL,Holothuria thomasi,slb,624.0,reef-associated,False,D1 non-free-swimming/bird,200.0,False,True,False,False,False,invertebrates
+Hydrophis cyanocinctus,1803,"Daudin, 1803",344055,Reptilia/other,Squamata,190.0,TL,Hydrophis cyanocinctus,slb,801.0,reef-associated,False,,190.0,False,True,False,False,True,reptiles
+Hydrophis elegans,1842,"(Gray, 1842)",344057,Reptilia/other,Squamata,234.0,SVL,Hydrophis elegans,slb,74665.0,demersal,False,,280.8,True,True,False,True,True,reptiles
+Hydrophis kingii,1896,"Boulenger, 1896",1377423,Reptilia/other,Squamata,165.0,SVL,Disteira kingii,slb,74665.0,demersal,True,,198.0,False,True,False,False,True,reptiles
+Hydrophis major,1802,"(Shaw, 1802)",1377428,Reptilia/other,Squamata,160.0,SVL,Disteira major,slb,74665.0,demersal,True,,192.0,False,True,False,False,True,reptiles
+Hydrophis ornatus,1842,"(Gray, 1842)",344069,Reptilia/other,Squamata,163.0,SVL,Hydrophis ornatus,slb,78637.0,reef-associated,False,,195.6,False,True,False,False,True,reptiles
+Hydrophis pacificus,1896,"Boulenger, 1896",344070,Reptilia/other,Squamata,185.0,SVL,Hydrophis pacificus,slb,74665.0,demersal,False,,222.0,False,True,False,True,True,reptiles
+Hydrophis spiralis,1802,"(Shaw, 1802)",344074,Reptilia/other,Squamata,1745.0,TL,Hydrophis spiralis,slb,2352.0,reef-associated,False,,1745.0,True,True,True,True,True,reptiles
+Hydrophis stokesii,1846,"(Gray, 1846)",1377417,Reptilia/other,Squamata,160.0,TL,Hydrophis stokesii,slb,801.0,reef-associated,False,,160.0,False,True,False,False,True,reptiles
+Hydrurga leptonyx,1820,"(Blainville, 1820)",231417,Mammalia,Carnivora,360.0,TL,Hydrurga leptonyx,slb,1394.0,bathydemersal,True,,360.0,True,True,True,True,True,mammals
+Hypanus americanus,1928,"(Hildebrand & Schroeder, 1928)",1042856,Elasmobranchii,Myliobatiformes,200.0,WD,Hypanus americanus,fb,3168.0,reef-associated,False,,200.0,False,True,False,False,True,elasmobranchs
+Hypanus brevis,1880,"(Garman, 1880)",1872982,Elasmobranchii,Myliobatiformes,187.0,TL,Dasyatis brevis,fb,40637.0,demersal,False,I1 not accepted in WoRMS,187.0,False,True,False,False,False,elasmobranchs
+Hypanus dipterurus,1880,"(Jordan & Gilbert, 1880)",1042857,Elasmobranchii,Myliobatiformes,167.0,WD,Hypanus dipterurus,fb,122662.0,demersal,False,,167.0,False,True,False,False,True,elasmobranchs
+Hypanus guttatus,1801,"(Bloch & Schneider, 1801)",1042858,Elasmobranchii,Myliobatiformes,200.0,WD,Hypanus guttatus,fb,3168.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Hypanus longus,1880,"(Garman, 1880)",1042860,Elasmobranchii,Myliobatiformes,260.0,TL,Hypanus longus,fb,9254.0,reef-associated,False,,260.0,True,True,False,True,True,elasmobranchs
+Hypanus rudis,1870,"(Günther, 1870)",1042863,Elasmobranchii,Myliobatiformes,320.0,TL,Hypanus rudis,fb,4438.0,demersal,False,,320.0,True,True,True,True,True,elasmobranchs
+Hyperoodon ampullatus,1770,"(Forster, 1770)",343899,Mammalia,Cetartiodactyla,980.0,TL,Hyperoodon ampullatus,slb,1394.0,pelagic,True,,980.0,True,True,True,True,True,mammals
+Hyperoodon planifrons,1882,"Flower, 1882",343900,Mammalia,Cetartiodactyla,780.0,TL,Hyperoodon planifrons,slb,1394.0,pelagic,True,,780.0,True,True,True,True,True,mammals
+Hyporthodus ergastularius,1930,"(Whitley, 1930)",475076,Teleostei,Perciformes,157.0,TL,Hyporthodus ergastularius,fb,5222.0,demersal,False,,157.0,False,True,False,False,True,bony_fish
+Hyporthodus mystacinus,1852,"(Poey, 1852)",475099,Teleostei,Perciformes,160.0,TL,Hyporthodus mystacinus,fb,3244.0,bathydemersal,False,,160.0,False,True,False,False,True,bony_fish
+Hyporthodus nigritus,1855,"(Holbrook, 1855)",475100,Teleostei,Perciformes,230.0,TL,Hyporthodus nigritus,fb,5222.0,demersal,False,,230.0,True,True,False,True,True,bony_fish
+Hyporthodus septemfasciatus,1793,"(Thunberg, 1793)",475102,Teleostei,Perciformes,155.0,TL,Hyporthodus septemfasciatus,fb,40637.0,reef-associated,False,,155.0,False,True,False,False,True,bony_fish
+Icosteus aenigmaticus,1880,"Lockington, 1880",281153,Teleostei,Scombriformes,213.0,TL,Icosteus aenigmaticus,fb,2850.0,bathypelagic,True,,213.0,True,True,False,True,True,bony_fish
+Ijimaia dofleini,1905,"Sauter, 1905",272024,Teleostei,Ateleopodiformes,170.0,SL,Ijimaia dofleini,fb,559.0,bathydemersal,False,,204.0,False,True,False,True,True,bony_fish
+Ijimaia loppei,1922,"Roule, 1922",126330,Teleostei,Ateleopodiformes,200.0,TL,Ijimaia loppei,fb,36731.0,bathydemersal,False,,200.0,False,True,False,False,True,bony_fish
+Inopinoteuthis magna,1885,"(Hoyle, 1885)",1804324,Cephalopoda,Octopoda,170.0,TL,Cirrothauma magna,slb,96968.0,benthopelagic,True,,170.0,False,True,False,False,True,invertebrates
+Istiompax indica,1832,"(Cuvier, 1832)",712905,Teleostei,Carangiformes,465.0,FL,Istiompax indica,fb,40637.0,pelagic-oceanic,True,,558.0,True,True,True,True,True,bony_fish
+Istiophorus albicans,1804,"(Latreille, 1804)",126949,Teleostei,Carangiformes,315.0,TL,Istiophorus albicans,fb,43.0,pelagic-oceanic,True,,315.0,True,True,True,True,True,bony_fish
+Istiophorus platypterus,1792,"(Shaw, 1792)",158812,Teleostei,Carangiformes,348.0,FL,Istiophorus platypterus,fb,40637.0,pelagic-oceanic,True,,417.59999999999997,True,True,True,True,True,bony_fish
+Isurus oxyrinchus,1810,"Rafinesque, 1810",105839,Elasmobranchii,Lamniformes,445.0,TL,Isurus oxyrinchus,fb,106604.0,pelagic-oceanic,True,,445.0,True,True,True,True,True,elasmobranchs
+Isurus paucus,1966,"Guitart, 1966",105840,Elasmobranchii,Lamniformes,427.0,TL,Isurus paucus,fb,106604.0,pelagic-oceanic,True,,427.0,True,True,True,True,True,elasmobranchs
+Kajikia albida,1860,"(Poey, 1860)",712906,Teleostei,Carangiformes,300.0,TL,Kajikia albida,fb,4770.0,pelagic-oceanic,True,,300.0,True,True,False,True,True,bony_fish
+Kajikia audax,1887,"(Philippi, 1887)",712907,Teleostei,Carangiformes,420.0,TL,Kajikia audax,fb,30874.0,pelagic-oceanic,True,,420.0,True,True,True,True,True,bony_fish
+Kogia breviceps,1838,"(de Blainville, 1838)",137113,Mammalia,Cetartiodactyla,340.0,TL,Kogia breviceps,slb,1394.0,pelagic,True,,340.0,True,True,True,True,True,mammals
+Kogia sima,1866,"(Owen, 1866)",159025,Mammalia,Cetartiodactyla,270.0,TL,Kogia sima,slb,1394.0,pelagic,True,,270.0,True,True,False,True,True,mammals
+Lagenodelphis hosei,1956,"Fraser, 1956",137099,Mammalia,Cetartiodactyla,270.0,TL,Lagenodelphis hosei,slb,1394.0,pelagic,True,,270.0,True,True,False,True,True,mammals
+Lagenorhynchus albirostris,1846,"Gray, 1846",137101,Mammalia,Cetartiodactyla,320.0,TL,Lagenorhynchus albirostris,slb,1394.0,pelagic,True,,320.0,True,True,True,True,True,mammals
+Lagenorhynchus obscurus,1828,"(Gray, 1828)",231434,Mammalia,Cetartiodactyla,210.0,TL,Lagenorhynchus obscurus,slb,1394.0,pelagic,True,,210.0,True,True,False,True,True,mammals
+Lamiopsis temminckii,1839,"(Müller & Henle, 1839)",281270,Elasmobranchii,Carcharhiniformes,208.0,TL,Lamiopsis temminckii,fb,121648.0,demersal,False,,208.0,True,True,False,True,True,elasmobranchs
+Lamna ditropis,1947,"Hubbs & Follett, 1947",271421,Elasmobranchii,Lamniformes,305.0,TL,Lamna ditropis,fb,247.0,pelagic-oceanic,True,,305.0,True,True,True,True,True,elasmobranchs
+Lamna nasus,1788,"(Bonnaterre, 1788)",105841,Elasmobranchii,Lamniformes,350.0,TL,Lamna nasus,fb,4645.0,pelagic-oceanic,True,,350.0,True,True,True,True,True,elasmobranchs
+Lamprogrammus shcherbachevi,1993,"Cohen & Rohr, 1993",126673,Teleostei,Ophidiiformes,193.0,SL,Lamprogrammus shcherbachevi,fb,31427.0,benthopelagic,True,,231.6,False,True,False,True,True,bony_fish
+Lates calcarifer,1790,"(Bloch, 1790)",278957,Teleostei,Sphyraeniformes,200.0,TL,Lates calcarifer,fb,7050.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Latimeria chalumnae,1939,"Smith, 1939",217438,Actinistia,Coelacanthiformes,200.0,TL,Latimeria chalumnae,fb,30865.0,demersal,False,,200.0,False,True,False,False,True,invertebrates
+Leionura atun,1791,"(Euphrasen, 1791)",318761,Teleostei,Scombriformes,200.0,SL,Thyrsites atun,fb,3630.0,benthopelagic,True,,240.0,False,True,False,True,True,bony_fish
+Lepidocybium flavobrunneum,1843,"(Smith, 1843)",126863,Teleostei,Scombriformes,200.0,SL,Lepidocybium flavobrunneum,fb,6181.0,benthopelagic,True,,240.0,False,True,False,True,True,bony_fish
+Lepidopus caudatus,1788,"(Euphrasen, 1788)",127088,Teleostei,Scombriformes,210.0,TL,Lepidopus caudatus,fb,36731.0,benthopelagic,True,,210.0,True,True,False,True,True,bony_fish
+Lepidopus fitchi,1987,"Rosenblatt & Wilson, 1987",274018,Teleostei,Scombriformes,210.0,SL,Lepidopus fitchi,fb,9351.0,benthopelagic,True,,252.0,True,True,False,True,True,bony_fish
+Leptonychotes weddellii,1826,"(Lesson, 1826)",195932,Mammalia,Carnivora,330.0,TL,Leptonychotes weddellii,slb,1394.0,bathydemersal,True,,330.0,True,True,True,True,True,mammals
+Leucopleurus acutus,1828,"(Gray, 1828)",1571853,Mammalia,Cetartiodactyla,280.0,TL,Lagenorhynchus acutus,slb,1394.0,pelagic,True,,280.0,True,True,False,True,True,mammals
+Lichia amia,1758,"(Linnaeus, 1758)",126810,Teleostei,Carangiformes,200.0,TL,Lichia amia,fb,57392.0,pelagic-neritic,True,,200.0,False,True,False,False,True,bony_fish
+Lissodelphis borealis,1848,"(Peale, 1848)",254975,Mammalia,Cetartiodactyla,310.0,TL,Lissodelphis borealis,slb,1394.0,pelagic,True,,310.0,True,True,True,True,True,mammals
+Lissodelphis peronii,1804,"(Lacépède, 1804)",231414,Mammalia,Cetartiodactyla,300.0,TL,Lissodelphis peronii,slb,1394.0,pelagic,True,,300.0,True,True,False,True,True,mammals
+Lithognathus lithognathus,1829,"(Cuvier, 1829)",218604,Teleostei,Spariformes,200.0,TL,Lithognathus lithognathus,fb,3198.0,benthopelagic,True,,200.0,False,True,False,False,True,bony_fish
+Lobodon carcinophagus,1842,"(Hombron & Jacquinot, 1842)",344008,Mammalia,Carnivora,260.0,TL,Lobodon carcinophaga,slb,1394.0,pelagic-neritic,True,,260.0,True,True,False,True,True,mammals
+Lophius litulon,1902,"(Jordan, 1902)",272600,Teleostei,Lophiiformes,150.0,SL,Lophius litulon,fb,559.0,bathydemersal,False,,180.0,False,False,False,False,True,bony_fish
+Lophius piscatorius,1758,"Linnaeus, 1758",126555,Teleostei,Lophiiformes,200.0,SL,Lophius piscatorius,fb,4712.0,bathydemersal,False,,240.0,False,True,False,True,True,bony_fish
+Lophotus capellei,1845,"Temminck & Schlegel, 1845",272528,Teleostei,Lampriformes,200.0,SL,Lophotus capellei,fb,559.0,bathypelagic,True,,240.0,False,True,False,True,True,bony_fish
+Lophotus lacepede,1809,"Giorna, 1809",126523,Teleostei,Lampriformes,200.0,TL,Lophotus lacepede,fb,4165.0,bathypelagic,True,,200.0,False,True,False,False,True,bony_fish
+Lutjanus cyanopterus,1828,"(Cuvier, 1828)",159796,Teleostei,Eupercaria incertae sedis1,160.0,TL,Lutjanus cyanopterus,fb,55.0,reef-associated,False,,160.0,False,True,False,False,True,bony_fish
+Lutjanus novemfasciatus,1862,"Gill, 1862",276544,Teleostei,Eupercaria incertae sedis1,170.0,TL,Lutjanus novemfasciatus,fb,9313.0,reef-associated,False,,170.0,False,True,False,False,True,bony_fish
+Lutra lutra,1758,"(Linnaeus, 1758)",137076,Mammalia,Carnivora,1070.0,TL,Lutra lutra,slb,1005.0,pelagic,True,I1 mammal not on SMM list,1070.0,True,True,True,True,False,mammals
+Luvarus imperialis,1810,"Rafinesque, 1810",126974,Teleostei,Acanthuriformes,200.0,TL,Luvarus imperialis,fb,9314.0,pelagic-oceanic,True,,200.0,False,True,False,False,True,bony_fish
+Macrospinosa cuja,1822,"(Hamilton, 1822)",281484,Teleostei,Eupercaria incertae sedis1,152.0,TL,Macrospinosa cuja,fb,1813.0,benthopelagic,True,,152.0,False,True,False,False,True,bony_fish
+Maculabatis astra,2008,"(Last, Manjaji-Matsumoto & Pogonoski, 2008)",1042866,Elasmobranchii,Myliobatiformes,180.0,WD,Maculabatis astra,fb,76963.0,benthopelagic,True,,180.0,False,True,False,False,True,elasmobranchs
+Maculabatis gerrardi,1851,"(Gray, 1851)",1042867,Elasmobranchii,Myliobatiformes,200.0,TL,Maculabatis gerrardi,fb,9840.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Maculabatis macrura,1852,"(Bleeker, 1852)",1468723,Elasmobranchii,Myliobatiformes,220.0,TL,Maculabatis macrura,fb,114953.0,demersal,False,,220.0,True,True,False,True,True,elasmobranchs
+Makaira mazara,1901,"(Jordan & Snyder, 1901)",219729,Teleostei,Carangiformes,500.0,TL,Makaira mazara,fb,30874.0,pelagic-oceanic,True,,500.0,True,True,True,True,True,bony_fish
+Makaira nigricans,1802,"Lacepède, 1802",126950,Teleostei,Carangiformes,500.0,TL,Makaira nigricans,fb,11441.0,pelagic-oceanic,True,,500.0,True,True,True,True,True,bony_fish
+Masturus lanceolatus,1840,"(Liénard, 1840)",127404,Teleostei,Tetraodontiformes,337.0,TL,Masturus lanceolatus,fb,6952.0,bathypelagic,True,,337.0,True,True,True,True,True,bony_fish
+Megachasma pelagios,1983,"Taylor, Compagno & Struhsaker, 1983",281542,Elasmobranchii,Lamniformes,709.0,TL,Megachasma pelagios,fb,85838.0,pelagic-oceanic,True,,709.0,True,True,True,True,True,elasmobranchs
+Megalonibea fusca,1963,"Chu, Lo & Wu, 1963",281544,Teleostei,Eupercaria incertae sedis1,143.0,SL,Megalonibea fusca,fb,559.0,benthopelagic,True,,171.6,False,False,False,False,True,bony_fish
+Megalops atlanticus,1847,"Valenciennes, 1847",126430,Teleostei,Elopiformes,250.0,TL,Megalops atlanticus,fb,2683.0,reef-associated,False,,250.0,True,True,False,True,True,bony_fish
+Megaptera novaeangliae,1781,"(Borowski, 1781)",137092,Mammalia,Cetartiodactyla,1889.76,TL,Megaptera novaeangliae,slb,936.0,pelagic,True,,1889.76,True,True,True,True,True,mammals
+Megatrygon microps,1908,"(Annandale, 1908)",1042870,Elasmobranchii,Myliobatiformes,320.0,TL,Megatrygon microps,fb,9840.0,benthopelagic,True,,320.0,True,True,True,True,True,elasmobranchs
+Merluccius australis,1872,"(Hutton, 1872)",272452,Teleostei,Gadiformes,155.0,SL,Merluccius australis,fb,58452.0,benthopelagic,True,,186.0,False,True,False,False,True,bony_fish
+Mesonychoteuthis hamiltoni,1925,"G. C. Robson, 1925",325299,Cephalopoda,Oegopsida,420.0,TL,Mesonychoteuthis hamiltoni,slb,99323.0,pelagic,True,,420.0,True,True,True,True,True,invertebrates
+Mesoplodon bidens,1804,"(Sowerby, 1804)",137121,Mammalia,Cetartiodactyla,550.0,TL,Mesoplodon bidens,slb,1394.0,pelagic,True,,550.0,True,True,True,True,True,mammals
+Mesoplodon bowdoini,1908,"Andrews, 1908",231430,Mammalia,Cetartiodactyla,470.0,TL,Mesoplodon bowdoini,slb,1394.0,pelagic,True,,470.0,True,True,True,True,True,mammals
+Mesoplodon carlhubbsi,1963,"Moore, 1963",254990,Mammalia,Cetartiodactyla,530.0,TL,Mesoplodon carlhubbsi,slb,1394.0,pelagic,True,,530.0,True,True,True,True,True,mammals
+Mesoplodon densirostris,1817,"(de Blainville, 1817)",137122,Mammalia,Cetartiodactyla,470.0,TL,Mesoplodon densirostris,slb,1394.0,pelagic,True,,470.0,True,True,True,True,True,mammals
+Mesoplodon europaeus,1855,"(Gervais, 1855)",137123,Mammalia,Cetartiodactyla,520.0,TL,Mesoplodon europaeus,slb,1394.0,pelagic,True,,520.0,True,True,True,True,True,mammals
+Mesoplodon ginkgodens,1958,"Nishiwaki & Kamiya, 1958",231407,Mammalia,Cetartiodactyla,490.0,TL,Mesoplodon ginkgodens,slb,1394.0,pelagic,True,,490.0,True,True,True,True,True,mammals
+Mesoplodon grayi,1876,"von Haast, 1876",137124,Mammalia,Cetartiodactyla,560.0,TL,Mesoplodon grayi,slb,1394.0,pelagic,True,,560.0,True,True,True,True,True,mammals
+Mesoplodon hectori,1871,"(Gray, 1871)",137125,Mammalia,Cetartiodactyla,440.0,TL,Mesoplodon hectori,slb,1394.0,pelagic,True,,440.0,True,True,True,True,True,mammals
+Mesoplodon layardii,1865,"(Gray, 1865)",231429,Mammalia,Cetartiodactyla,620.0,TL,Mesoplodon layardii,slb,1394.0,pelagic,True,,620.0,True,True,True,True,True,mammals
+Mesoplodon mirus,1913,"True, 1913",137126,Mammalia,Cetartiodactyla,500.0,TL,Mesoplodon mirus,slb,1394.0,pelagic,True,,500.0,True,True,True,True,True,mammals
+Mesoplodon peruvianus,1991,"Reyes, Mead & Van Waerebeek, 1991",231409,Mammalia,Cetartiodactyla,370.0,TL,Mesoplodon peruvianus,slb,1394.0,pelagic,True,,370.0,True,True,True,True,True,mammals
+Mesoplodon stejnegeri,1885,"True, 1885",254991,Mammalia,Cetartiodactyla,530.0,TL,Mesoplodon stejnegeri,slb,1394.0,pelagic,True,,530.0,True,True,True,True,True,mammals
+Millepora platyphylla,1834,"Hemprich & Ehrenberg, 1834",210730,Hydrozoa,Anthoathecata,300.0,WD,Millepora platyphylla,slb,269.0,reef-associated,False,D1 non-free-swimming/bird,300.0,True,True,False,True,False,invertebrates
+Mirapinna esau,1956,"Bertelsen & Marshall, 1956",126410,Teleostei,Beryciformes,237.0,SL,Procetichthys kreffti,fb,35509.0,bathypelagic,True,,284.4,True,True,False,True,True,bony_fish
+Mirounga angustirostris,1866,"(Gill, 1866)",255018,Mammalia,Carnivora,500.0,TL,Mirounga angustirostris,slb,1394.0,pelagic-neritic,True,,500.0,True,True,True,True,True,mammals
+Mirounga leonina,1758,"(Linnaeus, 1758)",231413,Mammalia,Carnivora,685.0,TL,Mirounga leonina,slb,99323.0,pelagic-neritic,True,,685.0,True,True,True,True,True,mammals
+Mitsukurina owstoni,1898,"Jordan, 1898",105842,Elasmobranchii,Lamniformes,617.0,TL,Mitsukurina owstoni,fb,83323.0,bathydemersal,False,,617.0,True,True,True,True,True,elasmobranchs
+Mobula alfredi,1868,"(Krefft, 1868)",1042871,Elasmobranchii,Myliobatiformes,450.0,WD,Mobula alfredi,fb,,benthopelagic,True,,450.0,True,True,True,True,True,elasmobranchs
+Mobula birostris,1792,"(Walbaum, 1792)",1026118,Elasmobranchii,Myliobatiformes,910.0,WD,Mobula birostris,fb,58048.0,reef-associated,False,,910.0,True,True,True,True,True,elasmobranchs
+Mobula hypostoma,1831,"(Bancroft, 1831)",158530,Elasmobranchii,Myliobatiformes,230.0,WD,Mobula hypostoma,fb,126011.0,pelagic-neritic,True,,230.0,True,True,False,True,True,elasmobranchs
+Mobula mobular,1788,"(Bonnaterre, 1788)",105858,Elasmobranchii,Myliobatiformes,520.0,WD,Mobula mobular,fb,4442.0,pelagic-neritic,True,,520.0,True,True,True,True,True,elasmobranchs
+Mobula munkiana,1987,"Notarbartolo-di-Sciara, 1987",271482,Elasmobranchii,Myliobatiformes,220.0,WD,Mobula munkiana,fb,28023.0,pelagic-oceanic,True,,220.0,True,True,False,True,True,elasmobranchs
+Mobula tarapacana,1892,"(Philippi, 1892)",105859,Elasmobranchii,Myliobatiformes,328.0,WD,Mobula tarapacana,fb,58048.0,reef-associated,False,,328.0,True,True,True,True,True,elasmobranchs
+Mobula thurstoni,1908,"(Lloyd, 1908)",217430,Elasmobranchii,Myliobatiformes,220.0,WD,Mobula thurstoni,fb,2850.0,pelagic-oceanic,True,,220.0,True,True,False,True,True,elasmobranchs
+Mola alexandrini,1839,"(Ranzani, 1839)",1329867,Teleostei,Tetraodontiformes,330.0,TL,Mola alexandrini,fb,132224.0,pelagic-oceanic,True,,330.0,True,True,True,True,True,bony_fish
+Mola mola,1758,"(Linnaeus, 1758)",127405,Teleostei,Tetraodontiformes,333.0,TL,Mola mola,fb,26340.0,pelagic-oceanic,True,,333.0,True,True,True,True,True,bony_fish
+Mola tecta,2017,"Nyegaard, Sawai, Gemmell, Gillum, Loneragan, Yamanoue & Stewart, 2017",1042750,Teleostei,Tetraodontiformes,242.0,TL,Mola tecta,fb,115933.0,pelagic-oceanic,True,,242.0,True,True,False,True,True,bony_fish
+Molva dypterygia,1784,"(Pennant, 1784)",126459,Teleostei,Gadiformes,155.0,TL,Molva dypterygia,fb,1371.0,demersal,False,,155.0,False,True,False,False,True,bony_fish
+Molva molva,1758,"(Linnaeus, 1758)",126461,Teleostei,Gadiformes,200.0,TL,Molva molva,fb,1371.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Monachus monachus,1779,"(Hermann, 1779)",137081,Mammalia,Carnivora,280.0,TL,Monachus monachus,slb,1394.0,bathydemersal,True,,280.0,True,True,False,True,True,mammals
+Monodon monoceros,1758,"Linnaeus, 1758",137116,Mammalia,Cetartiodactyla,470.0,TL,Monodon monoceros,slb,1394.0,pelagic,True,,470.0,True,True,True,True,True,mammals
+Morone saxatilis,1792,"(Walbaum, 1792)",151179,Teleostei,Moroniformes,200.0,TL,Morone saxatilis,fb,86798.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Muraenesox bagio,1822,"(Hamilton, 1822)",220037,Teleostei,Anguilliformes,200.0,TL,Muraenesox bagio,fb,559.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Muraenesox cinereus,1775,"(Forsskål, 1775)",126296,Teleostei,Anguilliformes,220.0,TL,Muraenesox cinereus,fb,559.0,demersal,False,,220.0,True,True,False,True,True,bony_fish
+Mustelus antarcticus,1870,"Günther, 1870",271380,Elasmobranchii,Carcharhiniformes,175.0,TL,Mustelus antarcticus,fb,244.0,demersal,False,,175.0,False,True,False,False,True,elasmobranchs
+Mustelus asterias,1821,"Cloquet, 1821",105821,Elasmobranchii,Carcharhiniformes,154.0,TL,Mustelus asterias,fb,86318.0,demersal,False,,154.0,False,True,False,False,True,elasmobranchs
+Mustelus lenticulatus,1932,"Phillipps, 1932",271388,Elasmobranchii,Carcharhiniformes,151.0,TL,Mustelus lenticulatus,fb,9072.0,demersal,False,,151.0,False,True,False,False,True,elasmobranchs
+Mustelus lunulatus,1882,"Jordan & Gilbert, 1882",271389,Elasmobranchii,Carcharhiniformes,175.0,TL,Mustelus lunulatus,fb,96339.0,demersal,False,,175.0,False,True,False,False,True,elasmobranchs
+Mustelus manazo,1854,"Bleeker, 1854",214561,Elasmobranchii,Carcharhiniformes,220.0,TL,Mustelus manazo,fb,4883.0,demersal,False,,220.0,True,True,False,True,True,elasmobranchs
+Mustelus mustelus,1758,"(Linnaeus, 1758)",105822,Elasmobranchii,Carcharhiniformes,200.0,TL,Mustelus mustelus,fb,27000.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Mustelus punctulatus,1827,"Risso, 1827",105823,Elasmobranchii,Carcharhiniformes,190.0,TL,Mustelus punctulatus,fb,,demersal,False,,190.0,False,True,False,False,True,elasmobranchs
+Mycteroperca jordani,1889,"(Jenkins & Evermann, 1889)",273879,Teleostei,Perciformes,198.0,TL,Mycteroperca jordani,fb,2850.0,reef-associated,False,,198.0,False,True,False,False,True,bony_fish
+Myliobatis aquila,1758,"(Linnaeus, 1758)",105860,Elasmobranchii,Myliobatiformes,183.0,WD,Myliobatis aquila,fb,4440.0,benthopelagic,True,,183.0,False,True,False,False,True,elasmobranchs
+Myliobatis californica,1865,"Gill, 1865",271485,Elasmobranchii,Myliobatiformes,180.0,WD,Myliobatis californica,fb,2850.0,demersal,False,,180.0,False,True,False,False,True,elasmobranchs
+Nebrius ferrugineus,1831,"(Lesson, 1831)",220030,Elasmobranchii,Orectolobiformes,320.0,TL,Nebrius ferrugineus,fb,247.0,reef-associated,False,,320.0,True,True,True,True,True,elasmobranchs
+Negaprion acutidens,1837,"(Rüppell, 1837)",217356,Elasmobranchii,Carcharhiniformes,380.0,TL,Negaprion acutidens,fb,5213.0,reef-associated,False,,380.0,True,True,True,True,True,elasmobranchs
+Negaprion brevirostris,1868,"(Poey, 1868)",105800,Elasmobranchii,Carcharhiniformes,340.0,TL,Negaprion brevirostris,fb,26938.0,reef-associated,False,,340.0,True,True,True,True,True,elasmobranchs
+Nematistius pectoralis,1862,"Gill, 1862",281664,Teleostei,Carangiformes,163.0,FL,Nematistius pectoralis,fb,40637.0,demersal,False,,195.6,False,True,False,False,True,bony_fish
+Nemichthys larseni,1978,"Nielsen & Smith, 1978",271905,Teleostei,Anguilliformes,160.6999969482422,TL,Nemichthys larseni,fb,40789.0,bathypelagic,True,,160.6999969482422,False,True,False,False,True,bony_fish
+Nemopilema nomurai,1922,"Kishinouye, 1922",290453,Scyphozoa,Rhizostomeae,200.0,WD,Nemopilema nomurai,slb,99323.0,pelagic,True,,200.0,False,True,False,False,True,invertebrates
+Neomonachus schauinslandi,1905,"(Matschie, 1905)",1663107,Mammalia,Carnivora,240.0,TL,Monachus schauinslandi,slb,1394.0,bathydemersal,True,,240.0,True,True,False,True,True,mammals
+Neomonachus tropicalis,1850,"(J.E. Gray, 1850)",1663105,Mammalia,Carnivora,240.0,TL,Monachus tropicalis,slb,1394.0,bathydemersal,True,,240.0,True,True,False,True,True,mammals
+Neophoca cinerea,1816,"(Péron, 1816)",255001,Mammalia,Carnivora,250.0,TL,Neophoca cinerea,slb,1394.0,bathydemersal,True,,250.0,True,True,False,True,True,mammals
+Neophocaena phocaenoides,1829,"(Cuvier, 1829)",254985,Mammalia,Cetartiodactyla,227.0,TL,Neophocaena phocaenoides,slb,81030.0,pelagic,True,,227.0,True,True,False,True,True,mammals
+Nesiarchus nasutus,1862,"Johnson, 1862",126865,Teleostei,Scombriformes,130.0,SL,Nesiarchus nasutus,fb,6181.0,benthopelagic,True,,156.0,False,False,False,False,True,bony_fish
+Netuma thalassina,1837,"(Rüppell, 1837)",281745,Teleostei,Siluriformes,185.0,TL,Netuma thalassina,fb,30573.0,demersal,False,,185.0,False,True,False,False,True,bony_fish
+Notorynchus cepedianus,1807,"(Péron, 1807)",217628,Elasmobranchii,Hexanchiformes,300.0,TL,Notorynchus cepedianus,fb,5578.0,demersal,False,,300.0,True,True,False,True,True,elasmobranchs
+Octopus vulgaris,1797,"Cuvier, 1797",140605,Cephalopoda,Octopoda,180.0,TL,Octopus vulgaris,slb,104052.0,reef-associated,False,,180.0,False,True,False,False,True,invertebrates
+Odobenus rosmarus,1758,"(Linnaeus, 1758)",137077,Mammalia,Carnivora,380.0,TL,Odobenus rosmarus,slb,99323.0,bathydemersal,True,,380.0,True,True,True,True,True,mammals
+Odontaspis ferox,1810,"(Risso, 1810)",105844,Elasmobranchii,Lamniformes,450.0,TL,Odontaspis ferox,fb,89422.0,benthopelagic,True,,450.0,True,True,True,True,True,elasmobranchs
+Odontaspis noronhai,1955,"(Maul, 1955)",105845,Elasmobranchii,Lamniformes,367.0,TL,Odontaspis noronhai,fb,247.0,pelagic-oceanic,True,,367.0,True,True,True,True,True,elasmobranchs
+Ommatophoca rossii,1844,"Gray, 1844",231412,Mammalia,Carnivora,240.0,TL,Ommatophoca rossii,slb,1394.0,bathydemersal,True,,240.0,True,True,False,True,True,mammals
+Onykia robusta,1876,"(A. E. Verrill, 1876)",410385,Cephalopoda,Oegopsida,200.0,ML,Onykia robusta,slb,275.0,pelagic,True,,240.0,False,True,False,True,True,invertebrates
+Ophichthus ophis,1758,"(Linnaeus, 1758)",126315,Teleostei,Anguilliformes,210.0,TL,Ophichthus ophis,fb,26938.0,demersal,False,,210.0,True,True,False,True,True,bony_fish
+Ophichthus rex,1980,"Böhlke & Caruso, 1980",271977,Teleostei,Anguilliformes,211.0,TL,Ophichthus rex,fb,7251.0,demersal,False,,211.0,True,True,False,True,True,bony_fish
+Ophiodon elongatus,1854,"Girard, 1854",240745,Teleostei,Perciformes,152.0,TL,Ophiodon elongatus,fb,2850.0,demersal,False,,152.0,False,True,False,False,True,bony_fish
+Ophisurus macrorhynchos,1853,"Bleeker, 1853",271992,Teleostei,Anguilliformes,207.0,TL,Ophisurus macrorhynchos,fb,83530.0,demersal,False,,207.0,True,True,False,True,True,bony_fish
+Ophisurus serpens,1758,"(Linnaeus, 1758)",126317,Teleostei,Anguilliformes,250.0,TL,Ophisurus serpens,fb,3972.0,demersal,False,,250.0,True,True,False,True,True,bony_fish
+Orcaella brevirostris,1866,"(Owen in Gray, 1866)",148732,Mammalia,Cetartiodactyla,275.0,TL,Orcaella brevirostris,slb,1394.0,pelagic,True,,275.0,True,True,False,True,True,mammals
+Orcaella heinsohni,2005,"Beasley, Robertson & Arnold, 2005",343990,Mammalia,Cetartiodactyla,270.0,TL,Orcaella heinsohni,slb,78832.0,pelagic,True,,270.0,True,True,False,True,True,mammals
+Orcinus orca,1758,"(Linnaeus, 1758)",137102,Mammalia,Cetartiodactyla,980.0,TL,Orcinus orca,slb,1394.0,pelagic,True,,980.0,True,True,True,True,True,mammals
+Orcynopsis unicolor,1817,"(Geoffroy Saint-Hilaire, 1817)",127019,Teleostei,Scombriformes,130.0,FL,Orcynopsis unicolor,fb,168.0,pelagic-neritic,True,,156.0,False,False,False,False,True,bony_fish
+Orectolobus halei,1940,"Whitley, 1940",398229,Elasmobranchii,Orectolobiformes,256.0,TL,Orectolobus halei,fb,106604.0,demersal,False,,256.0,True,True,False,True,True,elasmobranchs
+Orectolobus maculatus,1788,"(Bonnaterre, 1788)",281931,Elasmobranchii,Orectolobiformes,320.0,TL,Orectolobus maculatus,fb,247.0,reef-associated,False,,320.0,True,True,True,True,True,elasmobranchs
+Orectolobus ornatus,1883,"(De Vis, 1883)",281932,Elasmobranchii,Orectolobiformes,290.0,TL,Orectolobus ornatus,fb,6871.0,reef-associated,False,,290.0,True,True,False,True,True,elasmobranchs
+Otaria byronia,1820,"(de Blainville, 1820)",344630,Mammalia,Carnivora,260.0,TL,Otaria flavescens,slb,1394.0,bathydemersal,True,,260.0,True,True,False,True,True,mammals
+Otolithoides biauritus,1849,"(Cantor, 1849)",281949,Teleostei,Eupercaria incertae sedis1,160.0,SL,Otolithoides biauritus,fb,9772.0,demersal,False,,192.0,False,True,False,False,True,bony_fish
+Otolithoides pama,1822,"(Hamilton, 1822)",281950,Teleostei,Eupercaria incertae sedis1,160.0,TL,Otolithoides pama,fb,7050.0,benthopelagic,True,,160.0,False,True,False,False,True,bony_fish
+Pagophilus groenlandicus,1777,"(Erxleben, 1777)",159019,Mammalia,Carnivora,190.0,TL,Pagophilus groenlandicus,slb,1394.0,bathydemersal,True,,190.0,False,True,False,False,True,mammals
+Parahucho perryi,1856,"(Brevoort, 1856)",320038,Teleostei,Salmoniformes,200.0,TL,Parahucho perryi,fb,559.0,benthopelagic,True,,200.0,False,True,False,False,True,bony_fish
+Paralichthys californicus,1859,"(Ayres, 1859)",275809,Teleostei,Pleuronectiformes,152.0,TL,Paralichthys californicus,fb,2850.0,demersal,False,,152.0,False,True,False,False,True,bony_fish
+Parupeneus inayatae,2018,"Uiblein & Fahmi, 2018",1509650,Teleostei,Mulliformes,150.0,SL,Parupeneus inayatae,fb,119514.0,demersal,False,,180.0,False,False,False,False,True,bony_fish
+Pastinachus ater,1883,"(Macleay, 1883)",1019891,Elasmobranchii,Myliobatiformes,200.0,WD,Pastinachus ater,fb,114953.0,reef-associated,False,,200.0,False,True,False,False,True,elasmobranchs
+Pastinachus sephen,1775,"(Forsskål, 1775)",217419,Elasmobranchii,Myliobatiformes,183.0,WD,Pastinachus sephen,fb,37816.0,reef-associated,False,,183.0,False,True,False,False,True,elasmobranchs
+Pateobatis fai,1906,"(Jordan & Seale, 1906)",1043416,Elasmobranchii,Myliobatiformes,183.0,TL,Pateobatis fai,fb,40637.0,reef-associated,False,,183.0,False,True,False,False,True,elasmobranchs
+Pelecanus conspicillatus,1824,"Temminck, 1824",343934,Aves,Pelecaniformes,183.0,TL,Pelecanus conspicillatus,slb,8812.0,others,False,D1 non-free-swimming/bird,183.0,False,True,False,False,False,invertebrates
+Pelecanus crispus,1832,"Bruch, 1832",137175,Aves,Pelecaniformes,180.0,TL,Pelecanus crispus,slb,8812.0,others,False,D1 non-free-swimming/bird,180.0,False,True,False,False,False,invertebrates
+Pelecanus erythrorhynchos,1789,"Gmelin, 1789",159058,Aves,Pelecaniformes,178.0,TL,Pelecanus erythrorhynchos,slb,8812.0,others,False,D1 non-free-swimming/bird,178.0,False,True,False,False,False,invertebrates
+Pelecanus onocrotalus,1758,"Linnaeus, 1758",137176,Aves,Pelecaniformes,175.0,TL,Pelecanus onocrotalus,slb,8812.0,others,False,D1 non-free-swimming/bird,175.0,False,True,False,False,False,invertebrates
+Pelecanus philippensis,1789,"Gmelin, 1789",343936,Aves,Pelecaniformes,152.0,TL,Pelecanus philippensis,slb,8812.0,others,False,D1 non-free-swimming/bird,152.0,False,True,False,False,False,invertebrates
+Pelecanus thagus,1782,"Molina, 1782",1298001,Aves,Pelecaniformes,152.0,TL,Pelecanus thagus,slb,8812.0,others,False,D1 non-free-swimming/bird,152.0,False,True,False,False,False,invertebrates
+Peponocephala electra,1846,"(Gray, 1846)",137103,Mammalia,Cetartiodactyla,275.0,TL,Peponocephala electra,slb,936.0,pelagic,True,,275.0,True,True,False,True,True,mammals
+Petrus rupestris,1830,"(Valenciennes, 1830)",218611,Teleostei,Spariformes,200.0,TL,Petrus rupestris,fb,3198.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Phoca largha,1811,"Pallas, 1811",255021,Mammalia,Carnivora,170.0,TL,Phoca largha,slb,1394.0,bathydemersal,True,,170.0,False,True,False,False,True,mammals
+Phoca vitulina,1758,"Linnaeus, 1758",137084,Mammalia,Carnivora,190.0,TL,Phoca vitulina,slb,1394.0,bathydemersal,True,,190.0,False,True,False,False,True,mammals
+Phocarctos hookeri,1844,"(Gray, 1844)",231422,Mammalia,Carnivora,330.0,TL,Phocarctos hookeri,slb,1394.0,bathydemersal,True,,330.0,True,True,True,True,True,mammals
+Phocoena dioptrica,1912,"Lahille, 1912",254971,Mammalia,Cetartiodactyla,230.0,TL,Phocoena dioptrica,slb,1394.0,pelagic,True,,230.0,True,True,False,True,True,mammals
+Phocoena phocoena,1758,"(Linnaeus, 1758)",137117,Mammalia,Cetartiodactyla,200.0,TL,Phocoena phocoena,slb,1394.0,pelagic,True,,200.0,False,True,False,False,True,mammals
+Phocoena spinipinnis,1865,"(Burmeister, 1865)",343898,Mammalia,Cetartiodactyla,200.0,TL,Phocoena spinipinnis,slb,1394.0,pelagic,True,,200.0,False,True,False,False,True,mammals
+Phocoenoides dalli,1885,"(True, 1885)",254987,Mammalia,Cetartiodactyla,240.0,TL,Phocoenoides dalli,slb,1394.0,pelagic,True,,240.0,True,True,False,True,True,mammals
+Physeter macrocephalus,1758,"Linnaeus, 1758",137119,Mammalia,Cetartiodactyla,2400.0,TL,Physeter macrocephalus,slb,99323.0,pelagic,True,,2400.0,True,True,True,True,True,mammals
+Pinnoctopus cordiformis,1832,"(Quoy & Gaimard, 1832)",342381,Cephalopoda,Octopoda,200.0,TL,Pinnoctopus cordiformis,slb,122140.0,reef-associated,False,,200.0,False,True,False,False,True,invertebrates
+Plesiobatis daviesi,1967,"(Wallace, 1967)",220089,Elasmobranchii,Myliobatiformes,270.0,TL,Plesiobatis daviesi,fb,3263.0,bathydemersal,False,,270.0,True,True,False,True,True,elasmobranchs
+Pliotrema warreni,1906,"Regan, 1906",217372,Elasmobranchii,Pristiophoriformes,170.0,TL,Pliotrema warreni,fb,5578.0,demersal,False,,170.0,False,True,False,False,True,elasmobranchs
+Poecilopsetta multiradiata,2010,"Kawai, Amaoka & Séret, 2010",475040,Teleostei,Pleuronectiformes,155.0,SL,Poecilopsetta multiradiata,fb,84061.0,bathydemersal,False,,186.0,False,True,False,False,True,bony_fish
+Pogonias cromis,1766,"(Linnaeus, 1766)",159333,Teleostei,Eupercaria incertae sedis1,170.0,TL,Pogonias cromis,fb,7251.0,demersal,False,,170.0,False,True,False,False,True,bony_fish
+Polydactylus macrochir,1867,"(Günther, 1867)",276590,Teleostei,Polynemiformes,170.0,FL,Polydactylus macrochir,fb,6390.0,demersal,False,,204.0,False,True,False,True,True,bony_fish
+Polydactylus quadrifilis,1829,"(Cuvier, 1829)",276599,Teleostei,Polynemiformes,200.0,TL,Polydactylus quadrifilis,fb,57402.0,demersal,False,,200.0,False,True,False,False,True,bony_fish
+Polyprion americanus,1801,"(Bloch & Schneider, 1801)",126998,Teleostei,Pempheriformes,210.0,TL,Polyprion americanus,fb,7251.0,demersal,False,,210.0,True,True,False,True,True,bony_fish
+Polyprion oxygeneios,1801,"(Schneider & Forster, 1801)",221430,Teleostei,Pempheriformes,160.0,TL,Polyprion oxygeneios,fb,89467.0,demersal,False,,160.0,False,True,False,False,True,bony_fish
+Pontoporia blainvillei,1844,"(Gervais & d'Orbigny, 1844)",254964,Mammalia,Cetartiodactyla,177.0,TL,Pontoporia blainvillei,slb,1394.0,pelagic,True,,177.0,False,True,False,False,True,mammals
+Prionace glauca,1758,"(Linnaeus, 1758)",105801,Elasmobranchii,Carcharhiniformes,400.0,TL,Prionace glauca,fb,35388.0,pelagic-oceanic,True,,400.0,True,True,True,True,True,elasmobranchs
+Pristis clavata,1906,"Garman, 1906",271422,Elasmobranchii,Rhinopristiformes,318.0,TL,Pristis clavata,fb,116378.0,demersal,False,,318.0,True,True,True,True,True,elasmobranchs
+Pristis pectinata,1794,"Latham, 1794",105848,Elasmobranchii,Rhinopristiformes,760.0,TL,Pristis pectinata,fb,6871.0,demersal,False,,760.0,True,True,True,True,True,elasmobranchs
+Pristis pristis,1758,"(Linnaeus, 1758)",105849,Elasmobranchii,Rhinopristiformes,750.0,TL,Pristis pristis|Pristis microdon|Pristis perotteti,fb,57708.0,demersal,True,,750.0,True,True,True,True,True,elasmobranchs
+Pristis zijsron,1851,"Bleeker, 1851",217375,Elasmobranchii,Rhinopristiformes,730.0,TL,Pristis zijsron,fb,5578.0,demersal,False,,730.0,True,True,True,True,True,elasmobranchs
+Protonibea diacanthus,1802,"(Lacepède, 1802)",282382,Teleostei,Eupercaria incertae sedis1,165.0,TL,Protonibea diacanthus,fb,121653.0,demersal,False,,165.0,False,True,False,False,True,bony_fish
+Psephurus gladius,1862,"(Martens, 1862)",1021135,Chondrostei,Acipenseriformes,300.0,TL,Psephurus gladius,fb,28581.0,demersal,False,,300.0,True,True,False,True,True,bony_fish
+Pseudobatos productus,1854,"(Ayres, 1854)",1043469,Elasmobranchii,Rhinopristiformes,170.0,TL,Pseudobatos productus,fb,48844.0,demersal,False,,170.0,False,True,False,False,True,elasmobranchs
+Pseudorca crassidens,1846,"(Owen, 1846)",137104,Mammalia,Cetartiodactyla,600.0,TL,Pseudorca crassidens,slb,1394.0,pelagic,True,,600.0,True,True,True,True,True,mammals
+Pseudotolithus senegallus,1830,"(Cuvier, 1830)",273787,Teleostei,Eupercaria incertae sedis1,230.0,TL,Pseudotolithus senegallus,fb,2683.0,demersal,False,,230.0,True,True,False,True,True,bony_fish
+Pseudotriakis microdon,1868,"de Brito Capello, 1868",105805,Elasmobranchii,Carcharhiniformes,295.0,TL,Pseudotriakis microdon,fb,244.0,bathydemersal,False,,295.0,True,True,False,True,True,elasmobranchs
+Pusa hispida,1775,"(Schreber, 1775)",159021,Mammalia,Carnivora,165.0,TL,Pusa hispida,slb,1394.0,bathydemersal,True,,165.0,False,True,False,False,True,mammals
+Rachycentron canadum,1766,"(Linnaeus, 1766)",127006,Teleostei,Carangiformes,200.0,TL,Rachycentron canadum,fb,10790.0,reef-associated,False,,200.0,False,True,False,False,True,bony_fish
+Regalecus glesne,1772,"Ascanius, 1772",126525,Teleostei,Lampriformes,800.0,TL,Regalecus glesne,fb,92949.0,pelagic-oceanic,True,,800.0,True,True,True,True,True,bony_fish
+Regalecus russellii,1816,"(Cuvier, 1816)",400491,Teleostei,Lampriformes,800.0,TL,Regalecus russellii,fb,92949.0,bathypelagic,True,,800.0,True,True,True,True,True,bony_fish
+Rhina ancylostomus,1801,"Bloch & Schneider, 1801",148846,Elasmobranchii,Rhinopristiformes,300.0,TL,Rhina ancylostomus,fb,58784.0,reef-associated,False,,300.0,True,True,False,True,True,elasmobranchs
+Rhincodon typus,1828,"Smith, 1828",105847,Elasmobranchii,Orectolobiformes,2000.0,TL,Rhincodon typus,fb,48722.0,pelagic-oceanic,True,,2000.0,True,True,True,True,True,elasmobranchs
+Rhinobatos rhinobatos,1758,"(Linnaeus, 1758)",105898,Elasmobranchii,Rhinopristiformes,185.0,TL,Rhinobatos rhinobatos,fb,127374.0,demersal,False,,185.0,False,True,False,False,True,elasmobranchs
+Rhinochimaera pacifica,1895,"(Mitsukuri, 1895)",271420,Holocephali,Chimaeriformes,159.0,TL,Rhinochimaera pacifica,fb,122636.0,bathydemersal,False,,159.0,False,True,False,False,True,elasmobranchs
+Rhinoptera javanica,1841,"Müller & Henle, 1841",217429,Elasmobranchii,Myliobatiformes,165.0,WD,Rhinoptera javanica,fb,114953.0,reef-associated,False,,165.0,False,True,False,False,True,elasmobranchs
+Rhinoptera marginata,1817,"(Geoffroy Saint-Hilaire, 1817)",105862,Elasmobranchii,Myliobatiformes,200.0,WD,Rhinoptera marginata,fb,6678.0,benthopelagic,True,,200.0,False,True,False,False,True,elasmobranchs
+Rhizoprionodon acutus,1837,"(Rüppell, 1837)",105802,Elasmobranchii,Carcharhiniformes,175.0,TL,Rhizoprionodon acutus,fb,12693.0,benthopelagic,True,,175.0,False,True,False,False,True,elasmobranchs
+Rhizoprionodon longurio,1882,"(Jordan & Gilbert, 1882)",271327,Elasmobranchii,Carcharhiniformes,154.0,TL,Rhizoprionodon longurio,fb,244.0,benthopelagic,True,,154.0,False,True,False,False,True,elasmobranchs
+Rhynchobatus australiae,1939,"Whitley, 1939",278217,Elasmobranchii,Rhinopristiformes,300.0,TL,Rhynchobatus australiae,fb,114953.0,demersal,False,,300.0,True,True,False,True,True,elasmobranchs
+Rhynchobatus djiddensis,1775,"(Forsskål, 1775)",217378,Elasmobranchii,Rhinopristiformes,310.0,TL,Rhynchobatus djiddensis,fb,5578.0,reef-associated,False,,310.0,True,True,True,True,True,elasmobranchs
+Rhynchobatus laevis,1801,"(Bloch & Schneider, 1801)",278218,Elasmobranchii,Rhinopristiformes,270.0,TL,Rhynchobatus laevis,fb,106604.0,demersal,False,,270.0,True,True,False,True,True,elasmobranchs
+Rhynchobatus luebberti,1915,"Ehrenbaum, 1915",278219,Elasmobranchii,Rhinopristiformes,300.0,TL,Rhynchobatus luebberti,fb,2683.0,demersal,False,,300.0,True,True,False,True,True,elasmobranchs
+Rhynchobatus mononoke,2020,"Koeda, Itou, Yamada & Motomura, 2020",1523828,Elasmobranchii,Rhinopristiformes,200.0,TL,Rhynchobatus mononoke,fb,123186.0,pelagic-neritic,True,,200.0,False,True,False,False,True,elasmobranchs
+Rhynchobatus palpebratus,2008,"Compagno & Last, 2008",398283,Elasmobranchii,Rhinopristiformes,262.0,TL,Rhynchobatus palpebratus,fb,114953.0,demersal,False,,262.0,True,True,False,True,True,elasmobranchs
+Rhynchobatus springeri,2010,"Compagno & Last, 2010",712388,Elasmobranchii,Rhinopristiformes,215.0,TL,Rhynchobatus springeri,fb,84284.0,pelagic-neritic,True,,215.0,True,True,False,True,True,elasmobranchs
+Rhynchorhina mauritaniensis,2016,"Séret & Naylor, 2016",1043636,Elasmobranchii,Rhinopristiformes,224.0,TL,Rhynchorhina mauritaniensis,fb,109576.0,pelagic-neritic,True,,224.0,True,True,False,True,True,elasmobranchs
+Rostroraja alba,1803,"(Lacepède, 1803)",105896,Elasmobranchii,Rajiformes,230.0,TL,Rostroraja alba,fb,11284.0,demersal,False,,230.0,True,True,False,True,True,elasmobranchs
+Ruvettus pretiosus,1833,"Cocco, 1833",126867,Teleostei,Scombriformes,300.0,TL,Ruvettus pretiosus,fb,5951.0,benthopelagic,True,,300.0,True,True,False,True,True,bony_fish
+Saccopharynx ampullaceus,1827,"(Harwood, 1827)",127171,Teleostei,Anguilliformes,161.0,TL,Saccopharynx ampullaceus,fb,27000.0,bathypelagic,True,,161.0,False,True,False,False,True,bony_fish
+Sagmatias australis,1849,"(Peale, 1849)",1571884,Mammalia,Cetartiodactyla,216.0,TL,Lagenorhynchus australis|Lagenorhynchus cruciger,slb,1394.0,pelagic,True,,216.0,True,True,False,True,True,mammals
+Sagmatias obliquidens,1865,"(Gill, 1865)",1571909,Mammalia,Cetartiodactyla,250.0,TL,Lagenorhynchus obliquidens,slb,1394.0,pelagic,True,,250.0,True,True,False,True,True,mammals
+Salmo trutta,1758,"Linnaeus, 1758",127187,Teleostei,Salmoniformes,140.0,SL,Salmo trutta,fb,682.0,pelagic-neritic,True,,168.0,False,False,False,False,True,bony_fish
+Sarda australis,1881,"(MacLeay, 1881)",273809,Teleostei,Scombriformes,180.0,FL,Sarda australis,fb,40637.0,pelagic-neritic,True,,216.0,False,True,False,True,True,bony_fish
+Sciades parkeri,1832,"(Traill, 1832)",712442,Teleostei,Siluriformes,190.0,TL,Sciades parkeri,fb,86589.0,demersal,False,,190.0,False,True,False,False,True,bony_fish
+Sciaenops ocellatus,1766,"(Linnaeus, 1766)",159335,Teleostei,Eupercaria incertae sedis1,155.0,TL,Sciaenops ocellatus,fb,3702.0,demersal,False,,155.0,False,True,False,False,True,bony_fish
+Scomberomorus cavalla,1829,"(Cuvier, 1829)",159340,Teleostei,Scombriformes,184.0,TL,Scomberomorus cavalla,fb,9710.0,pelagic-neritic,True,,184.0,False,True,False,False,True,bony_fish
+Scomberomorus commerson,1800,"(Lacepède, 1800)",127024,Teleostei,Scombriformes,240.0,FL,Scomberomorus commerson,fb,5765.0,pelagic-neritic,True,,288.0,True,True,False,True,True,bony_fish
+Scomberomorus koreanus,1915,"(Kishinouye, 1915)",273813,Teleostei,Scombriformes,150.0,FL,Scomberomorus koreanus,fb,168.0,pelagic-neritic,True,,180.0,False,False,False,False,True,bony_fish
+Scomberomorus regalis,1793,"(Bloch, 1793)",273819,Teleostei,Scombriformes,183.0,TL,Scomberomorus regalis,fb,26340.0,reef-associated,False,,183.0,False,True,False,False,True,bony_fish
+Scomberomorus sinensis,1800,"(Lacepède, 1800)",273822,Teleostei,Scombriformes,247.0,TL,Scomberomorus sinensis,fb,83530.0,pelagic-neritic,True,,247.0,True,True,False,True,True,bony_fish
+Scyliorhinus stellaris,1758,"(Linnaeus, 1758)",105815,Elasmobranchii,Carcharhiniformes,170.0,TL,Scyliorhinus stellaris,fb,26999.0,reef-associated,False,,170.0,False,True,False,False,True,elasmobranchs
+Scymnodon ichiharai,1984,"Yano & Tanaka, 1984",299099,Elasmobranchii,Squaliformes,151.10000610351562,TL,Scymnodon ichiharai,fb,131163.0,bathypelagic,True,,151.10000610351562,False,True,False,False,True,elasmobranchs
+Scymnodon macracanthus,1906,"(Regan, 1906)",299100,Elasmobranchii,Squaliformes,170.0,TL,Scymnodon macracanthus,fb,247.0,bathydemersal,False,,170.0,False,True,False,False,True,elasmobranchs
+Scyris indica,1830,"Rüppell, 1830",1888072,Teleostei,Carangiformes,165.0,TL,Scyris indica,fb,9710.0,reef-associated,False,,165.0,False,True,False,False,True,bony_fish
+Seriola dumerili,1810,"(Risso, 1810)",126816,Teleostei,Carangiformes,190.0,TL,Seriola dumerili,fb,3397.0,reef-associated,False,,190.0,False,True,False,False,True,bony_fish
+Seriola lalandi,1833,"Valenciennes, 1833",218436,Teleostei,Carangiformes,250.0,TL,Seriola lalandi,fb,27865.0,benthopelagic,True,,250.0,True,True,False,True,True,bony_fish
+Seriola rivoliana,1833,"Valenciennes, 1833",126818,Teleostei,Carangiformes,160.0,FL,Seriola rivoliana,fb,40637.0,reef-associated,False,,192.0,False,True,False,False,True,bony_fish
+Seriolella caerulea,1848,"Guichenot, 1848",282756,Teleostei,Scombriformes,256.5,SL,Schedophilus griseolineatus,fb,35509.0,pelagic-oceanic,True,,307.8,True,True,False,True,True,bony_fish
+Somniosus antarcticus,1939,"Whitley, 1939",344688,Elasmobranchii,Squaliformes,438.0,TL,Somniosus antarcticus,fb,50224.0,benthopelagic,True,,438.0,True,True,True,True,True,elasmobranchs
+Somniosus microcephalus,1801,"(Bloch & Schneider, 1801)",105919,Elasmobranchii,Squaliformes,550.0,TL,Somniosus microcephalus,fb,247.0,benthopelagic,True,,550.0,True,True,True,True,True,elasmobranchs
+Somniosus pacificus,1944,"Bigelow & Schroeder, 1944",271654,Elasmobranchii,Squaliformes,440.0,TL,Somniosus pacificus,fb,247.0,benthopelagic,True,,440.0,True,True,True,True,True,elasmobranchs
+Sotalia fluviatilis,1853,"(Gervais & Deville in Gervais, 1853)",254982,Mammalia,Cetartiodactyla,210.0,TL,Sotalia fluviatilis,slb,1394.0,pelagic-neritic,True,I2 not marine in WoRMS,210.0,True,True,False,True,False,mammals
+Sousa teuszii,1892,"(Kükenthal, 1892)",254970,Mammalia,Cetartiodactyla,280.0,TL,Sousa teuszii,slb,1394.0,pelagic,True,,280.0,True,True,False,True,True,mammals
+Spectrunculus grandis,1877,"(Günther, 1877)",126678,Teleostei,Ophidiiformes,127.0,SL,Spectrunculus grandis,fb,34024.0,bathydemersal,False,,152.4,False,False,False,False,True,bony_fish
+Sphyraena afra,1844,"Peters, 1844",273977,Teleostei,Sphyraeniformes,205.0,TL,Sphyraena afra,fb,57401.0,pelagic-neritic,True,,205.0,True,True,False,True,True,bony_fish
+Sphyraena arabiansis,2015,"Abdussamad & Retheesh, 2015",1384933,Teleostei,Sphyraeniformes,142.0,SL,Sphyraena arabiansis,fb,111545.0,pelagic-oceanic,True,,170.4,False,False,False,False,True,bony_fish
+Sphyraena argentea,1854,"Girard, 1854",273978,Teleostei,Sphyraeniformes,145.0,FL,Sphyraena argentea,fb,40637.0,pelagic-neritic,True,,174.0,False,False,False,False,True,bony_fish
+Sphyraena barracuda,1771,"(Edwards, 1771)",345843,Teleostei,Sphyraeniformes,200.0,TL,Sphyraena barracuda,fb,7251.0,reef-associated,False,,200.0,False,True,False,False,True,bony_fish
+Sphyraena ensis,1882,"Jordan & Gilbert, 1882",273979,Teleostei,Sphyraeniformes,127.0,FL,Sphyraena ensis,fb,40637.0,pelagic-neritic,True,,152.4,False,False,False,False,True,bony_fish
+Sphyraena guachancho,1829,"Cuvier, 1829",159814,Teleostei,Sphyraeniformes,200.0,TL,Sphyraena guachancho,fb,27000.0,pelagic-neritic,True,,200.0,False,True,False,False,True,bony_fish
+Sphyraena qenie,1870,"Klunzinger, 1870",212049,Teleostei,Sphyraeniformes,170.0,TL,Sphyraena qenie,fb,9710.0,reef-associated,False,,170.0,False,True,False,False,True,bony_fish
+Sphyraena sphyraena,1758,"(Linnaeus, 1758)",127068,Teleostei,Sphyraeniformes,165.0,TL,Sphyraena sphyraena,fb,3397.0,pelagic-neritic,True,,165.0,False,True,False,False,True,bony_fish
+Sphyraena viridensis,1829,"Cuvier, 1829",127069,Teleostei,Sphyraeniformes,128.0,FL,Sphyraena viridensis,fb,40637.0,pelagic-neritic,True,,153.6,False,False,False,False,True,bony_fish
+Sphyrna couardi,1951,"Cadenat, 1951",271378,Elasmobranchii,Carcharhiniformes,300.0,TL,Sphyrna couardi,fb,244.0,benthopelagic,True,,300.0,True,True,False,True,True,elasmobranchs
+Sphyrna lewini,1834,"(Griffith & Smith, 1834)",105816,Elasmobranchii,Carcharhiniformes,430.0,TL,Sphyrna lewini,fb,26938.0,pelagic-oceanic,True,,430.0,True,True,True,True,True,elasmobranchs
+Sphyrna mokarran,1837,"(Rüppell, 1837)",105817,Elasmobranchii,Carcharhiniformes,610.0,TL,Sphyrna mokarran,fb,244.0,pelagic-oceanic,True,,610.0,True,True,True,True,True,elasmobranchs
+Sphyrna zygaena,1758,"(Linnaeus, 1758)",105819,Elasmobranchii,Carcharhiniformes,500.0,TL,Sphyrna zygaena,fb,35388.0,pelagic-oceanic,True,,500.0,True,True,True,True,True,elasmobranchs
+Spiniraja whitleyi,1938,"(Iredale, 1938)",712958,Elasmobranchii,Rajiformes,200.0,TL,Spiniraja whitleyi,fb,114953.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Squalus acanthias,1758,"Linnaeus, 1758",105923,Elasmobranchii,Squaliformes,160.0,TL,Squalus acanthias,fb,119696.0,bathydemersal,False,,160.0,False,True,False,False,True,elasmobranchs
+Squatina aculeata,1829,"Cuvier, 1829",105926,Elasmobranchii,Squatiniformes,188.0,TL,Squatina aculeata,fb,247.0,demersal,False,,188.0,False,True,False,False,True,elasmobranchs
+Squatina argentina,1930,"(Marini, 1930)",271664,Elasmobranchii,Squatiniformes,170.0,TL,Squatina argentina,fb,247.0,demersal,False,,170.0,False,True,False,False,True,elasmobranchs
+Squatina australis,1906,"Regan, 1906",271666,Elasmobranchii,Squatiniformes,152.0,TL,Squatina australis,fb,247.0,demersal,False,,152.0,False,True,False,False,True,elasmobranchs
+Squatina californica,1859,"Ayres, 1859",271667,Elasmobranchii,Squatiniformes,152.0,TL,Squatina californica,fb,247.0,demersal,False,,152.0,False,True,False,False,True,elasmobranchs
+Squatina dumeril,1818,"Lesueur, 1818",158525,Elasmobranchii,Squatiniformes,152.0,TL,Squatina dumeril,fb,247.0,bathydemersal,False,,152.0,False,True,False,False,True,elasmobranchs
+Squatina japonica,1858,"Bleeker, 1858",271670,Elasmobranchii,Squatiniformes,200.0,TL,Squatina japonica,fb,247.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Squatina nebulosa,1906,"Regan, 1906",271671,Elasmobranchii,Squatiniformes,163.0,TL,Squatina nebulosa,fb,247.0,demersal,False,,163.0,False,True,False,False,True,elasmobranchs
+Squatina occulta,1991,"Vooren & da Silva, 1991",271672,Elasmobranchii,Squatiniformes,156.0,TL,Squatina occulta,fb,128028.0,demersal,False,,156.0,False,True,False,False,True,elasmobranchs
+Squatina oculata,1840,"Bonaparte, 1840",105927,Elasmobranchii,Squatiniformes,160.0,TL,Squatina oculata,fb,247.0,demersal,False,,160.0,False,True,False,False,True,elasmobranchs
+Squatina squatina,1758,"(Linnaeus, 1758)",105928,Elasmobranchii,Squatiniformes,244.0,TL,Squatina squatina,fb,247.0,demersal,False,,244.0,True,True,False,True,True,elasmobranchs
+Stegostoma tigrinum,1781,"(Forster, 1781)",313100,Elasmobranchii,Orectolobiformes,354.0,TL,Stegostoma tigrinum,fb,58048.0,reef-associated,False,,354.0,True,True,True,True,True,elasmobranchs
+Stenella attenuata,1846,"(Gray, 1846)",137105,Mammalia,Cetartiodactyla,260.0,TL,Stenella attenuata,slb,1394.0,pelagic,True,,260.0,True,True,False,True,True,mammals
+Stenella clymene,1850,"(Gray, 1850)",137106,Mammalia,Cetartiodactyla,200.0,TL,Stenella clymene,slb,1394.0,pelagic,True,,200.0,False,True,False,False,True,mammals
+Stenella coeruleoalba,1833,"(Meyen, 1833)",137107,Mammalia,Cetartiodactyla,260.0,TL,Stenella coeruleoalba,slb,1394.0,pelagic-oceanic,True,,260.0,True,True,False,True,True,mammals
+Stenella frontalis,1829,"(Cuvier, 1829)",137108,Mammalia,Cetartiodactyla,230.0,TL,Stenella frontalis,slb,1394.0,pelagic,True,,230.0,True,True,False,True,True,mammals
+Stenella longirostris,1828,"(Gray, 1828)",137109,Mammalia,Cetartiodactyla,240.0,TL,Stenella longirostris,slb,1394.0,pelagic,True,,240.0,True,True,False,True,True,mammals
+Steno bredanensis,1828,"(G. Cuvier in Lesson, 1828)",137110,Mammalia,Cetartiodactyla,280.0,TL,Steno bredanensis,slb,1394.0,pelagic-oceanic,True,,280.0,True,True,False,True,True,mammals
+Stenodus nelma,1773,"(Pallas, 1773)",712454,Teleostei,Salmoniformes,150.0,SL,Stenodus nelma,fb,59043.0,benthopelagic,True,,180.0,False,False,False,False,True,bony_fish
+Stereolepis doederleini,1969,"Lindberg & Krasyukova, 1969",282883,Teleostei,Pempheriformes,200.0,TL,Stereolepis doederleini,fb,559.0,bathydemersal,False,,200.0,False,True,False,False,True,bony_fish
+Stereolepis gigas,1859,"Ayres, 1859",282884,Teleostei,Pempheriformes,250.0,TL,Stereolepis gigas,fb,40637.0,demersal,False,,250.0,True,True,False,True,True,bony_fish
+Strongylura senegalensis,1846,"(Valenciennes, 1846)",275985,Teleostei,Beloniformes,150.0,SL,Strongylura senegalensis,fb,2683.0,pelagic-neritic,True,,180.0,False,False,False,False,True,bony_fish
+Strophidon sathete,1822,"(Hamilton, 1822)",217536,Teleostei,Anguilliformes,400.0,TL,Strophidon sathete,fb,3258.0,reef-associated,False,,400.0,True,True,True,True,True,bony_fish
+Styracura schmardae,1904,"(Werner, 1904)",1297575,Elasmobranchii,Myliobatiformes,200.0,WD,Styracura schmardae,fb,5217.0,demersal,False,,200.0,False,True,False,False,True,elasmobranchs
+Synaphobranchus affinis,1877,"Günther, 1877",158665,Teleostei,Anguilliformes,160.0,TL,Synaphobranchus affinis,fb,26895.0,benthopelagic,True,,160.0,False,True,False,False,True,bony_fish
+Taeniurops grabatus,1817,"(Geoffroy Saint-Hilaire, 1817)",1605275,Elasmobranchii,Myliobatiformes,250.0,TL,Taeniurops grabatus,fb,4438.0,demersal,False,,250.0,True,True,False,True,True,elasmobranchs
+Taeniurops meyeni,1841,"(Müller & Henle, 1841)",712972,Elasmobranchii,Myliobatiformes,330.0,TL,Taeniurops meyeni,fb,30573.0,reef-associated,False,,330.0,True,True,True,True,True,elasmobranchs
+Taningia danae,1931,"Joubin, 1931",140609,Cephalopoda,Oegopsida,170.0,ML,Taningia danae,slb,97142.0,pelagic-oceanic,True,,204.0,False,True,False,True,True,invertebrates
+Tasmacetus shepherdi,1937,"Oliver, 1937",231433,Mammalia,Cetartiodactyla,700.0,TL,Tasmacetus shepherdi,slb,1394.0,pelagic,True,,700.0,True,True,True,True,True,mammals
+Tetrapturus angustirostris,1915,"Tanaka, 1915",219734,Teleostei,Carangiformes,230.0,TL,Tetrapturus angustirostris,fb,9308.0,pelagic-oceanic,True,,230.0,True,True,False,True,True,bony_fish
+Tetrapturus belone,1810,"Rafinesque, 1810",126952,Teleostei,Carangiformes,240.0,TL,Tetrapturus belone,fb,4770.0,pelagic-oceanic,True,,240.0,True,True,False,True,True,bony_fish
+Tetrapturus georgii,1841,"Lowe, 1841",126953,Teleostei,Carangiformes,184.0,FL,Tetrapturus georgii,fb,43.0,pelagic-oceanic,True,,220.79999999999998,False,True,False,True,True,bony_fish
+Tetrapturus pfluegeri,1963,"Robins & de Sylva, 1963",126954,Teleostei,Carangiformes,254.0,FL,Tetrapturus pfluegeri,fb,40637.0,pelagic-oceanic,True,,304.8,True,True,False,True,True,bony_fish
+Tetronarce nobiliana,1835,"(Bonaparte, 1835)",321911,Elasmobranchii,Torpediniformes,180.0,TL,Tetronarce nobiliana,fb,2803.0,benthopelagic,True,,180.0,False,True,False,False,True,elasmobranchs
+Tetronarce occidentalis,1843,"(Storer, 1843)",1418560,Elasmobranchii,Torpediniformes,154.0,TL,Tetronarce occidentalis,fb,114953.0,benthopelagic,True,,154.0,False,True,False,False,True,elasmobranchs
+Thalassarche chlororhynchos,1789,"(Gmelin, 1789)",159069,Aves,Procellariiformes,256.0,TL,Thalassarche chlororhynchos,slb,84934.0,others,False,D1 non-free-swimming/bird,256.0,True,True,False,True,False,invertebrates
+Thunnus alalunga,1788,"(Bonnaterre, 1788)",127026,Teleostei,Scombriformes,140.0,FL,Thunnus alalunga,fb,3669.0,pelagic-oceanic,True,,168.0,False,False,False,False,True,bony_fish
+Thunnus albacares,1788,"(Bonnaterre, 1788)",127027,Teleostei,Scombriformes,239.0,FL,Thunnus albacares,fb,40637.0,pelagic-oceanic,True,,286.8,True,True,False,True,True,bony_fish
+Thunnus maccoyii,1872,"(Castelnau, 1872)",219720,Teleostei,Scombriformes,245.0,FL,Thunnus maccoyii,fb,5203.0,pelagic-oceanic,True,,294.0,True,True,False,True,True,bony_fish
+Thunnus obesus,1839,"(Lowe, 1839)",127028,Teleostei,Scombriformes,250.0,TL,Thunnus obesus,fb,27000.0,pelagic-oceanic,True,,250.0,True,True,False,True,True,bony_fish
+Thunnus orientalis,1844,"(Temminck & Schlegel, 1844)",273823,Teleostei,Scombriformes,300.0,FL,Thunnus orientalis,fb,9340.0,pelagic-oceanic,True,,360.0,True,True,False,True,True,bony_fish
+Thunnus thynnus,1758,"(Linnaeus, 1758)",127029,Teleostei,Scombriformes,458.0,TL,Thunnus thynnus,fb,26340.0,pelagic-oceanic,True,,458.0,True,True,True,True,True,bony_fish
+Thunnus tonggol,1851,"(Bleeker, 1851)",219722,Teleostei,Scombriformes,145.0,FL,Thunnus tonggol,fb,40637.0,pelagic-neritic,True,,174.0,False,False,False,False,True,bony_fish
+Thyrsitoides marleyi,1929,"Fowler, 1929",219698,Teleostei,Scombriformes,200.0,TL,Thyrsitoides marleyi,fb,4408.0,benthopelagic,True,,200.0,False,True,False,False,True,bony_fish
+Thysanoteuthis rhombus,1857,"Troschel, 1857",141680,Cephalopoda,Oegopsida,130.0,ML,Thysanoteuthis rhombus,slb,104052.0,pelagic,True,,156.0,False,False,False,False,True,invertebrates
+Totoaba macdonaldi,1890,"(Gilbert, 1890)",283019,Teleostei,Eupercaria incertae sedis1,200.0,TL,Totoaba macdonaldi,fb,9118.0,benthopelagic,True,,200.0,False,True,False,False,True,bony_fish
+Trachipterus altivelis,1859,"Kner, 1859",272531,Teleostei,Lampriformes,183.0,TL,Trachipterus altivelis,fb,2850.0,pelagic-oceanic,True,,183.0,False,True,False,False,True,bony_fish
+Trachipterus arcticus,1788,"(Brünnich, 1788)",126527,Teleostei,Lampriformes,300.0,TL,Trachipterus arcticus,fb,35388.0,bathypelagic,True,,300.0,True,True,False,True,True,bony_fish
+Trachipterus ishikawae,1901,"Jordan & Snyder, 1901",272533,Teleostei,Lampriformes,270.0,SL,Trachipterus ishikawae,fb,559.0,pelagic-oceanic,True,,324.0,True,True,False,True,True,bony_fish
+Trachipterus jacksonensis,1881,"(Ramsay, 1881)",272534,Teleostei,Lampriformes,220.0,TL,Trachipterus jacksonensis,fb,47377.0,bathypelagic,True,,220.0,True,True,False,True,True,bony_fish
+Trachipterus trachypterus,1789,"(Gmelin, 1789)",126528,Teleostei,Lampriformes,300.0,TL,Trachipterus trachypterus,fb,4506.0,bathypelagic,True,,300.0,True,True,False,True,True,bony_fish
+Triaenodon obesus,1837,"(Rüppell, 1837)",214557,Elasmobranchii,Carcharhiniformes,213.0,TL,Triaenodon obesus,fb,244.0,reef-associated,False,,213.0,True,True,False,True,True,elasmobranchs
+Triakis maculata,1867,"Kner & Steindachner, 1867",279058,Elasmobranchii,Carcharhiniformes,180.0,TL,Triakis maculata,fb,244.0,demersal,False,,180.0,False,True,False,False,True,elasmobranchs
+Triakis megalopterus,1839,"(Smith, 1839)",220023,Elasmobranchii,Carcharhiniformes,174.0,TL,Triakis megalopterus,fb,244.0,demersal,False,,174.0,False,True,False,False,True,elasmobranchs
+Triakis semifasciata,1855,"Girard, 1855",279060,Elasmobranchii,Carcharhiniformes,198.0,TL,Triakis semifasciata,fb,244.0,demersal,False,,198.0,False,True,False,False,True,elasmobranchs
+Trichechus manatus,1758,"Linnaeus, 1758",159509,Mammalia,Sirenia,390.0,TL,Trichechus manatus,slb,1394.0,demersal,True,,390.0,True,True,True,True,True,mammals
+Trichechus senegalensis,1795,"Link, 1795",255027,Mammalia,Sirenia,400.0,TL,Trichechus senegalensis,slb,1394.0,demersal,True,,400.0,True,True,True,True,True,mammals
+Trichiurus japonicus,1844,"Temminck & Schlegel, 1844",305414,Teleostei,Scombriformes,213.0,TL,Trichiurus japonicus,fb,7142.0,benthopelagic,True,,213.0,True,True,False,True,True,bony_fish
+Trichiurus lepturus,1758,"Linnaeus, 1758",127089,Teleostei,Scombriformes,234.0,TL,Trichiurus lepturus,fb,26340.0,benthopelagic,True,,234.0,True,True,False,True,True,bony_fish
+Tursiops aduncus,1833,"(Ehrenberg, 1832 [1833])",254983,Mammalia,Cetartiodactyla,270.0,BL,Tursiops aduncus,slb,104989.0,pelagic-oceanic,True,,270.0,True,True,False,True,True,mammals
+Tursiops truncatus,1821,"(Montagu, 1821)",137111,Mammalia,Cetartiodactyla,380.0,TL,Tursiops truncatus,slb,1394.0,pelagic,True,,380.0,True,True,True,True,True,mammals
+Tylosurus acus,1803,"(Lacepède, 1803)",126378,Teleostei,Beloniformes,153.0,TL,Tylosurus acus,fb,26340.0,reef-associated,False,,153.0,False,True,False,False,True,bony_fish
+Tylosurus imperialis,1810,"(Rafinesque, 1810)",126380,Teleostei,Beloniformes,140.0,SL,Tylosurus imperialis,fb,3397.0,pelagic-oceanic,True,,168.0,False,False,False,False,True,bony_fish
+Urogymnus acanthobothrium,2016,"Last, White & Kyne, 2016",1006793,Elasmobranchii,Myliobatiformes,161.0,WD,Urogymnus acanthobothrium,fb,110274.0,benthopelagic,True,,161.0,False,True,False,False,True,elasmobranchs
+Ursus maritimus,1774,"Phipps, 1774",137085,Mammalia,Carnivora,250.0,TL,Ursus maritimus,slb,1394.0,demersal,True,I4 polar bear/otter,250.0,True,True,False,True,False,mammals
+Xestospongia muta,1870,"(Schmidt, 1870)",166894,Demospongiae,Haplosclerida,250.0,WD,Xestospongia muta,slb,99323.0,reef-associated,False,D1 non-free-swimming/bird,250.0,True,True,False,True,False,invertebrates
+Xiphias gladius,1758,"Linnaeus, 1758",127094,Teleostei,Carangiformes,455.0,FL,Xiphias gladius,fb,40637.0,pelagic-oceanic,True,,546.0,True,True,True,True,True,bony_fish
+Zalophus californianus,1828,"(Lesson, 1828)",255003,Mammalia,Carnivora,240.0,TL,Zalophus californianus,slb,1394.0,bathydemersal,True,,240.0,True,True,False,True,True,mammals
+Ziphius cavirostris,1823,"Cuvier, 1823",137127,Mammalia,Cetartiodactyla,750.0,TL,Ziphius cavirostris,slb,1394.0,pelagic,True,,750.0,True,True,True,True,True,mammals

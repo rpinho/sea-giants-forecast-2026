@@ -1,0 +1,582 @@
+src,SpecCode,name,Author,Phylum,Class,Order,Family,DemersPelag,Fresh,Brack,Saltwater,maxlen_cm,ltype,len_from,MaxLengthRef,set_b
+fb,89,Acanthocybium solandri,"(Cuvier, 1832)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-oceanic,0,0,1,250.0,TL,male,30573.0,True
+fb,5011,Aetomylaeus bovinus,"(Geoffroy Saint-Hilaire, 1817)",Chordata,Elasmobranchii,Myliobatiformes,Myliobatidae,benthopelagic,0,1,1,222.0,WD,female,85836.0,True
+fb,12594,Aetomylaeus maculatus,"(Gray, 1834)",Chordata,Elasmobranchii,Myliobatiformes,Myliobatidae,reef-associated,0,1,1,200.0,WD,male,30573.0,False
+fb,12599,Aetomylaeus vespertilio,"(Bleeker, 1852)",Chordata,Elasmobranchii,Myliobatiformes,Myliobatidae,benthopelagic,0,0,1,240.0,WD,male,58048.0,True
+fb,14420,Achoerodus gouldii,"(Richardson, 1843)",Chordata,Teleostei,Eupercaria/misc,Labridae,reef-associated,0,0,1,175.0,TL,male,9563.0,False
+fb,4712,Acipenser gueldenstaedtii,"Brandt & Ratzeburg, 1833",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,236.0,TL,male,59043.0,False
+fb,2592,Acipenser medirostris,"Ayres, 1854",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,270.0,TL,male,96339.0,False
+fb,2504,Acipenser naccarii,"Bonaparte, 1836",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,200.0,TL,male,3397.0,False
+fb,2505,Acipenser nudiventris,"Lovetsky, 1828",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,211.0,TL,male,98365.0,False
+fb,2593,Acipenser oxyrinchus,"Mitchill, 1815",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,430.0,TL,female,26938.0,False
+fb,9763,Acipenser persicus,"Borodin, 1897",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,255.0,TL,male,98365.0,False
+fb,6085,Acipenser schrenckii,"Brandt, 1869",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,300.0,TL,male,40142.0,False
+fb,8762,Acipenser sinensis,"Gray, 1835",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,346.0,TL,male,52325.0,False
+fb,2065,Acipenser stellatus,"Pallas, 1771",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,250.0,TL,male,98365.0,False
+fb,2066,Acipenser sturio,"Linnaeus, 1758",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,600.0,TL,male,59043.0,False
+fb,2594,Acipenser transmontanus,"Richardson, 1836",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,610.0,TL,male,1998.0,False
+fb,69023,Aetobatus laticeps,"(Gill, 1865)",Chordata,Elasmobranchii,Myliobatiformes,Aetobatidae,benthopelagic,0,0,1,230.0,WD,male,114953.0,True
+fb,1250,Aetobatus narinari,"(Euphrasen, 1790)",Chordata,Elasmobranchii,Myliobatiformes,Aetobatidae,benthopelagic,0,1,1,230.0,WD,male,114953.0,True
+fb,12600,Aetobatus ocellatus,"(Kuhl, 1823)",Chordata,Elasmobranchii,Myliobatiformes,Aetobatidae,benthopelagic,0,1,1,300.0,WD,male,114953.0,True
+fb,16851,Agrostichthys parkeri,"(Benham, 1904)",Chordata,Teleostei,Lampriformes,Regalecidae,pelagic-oceanic,0,0,1,300.0,TL,male,4171.0,True
+fb,8435,Albatrossia pectoralis,"(Gilbert, 1892)",Chordata,Teleostei,Gadiformes,Macrouridae,bathydemersal,0,0,1,210.0,TL,male,56527.0,False
+fb,3811,Anarhichas minor,"Olafsen, 1772",Chordata,Teleostei,Perciformes/Zoarcoidei,Anarhichadidae,demersal,0,0,1,180.0,TL,male,7251.0,False
+fb,3813,Anarrhichthys ocellatus,"Ayres, 1855",Chordata,Teleostei,Perciformes/Zoarcoidei,Anarhichadidae,demersal,0,0,1,240.0,TL,male,4925.0,False
+fb,99,Alepisaurus ferox,"Lowe, 1833",Chordata,Teleostei,Aulopiformes,Alepisauridae,bathypelagic,0,0,1,215.0,TL,male,7251.0,True
+fb,5891,Alopias pelagicus,"Nakamura, 1935",Chordata,Elasmobranchii,Lamniformes,Alopiidae,pelagic-oceanic,0,0,1,428.0,TL,male,106604.0,True
+fb,2534,Alopias superciliosus,"Lowe, 1841",Chordata,Elasmobranchii,Lamniformes,Alopiidae,pelagic-oceanic,0,0,1,488.0,TL,male,40637.0,True
+fb,2535,Alopias vulpinus,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Lamniformes,Alopiidae,pelagic-oceanic,0,0,1,573.2999877929688,TL,male,106604.0,True
+fb,3810,Anarhichas denticulatus,"Krøyer, 1845",Chordata,Teleostei,Perciformes/Zoarcoidei,Anarhichadidae,benthopelagic,0,0,1,180.0,TL,male,7251.0,True
+fb,1272,Anguilla bengalensis,"(Gray, 1831)",Chordata,Teleostei,Anguilliformes,Anguillidae,benthopelagic,1,1,1,200.0,TL,male,85009.0,True
+fb,11878,Anguilla dieffenbachii,"Gray, 1842",Chordata,Teleostei,Anguilliformes,Anguillidae,demersal,1,1,1,185.0,TL,male,44724.0,False
+fb,1273,Anguilla labiata,"(Peters, 1852)",Chordata,Teleostei,Anguilliformes,Anguillidae,demersal,1,1,1,175.0,TL,male,48660.0,False
+fb,1275,Anguilla marmorata,"Quoy & Gaimard, 1824",Chordata,Teleostei,Anguilliformes,Anguillidae,demersal,1,1,1,200.0,TL,female,57749.0,False
+fb,12408,Anguilla megastoma,"Kaup, 1856",Chordata,Teleostei,Anguilliformes,Anguillidae,demersal,1,1,1,165.0,SL,female,9828.0,False
+fb,7512,Anguilla reinhardtii,"Steindachner, 1867",Chordata,Teleostei,Anguilliformes,Anguillidae,demersal,1,1,1,165.0,TL,male,82796.0,False
+fb,296,Anguilla rostrata,"(Lesueur, 1817)",Chordata,Teleostei,Anguilliformes,Anguillidae,demersal,1,1,1,152.0,TL,male,26938.0,False
+fb,8211,Anoxypristis cuspidata,"(Latham, 1794)",Chordata,Elasmobranchii,Rhinopristiformes,Pristidae,benthopelagic,1,1,1,470.0,TL,male,9859.0,True
+fb,646,Aphanopus carbo,"Lowe, 1839",Chordata,Teleostei,Scombriformes,Trichiuridae,bathypelagic,0,0,1,151.0,TL,male,108708.0,True
+fb,27225,Apristurus gibbosus,"Meng, Chu & Li, 1985",Chordata,Elasmobranchii,Carcharhiniformes,Pentanchidae,bathydemersal,0,0,1,410.0,TL,female,13119.0,False
+fb,17278,Argyrosomus coronus,"Griffiths & Heemstra, 1995",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,benthopelagic,0,1,1,200.0,TL,male,36731.0,True
+fb,419,Argyrosomus hololepidotus,"(Lacepède, 1801)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,demersal,0,1,1,200.0,TL,male,4336.0,False
+fb,11979,Argyrosomus japonicus,"(Temminck & Schlegel, 1843)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,benthopelagic,0,1,1,181.0,TL,male,11025.0,True
+fb,418,Argyrosomus regius,"(Asso, 1801)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,benthopelagic,0,1,1,230.0,TL,male,5377.0,True
+fb,3908,Assurger anzac,"(Alexander, 1917)",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,250.0,SL,male,9351.0,True
+fb,70355,Ateleopus edentatus,"Kaga, 2016",Chordata,Teleostei,Ateleopodiformes,Ateleopodidae,benthopelagic,0,0,1,440.0,SL,male,122089.0,True
+fb,3578,Atractoscion nobilis,"(Ayres, 1860)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,demersal,0,0,1,166.0,TL,male,40637.0,False
+fb,12045,Bahaba taipingensis,"(Herre, 1932)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,benthopelagic,0,1,1,200.0,TL,male,75158.0,True
+fb,22552,Bathyraja abyssicola,"(Gilbert, 1896)",Chordata,Elasmobranchii,Rajiformes,Arhynchobatidae,bathydemersal,0,0,1,157.0,TL,female,126515.0,False
+fb,2555,Bathyraja aleutica,"(Gilbert, 1896)",Chordata,Elasmobranchii,Rajiformes,Arhynchobatidae,bathydemersal,0,0,1,161.0,TL,male,56527.0,False
+fb,23795,Bathyraja hesperafricana,"Stehmann, 1995",Chordata,Elasmobranchii,Rajiformes,Arhynchobatidae,bathydemersal,0,0,1,342.0,TL,male,11284.0,False
+fb,9251,Bathyraja pallida,"(Forster, 1967)",Chordata,Elasmobranchii,Rajiformes,Arhynchobatidae,bathydemersal,0,0,1,160.0,TL,male,3167.0,False
+fb,9252,Bathyraja richardsoni,"(Garrick, 1961)",Chordata,Elasmobranchii,Rajiformes,Arhynchobatidae,bathydemersal,0,0,1,175.0,TL,male,3167.0,False
+fb,2569,Bathyraja spinicauda,"(Jensen, 1914)",Chordata,Elasmobranchii,Rajiformes,Arhynchobatidae,bathypelagic,0,0,1,170.0,TL,male,3167.0,True
+fb,13208,Bathyraja spinosissima,"(Beebe & Tee-Van, 1941)",Chordata,Elasmobranchii,Rajiformes,Arhynchobatidae,bathydemersal,0,0,1,200.0,TL,male,126515.0,False
+fb,6381,Bathytoshia brevicaudata,"(Hutton, 1875)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,1,1,430.0,TL,male,5578.0,False
+fb,2572,Bathytoshia centroura,"(Mitchill, 1815)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,1,1,300.0,TL,male,27549.0,False
+fb,27065,Bathytoshia lata,"(Garman, 1880)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,0,1,260.0,WD,male,114953.0,False
+fb,8553,Benthodesmus simonyi,"(Steindachner, 1891)",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,130.0,SL,male,6181.0,True
+fb,8563,Benthodesmus tenuis,"(Günther, 1877)",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,230.0,SL,male,10818.0,True
+fb,2556,Beringraja binoculata,"(Girard, 1855)",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,244.0,TL,male,2850.0,False
+fb,12886,Brachysomophis cirrocheilos,"(Bleeker, 1857)",Chordata,Teleostei,Anguilliformes,Ophichthidae,reef-associated,0,1,1,159.0,TL,male,42180.0,False
+fb,857,Carcharhinus acronotus,"(Poey, 1860)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,200.0,TL,male,244.0,False
+fb,858,Carcharhinus albimarginatus,"(Rüppell, 1837)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,300.0,TL,male,2334.0,False
+fb,67931,Bythaelurus tenuicephalus,"Kaschner, Weigmann & Thiel, 2015",Chordata,Elasmobranchii,Carcharhiniformes,Pentanchidae,pelagic-oceanic,0,0,1,300.0,TL,male,106604.0,True
+fb,2566,Caliraja rhina,"(Jordan & Gilbert, 1880)",Chordata,Elasmobranchii,Rajiformes,Rajidae,bathydemersal,0,0,1,180.0,TL,male,96339.0,False
+fb,16521,Callechelys bilinearis,"Kanazawa, 1952",Chordata,Teleostei,Anguilliformes,Ophichthidae,demersal,0,0,1,170.0,TL,male,26938.0,False
+fb,1895,Caranx ignobilis,"(Forsskål, 1775)",Chordata,Teleostei,Carangiformes,Carangidae,reef-associated,0,1,1,170.0,TL,male,9710.0,False
+fb,859,Carcharhinus altimus,"(Springer, 1950)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,300.0,TL,male,2334.0,False
+fb,860,Carcharhinus amblyrhynchoides,"(Whitley, 1934)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,pelagic-neritic,0,0,1,182.0,TL,male,106604.0,True
+fb,861,Carcharhinus amblyrhynchos,"(Bleeker, 1856)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,255.0,TL,male,2334.0,False
+fb,862,Carcharhinus amboinensis,"(Müller & Henle, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,1,1,280.0,TL,male,2334.0,False
+fb,864,Carcharhinus brachyurus,"(Günther, 1870)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,1,1,325.0,TL,male,2334.0,False
+fb,865,Carcharhinus brevipinna,"(Valenciennes, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,309.0,TL,male,130455.0,False
+fb,868,Carcharhinus falciformis,"(Bibron, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,350.0,TL,male,9997.0,False
+fb,870,Carcharhinus galapagensis,"(Snodgrass & Heller, 1905)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,370.0,TL,male,1602.0,False
+fb,871,Carcharhinus hemiodon,"(Valenciennes, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,demersal,0,1,1,200.0,TL,male,9997.0,False
+fb,872,Carcharhinus isodon,"(Valenciennes, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,demersal,0,0,1,200.0,TL,male,106604.0,False
+fb,9378,Carcharhinus leiodon,"Garrick, 1985",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,demersal,0,0,1,165.0,TL,male,106604.0,False
+fb,873,Carcharhinus leucas,"(Valenciennes, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,1,1,1,400.0,TL,female,85726.0,False
+fb,874,Carcharhinus limbatus,"(Valenciennes, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,1,1,286.0,TL,male,106604.0,False
+fb,875,Carcharhinus longimanus,"(Poey, 1861)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,pelagic-oceanic,0,0,1,400.0,TL,male,89972.0,True
+fb,877,Carcharhinus melanopterus,"(Quoy & Gaimard, 1824)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,1,1,200.0,TL,male,5578.0,False
+fb,878,Carcharhinus obscurus,"(Lesueur, 1818)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,1,1,420.0,TL,male,5578.0,False
+fb,879,Carcharhinus perezii,"(Poey, 1876)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,300.0,TL,male,9710.0,False
+fb,880,Carcharhinus plumbeus,"(Nardo, 1827)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,benthopelagic,0,1,1,300.0,TL,male,124786.0,True
+fb,883,Carcharhinus signatus,"(Poey, 1868)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,benthopelagic,0,0,1,280.0,TL,male,244.0,True
+fb,884,Carcharhinus sorrah,"(Valenciennes, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,1,1,160.0,TL,male,2334.0,False
+fb,15721,Carcharhinus tilstoni,"(Whitley, 1950)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,pelagic-neritic,0,1,1,200.0,TL,male,9997.0,True
+fb,747,Carcharias taurus,"Rafinesque, 1810",Chordata,Elasmobranchii,Lamniformes,Carchariidae,reef-associated,0,0,1,330.0,TL,male,27549.0,False
+fb,748,Carcharias tricuspidatus,"Day, 1878",Chordata,Elasmobranchii,Lamniformes,Carchariidae,demersal,0,0,1,370.0,TL,male,247.0,False
+fb,751,Carcharodon carcharias,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Lamniformes,Lamnidae,pelagic-oceanic,0,1,1,640.0,TL,male,12489.0,True
+fb,650,Centrophorus lusitanicus,"Barbosa du Bocage & de Brito Capello, 1864",Chordata,Elasmobranchii,Squaliformes,Centrophoridae,bathydemersal,0,0,1,160.0,TL,male,5578.0,False
+fb,653,Centrophorus squamosus,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Squaliformes,Centrophoridae,bathydemersal,0,0,1,164.0,TL,male,58048.0,False
+fb,23354,Cetomimus compunctus,"Abe, Marumo & Kawaguchi, 1965",Chordata,Teleostei,Beryciformes,Cetomimidae,demersal,0,0,1,160.0,NG,male,35509.0,False
+fb,249,Centrolophus niger,"(Gmelin, 1789)",Chordata,Teleostei,Scombriformes,Centrolophidae,bathypelagic,0,0,1,150.0,SL,male,4542.0,True
+fb,648,Centrophorus granulosus,"(Bloch & Schneider, 1801)",Chordata,Elasmobranchii,Squaliformes,Centrophoridae,bathydemersal,0,0,1,165.0,TL,female,94782.0,False
+fb,90,Cetorhinus maximus,"(Gunnerus, 1765)",Chordata,Elasmobranchii,Lamniformes,Cetorhinidae,pelagic-oceanic,0,0,1,1520.0,TL,male,247.0,True
+fb,80,Chanos chanos,"(Fabricius, 1775)",Chordata,Teleostei,Gonorynchiformes,Chanidae,benthopelagic,1,1,1,180.0,SL,male,9710.0,True
+fb,5604,Cheilinus undulatus,"Rüppell, 1835",Chordata,Teleostei,Eupercaria/misc,Labridae,reef-associated,0,0,1,229.0,SL,male,9823.0,False
+fb,12142,Chirodactylus grandis,"(Günther, 1860)",Chordata,Teleostei,Centrarchiformes,Latridae,demersal,0,0,1,180.0,TL,male,9492.0,False
+fb,635,Chlamydoselachus anguineus,"Garman, 1884",Chordata,Elasmobranchii,Hexanchiformes,Chlamydoselachidae,bathydemersal,0,0,1,200.0,TL,male,26346.0,False
+fb,58931,Coelorinchus shcherbachevi,"Iwamoto & Merrett, 1997",Chordata,Teleostei,Gadiformes,Macrouridae,bathydemersal,0,0,1,460.0,TL,male,35908.0,False
+fb,301,Conger conger,"(Linnaeus, 1758)",Chordata,Teleostei,Anguilliformes,Congridae,demersal,0,0,1,300.0,TL,male,4453.0,False
+fb,102,Conger esculentus,"Poey, 1861",Chordata,Teleostei,Anguilliformes,Congridae,reef-associated,0,0,1,160.0,TL,male,3715.0,False
+fb,300,Conger oceanicus,"(Mitchill, 1818)",Chordata,Teleostei,Anguilliformes,Congridae,demersal,0,0,1,230.0,TL,male,7251.0,False
+fb,13131,Conger verreauxi,"Kaup, 1856",Chordata,Teleostei,Anguilliformes,Congridae,reef-associated,0,0,1,200.0,TL,male,33839.0,False
+fb,11713,Congresox talabonoides,"(Bleeker, 1853)",Chordata,Teleostei,Anguilliformes,Muraenesocidae,bathydemersal,0,1,1,250.0,TL,male,7238.0,False
+fb,6,Coryphaena hippurus,"Linnaeus, 1758",Chordata,Teleostei,Carangiformes,Coryphaenidae,pelagic-neritic,0,1,1,210.0,TL,male,9846.0,True
+fb,13777,Cynoponticus coniceps,"(Jordan & Gilbert, 1882)",Chordata,Teleostei,Anguilliformes,Muraenesocidae,demersal,0,0,1,202.0,TL,male,38398.0,False
+fb,4952,Cynoponticus ferox,"Costa, 1846",Chordata,Teleostei,Anguilliformes,Muraenesocidae,demersal,0,0,1,200.0,TL,male,4453.0,False
+fb,669,Dalatias licha,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Squaliformes,Dalatiidae,bathydemersal,0,0,1,182.0,TL,male,10717.0,False
+fb,7381,Dasyatis brevis,"(Garman, 1880)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,0,1,187.0,TL,male,40637.0,False
+fb,22789,Dasyatis gigantea,"(Lindberg, 1930)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,0,1,178.0,WD,male,7445.0,False
+fb,467,Dissostichus eleginoides,"Smitt, 1898",Chordata,Teleostei,Perciformes/Notothenioidei,Nototheniidae,pelagic-oceanic,0,0,1,215.0,TL,male,2121.0,True
+fb,7039,Dissostichus mawsoni,"Norman, 1937",Chordata,Teleostei,Perciformes/Notothenioidei,Nototheniidae,pelagic-oceanic,0,0,1,200.0,TL,male,90825.0,True
+fb,2609,Echidna catenata,"(Bloch, 1795)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,165.0,TL,male,26340.0,False
+fb,412,Elagatis bipinnulata,"(Quoy & Gaimard, 1825)",Chordata,Teleostei,Carangiformes,Carangidae,reef-associated,0,0,1,180.0,TL,male,26340.0,False
+fb,6957,Diastobranchus capensis,"Barnard, 1923",Chordata,Teleostei,Anguilliformes,Synaphobranchidae,bathydemersal,0,0,1,180.0,TL,male,57911.0,False
+fb,2058,Dipturus batis,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,285.0,TL,male,35388.0,False
+fb,15414,Dipturus gigas,"(Ishiyama, 1958)",Chordata,Elasmobranchii,Rajiformes,Rajidae,bathydemersal,0,0,1,186.0,TL,male,114953.0,False
+fb,24079,Dipturus gudgeri,"(Whitley, 1940)",Chordata,Elasmobranchii,Rajiformes,Rajidae,bathydemersal,0,0,1,184.0,TL,male,114953.0,False
+fb,13145,Dipturus innominatus,"(Garrick & Paul, 1974)",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,240.0,TL,male,26346.0,False
+fb,68885,Dipturus intermedius,"(Parnell, 1837)",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,285.0,TL,male,114424.0,False
+fb,2561,Dipturus laevis,"(Mitchill, 1818)",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,163.0,TL,male,114953.0,False
+fb,59787,Dipturus mennii,"Gomes & Paragó, 2001",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,167.0,TL,male,114953.0,False
+fb,8900,Dipturus nidarosiensis,"(Storm, 1881)",Chordata,Elasmobranchii,Rajiformes,Rajidae,bathydemersal,0,0,1,200.0,TL,male,4426.0,False
+fb,7962,Dipturus springeri,"(Wallace, 1967)",Chordata,Elasmobranchii,Rajiformes,Rajidae,bathydemersal,0,0,1,192.0,TL,male,114953.0,False
+fb,50858,Dipturus trachyderma,"(Krefft & Stehmann, 1975)",Chordata,Elasmobranchii,Rajiformes,Rajidae,bathydemersal,0,0,1,264.0,TL,male,114953.0,False
+fb,641,Echinorhinus brucus,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Echinorhiniformes,Echinorhinidae,bathydemersal,0,0,1,310.0,TL,male,247.0,False
+fb,642,Echinorhinus cookei,"Pietschmann, 1928",Chordata,Elasmobranchii,Echinorhiniformes,Echinorhinidae,benthopelagic,0,0,1,400.0,TL,male,247.0,True
+fb,2643,Echiophis intertinctus,"(Richardson, 1848)",Chordata,Teleostei,Anguilliformes,Ophichthidae,demersal,0,0,1,180.0,TL,male,5217.0,False
+fb,2645,Echiophis punctifer,"(Kaup, 1859)",Chordata,Teleostei,Anguilliformes,Ophichthidae,reef-associated,0,0,1,180.0,TL,male,5217.0,False
+fb,340,Eleutheronema tetradactylum,"(Shaw, 1804)",Chordata,Teleostei,Carangaria/misc,Polynemidae,pelagic-neritic,1,1,1,200.0,TL,male,3479.0,True
+fb,6491,Enchelynassa canina,"(Quoy & Gaimard, 1824)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,250.0,TL,male,30874.0,False
+fb,6439,Epinephelus malabaricus,"(Bloch & Schneider, 1801)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,reef-associated,0,1,1,234.0,TL,male,5213.0,False
+fb,9217,Epinephelus caninus,"(Valenciennes, 1843)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,demersal,0,0,1,164.0,TL,male,89707.0,False
+fb,9224,Epinephelus costae,"(Steindachner, 1878)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,demersal,0,0,1,140.0,SL,male,12382.0,False
+fb,7338,Epinephelus daemelii,"(Günther, 1876)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,reef-associated,0,0,1,200.0,TL,male,9710.0,False
+fb,16,Epinephelus itajara,"(Lichtenstein, 1822)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,reef-associated,0,1,1,250.0,TL,male,26550.0,False
+fb,6468,Epinephelus lanceolatus,"(Bloch, 1790)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,reef-associated,0,1,1,270.0,TL,male,5213.0,False
+fb,7350,Epinephelus latifasciatus,"(Temminck & Schlegel, 1842)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,demersal,0,0,1,137.0,SL,male,4787.0,False
+fb,66479,Epinephelus quinquefasciatus,"(Bocourt, 1868)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,reef-associated,0,0,1,250.0,TL,male,89707.0,False
+fb,5525,Epinephelus tukula,"Morgans, 1959",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,reef-associated,0,0,1,200.0,TL,male,2872.0,False
+fb,4532,Eridacnis barbouri,"(Bigelow & Schroeder, 1944)",Chordata,Elasmobranchii,Carcharhiniformes,Proscylliidae,bathydemersal,0,0,1,200.0,TL,male,26340.0,False
+fb,4031,Erilepis zonifer,"(Lockington, 1880)",Chordata,Teleostei,Perciformes/Cottoidei,Anoplopomatidae,bathydemersal,0,0,1,183.0,TL,male,2850.0,False
+fb,87,Etelis carbunculus,"Cuvier, 1828",Chordata,Teleostei,Eupercaria/misc,Lutjanidae,benthopelagic,0,0,1,127.0,FL,male,2016.0,True
+fb,756,Eucrossorhinus dasypogon,"(Bleeker, 1867)",Chordata,Elasmobranchii,Orectolobiformes,Orectolobidae,reef-associated,0,0,1,366.0,TL,male,90102.0,False
+fb,908,Eusphyra blochii,"(Cuvier, 1816)",Chordata,Elasmobranchii,Carcharhiniformes,Sphyrnidae,benthopelagic,0,1,1,186.0,TL,male,6871.0,True
+fb,63385,Evoxymetopon macrophthalmus,"Chakraborty, Yoshino & Iwatsuki, 2006",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,161.5,SL,male,58273.0,True
+fb,8659,Evoxymetopon poeyi,"Günther, 1887",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,200.0,SL,male,6181.0,True
+fb,7498,Evoxymetopon taeniatum,"Gill, 1863",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,200.0,SL,male,6181.0,True
+fb,5444,Fistularia commersonii,"Rüppell, 1838",Chordata,Teleostei,Syngnathiformes,Fistulariidae,reef-associated,0,0,1,160.0,TL,male,9301.0,False
+fb,3276,Fistularia petimba,"Lacepède, 1803",Chordata,Teleostei,Syngnathiformes,Fistulariidae,reef-associated,0,1,1,200.0,TL,male,26999.0,False
+fb,3275,Fistularia tabacaria,"Linnaeus, 1758",Chordata,Teleostei,Syngnathiformes,Fistulariidae,reef-associated,0,1,1,200.0,TL,male,26938.0,False
+fb,62663,Fontitrygon colarensis,"(Santos, Gomes & Charvet-Almeida, 2004)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,pelagic-neritic,0,0,1,207.0,TL,male,56441.0,True
+fb,5924,Furgaleus macki,"(Whitley, 1943)",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,160.0,TL,male,6871.0,False
+fb,69,Gadus morhua,"Linnaeus, 1758",Chordata,Teleostei,Gadiformes,Gadidae,benthopelagic,0,1,1,200.0,TL,male,1371.0,True
+fb,886,Galeocerdo cuvier,"(Péron & Lesueur, 1822)",Chordata,Elasmobranchii,Carcharhiniformes,Galeocerdonidae,benthopelagic,0,1,1,750.0,TL,male,58784.0,True
+fb,4642,Galeorhinus galeus,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,benthopelagic,0,0,1,195.0,TL,female,40637.0,True
+fb,100,Gasterochisma melampus,"Richardson, 1845",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-oceanic,0,0,1,164.0,FL,male,168.0,True
+fb,482,Genypterus blacodes,"(Forster, 1801)",Chordata,Teleostei,Ophidiiformes,Ophidiidae,bathydemersal,0,0,1,200.0,SL,male,34024.0,False
+fb,485,Genypterus capensis,"(Smith, 1847)",Chordata,Teleostei,Ophidiiformes,Ophidiidae,bathydemersal,0,0,1,180.0,TL,male,3686.0,False
+fb,483,Genypterus chilensis,"(Guichenot, 1848)",Chordata,Teleostei,Ophidiiformes,Ophidiidae,bathydemersal,0,0,1,150.0,SL,male,34024.0,False
+fb,2532,Ginglymostoma cirratum,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Orectolobiformes,Ginglymostomatidae,reef-associated,0,1,1,430.0,TL,male,96339.0,False
+fb,68129,Ginglymostoma unami,"Del Moral-Flores, Ramírez-Antonio, Angulo & Pérez-Ponce de León, 2015",Chordata,Elasmobranchii,Orectolobiformes,Ginglymostomatidae,benthopelagic,0,0,1,207.0,TL,male,113902.0,True
+fb,2074,Glaucostegus cemiculus,"(Geoffroy Saint-Hilaire, 1817)",Chordata,Elasmobranchii,Rhinopristiformes,Glaucostegidae,demersal,0,1,1,242.0,TL,male,40637.0,False
+fb,8731,Glaucostegus granulatus,"(Cuvier, 1829)",Chordata,Elasmobranchii,Rhinopristiformes,Glaucostegidae,demersal,0,0,1,280.0,SL,male,30573.0,False
+fb,12578,Glaucostegus thouin,"(Anonymous [Lacepède], 1798)",Chordata,Elasmobranchii,Rhinopristiformes,Glaucostegidae,benthopelagic,0,0,1,300.0,TL,male,58048.0,True
+fb,12577,Glaucostegus typus,"(Anonymous [Bennett], 1830)",Chordata,Elasmobranchii,Rhinopristiformes,Glaucostegidae,demersal,1,1,1,270.0,TL,male,9909.0,False
+fb,887,Glyphis gangeticus,"(Müller & Henle, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,demersal,1,1,1,204.0,TL,male,244.0,False
+fb,64133,Glyphis garricki,"Compagno, White & Last, 2008",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,pelagic-oceanic,0,1,1,251.0,TL,female,76952.0,True
+fb,888,Glyphis glyphis,"(Müller & Henle, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,demersal,1,1,1,175.0,TL,female,244.0,False
+fb,9149,Guentherus altivela,"Osório, 1917",Chordata,Teleostei,Ateleopodiformes,Ateleopodidae,bathydemersal,0,0,1,200.0,TL,male,5528.0,False
+fb,106,Gymnosarda unicolor,"(Rüppell, 1836)",Chordata,Teleostei,Scombriformes,Scombridae,reef-associated,0,0,1,248.0,FL,male,40637.0,False
+fb,13783,Gymnothorax dovii,"(Günther, 1870)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,170.0,TL,male,5227.0,False
+fb,5391,Gymnothorax favagineus,"Bloch & Schneider, 1801",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,1,1,300.0,TL,male,9710.0,False
+fb,5392,Gymnothorax flavimarginatus,"(Rüppell, 1830)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,240.0,TL,male,48635.0,False
+fb,7546,Gymnothorax funebris,"Ranzani, 1839",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,250.0,TL,male,7251.0,False
+fb,58603,Gymnothorax isingteena,"(Richardson, 1845)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,180.0,TL,male,48635.0,False
+fb,6380,Gymnothorax javanicus,"(Bleeker, 1859)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,300.0,TL,male,9710.0,False
+fb,2613,Gymnothorax mordax,"(Ayres, 1859)",Chordata,Teleostei,Anguilliformes,Muraenidae,demersal,0,0,1,152.0,TL,male,2850.0,False
+fb,7547,Gymnothorax moringa,"(Cuvier, 1829)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,200.0,TL,male,57911.0,False
+fb,7465,Gymnothorax nudivomer,"(Günther, 1867)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,180.0,TL,male,9710.0,False
+fb,24383,Gymnothorax obesus,"(Whitley, 1932)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,0,0,1,180.0,TL,male,33839.0,False
+fb,2577,Gymnura altavela,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Myliobatiformes,Gymnuridae,demersal,0,1,1,400.0,WD,male,3709.0,False
+fb,54654,Gymnura hirundo,"(Lowe, 1843)",Chordata,Elasmobranchii,Myliobatiformes,Gymnuridae,demersal,0,0,1,167.0,WD,male,4439.0,False
+fb,5508,Gymnura natalensis,"(Gilchrist & Thompson, 1911)",Chordata,Elasmobranchii,Myliobatiformes,Gymnuridae,demersal,0,0,1,250.0,WD,male,3263.0,False
+fb,8260,Gymnura poecilura,"(Shaw, 1804)",Chordata,Elasmobranchii,Myliobatiformes,Gymnuridae,demersal,0,0,1,250.0,WD,male,30573.0,False
+fb,5898,Hemipristis elongata,"(Klunzinger, 1871)",Chordata,Elasmobranchii,Carcharhiniformes,Hemigaleidae,demersal,0,0,1,259.0,TL,male,130455.0,False
+fb,940,Hemitrygon akajei,"(Müller & Henle, 1841)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,1,1,200.0,TL,male,637.0,False
+fb,740,Heterodontus galeatus,"(Günther, 1870)",Chordata,Elasmobranchii,Heterodontiformes,Heterodontidae,reef-associated,0,0,1,152.0,TL,male,247.0,False
+fb,742,Heterodontus mexicanus,"Taylor & Castro-Aguirre, 1972",Chordata,Elasmobranchii,Heterodontiformes,Heterodontidae,demersal,0,0,1,170.0,TL,male,96339.0,False
+fb,743,Heterodontus portusjacksoni,"(Meyer, 1793)",Chordata,Elasmobranchii,Heterodontiformes,Heterodontidae,demersal,0,0,1,165.0,TL,male,247.0,False
+fb,637,Hexanchus griseus,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Hexanchiformes,Hexanchidae,bathydemersal,0,0,1,600.0,TL,male,124786.0,False
+fb,638,Hexanchus nakamurai,"Teng, 1962",Chordata,Elasmobranchii,Hexanchiformes,Hexanchidae,bathydemersal,0,0,1,206.0,TL,male,130455.0,False
+fb,70065,Hexanchus vitulus,"Springer & Waller, 1969",Chordata,Elasmobranchii,Hexanchiformes,Hexanchidae,bathydemersal,0,0,1,230.0,TL,male,124786.0,False
+fb,13151,Himantura marginata,"(Blyth, 1860)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,1,1,179.0,WD,male,9840.0,False
+fb,5507,Himantura uarnak,"(Gmelin, 1789)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,1,1,200.0,WD,male,3263.0,False
+fb,12584,Himantura undulata,"(Bleeker, 1852)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,0,1,410.0,TL,male,9840.0,False
+fb,1371,Hippoglossus hippoglossus,"(Linnaeus, 1758)",Chordata,Teleostei,Pleuronectiformes,Pleuronectidae,demersal,0,0,1,470.0,TL,male,7251.0,False
+fb,514,Hippoglossus stenolepis,"Schmidt, 1904",Chordata,Teleostei,Pleuronectiformes,Pleuronectidae,demersal,0,0,1,267.0,TL,female,40637.0,False
+fb,4633,Huso dauricus,"(Georgi, 1775)",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,demersal,1,1,1,560.0,TL,male,40142.0,False
+fb,2067,Huso huso,"(Linnaeus, 1758)",Chordata,Chondrostei,Acipenseriformes,Acipenseridae,pelagic-neritic,1,1,1,800.0,TL,male,59043.0,True
+fb,1247,Hypanus americanus,"(Hildebrand & Schroeder, 1928)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,reef-associated,0,1,1,200.0,WD,male,3168.0,False
+fb,2573,Hypanus dipterurus,"(Jordan & Gilbert, 1880)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,0,1,167.0,WD,male,122662.0,False
+fb,1248,Hypanus guttatus,"(Bloch & Schneider, 1801)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,0,1,200.0,WD,male,3168.0,False
+fb,13178,Hypanus longus,"(Garman, 1880)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,reef-associated,0,0,1,260.0,TL,male,9254.0,False
+fb,8967,Hypanus rudis,"(Günther, 1870)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,1,1,320.0,TL,male,4438.0,False
+fb,7342,Hyporthodus ergastularius,"(Whitley, 1930)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,demersal,0,0,1,157.0,TL,male,5222.0,False
+fb,1206,Hyporthodus mystacinus,"(Poey, 1852)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,bathydemersal,0,0,1,160.0,TL,male,3244.0,False
+fb,1207,Hyporthodus nigritus,"(Holbrook, 1855)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,demersal,0,0,1,230.0,TL,male,5222.0,False
+fb,6574,Hyporthodus septemfasciatus,"(Thunberg, 1793)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,reef-associated,0,0,1,155.0,TL,male,40637.0,False
+fb,3929,Icosteus aenigmaticus,"Lockington, 1880",Chordata,Teleostei,Scombriformes,Icosteidae,bathypelagic,0,0,1,213.0,TL,male,2850.0,True
+fb,23356,Ijimaia dofleini,"Sauter, 1905",Chordata,Teleostei,Ateleopodiformes,Ateleopodidae,bathydemersal,0,0,1,170.0,SL,male,559.0,False
+fb,8088,Ijimaia loppei,"Roule, 1922",Chordata,Teleostei,Ateleopodiformes,Ateleopodidae,bathydemersal,0,0,1,200.0,TL,male,36731.0,False
+fb,891,Isogomphodon oxyrhynchus,"(Valenciennes, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,demersal,0,1,1,160.0,TL,male,34266.0,False
+fb,217,Istiompax indica,"(Cuvier, 1832)",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,465.0,FL,male,40637.0,True
+fb,78,Istiophorus albicans,"(Latreille, 1804)",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,315.0,TL,male,43.0,True
+fb,77,Istiophorus platypterus,"(Shaw, 1792)",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,348.0,FL,male,40637.0,True
+fb,752,Isurus oxyrinchus,"Rafinesque, 1810",Chordata,Elasmobranchii,Lamniformes,Lamnidae,pelagic-oceanic,0,0,1,445.0,TL,male,106604.0,True
+fb,753,Isurus paucus,"Guitart, 1966",Chordata,Elasmobranchii,Lamniformes,Lamnidae,pelagic-oceanic,0,0,1,427.0,TL,male,106604.0,True
+fb,219,Kajikia albida,"(Poey, 1860)",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,300.0,TL,male,4770.0,True
+fb,223,Kajikia audax,"(Philippi, 1887)",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,420.0,TL,male,30874.0,True
+fb,892,Lamiopsis temminckii,"(Müller & Henle, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,demersal,0,1,1,208.0,TL,female,121648.0,False
+fb,755,Lamna ditropis,"Hubbs & Follett, 1947",Chordata,Elasmobranchii,Lamniformes,Lamnidae,pelagic-oceanic,0,0,1,305.0,TL,male,247.0,True
+fb,88,Lamna nasus,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Lamniformes,Lamnidae,pelagic-oceanic,0,0,1,350.0,TL,male,4645.0,True
+fb,54140,Lamprogrammus shcherbachevi,"Cohen & Rohr, 1993",Chordata,Teleostei,Ophidiiformes,Ophidiidae,benthopelagic,0,0,1,193.0,SL,male,31427.0,True
+fb,346,Lates calcarifer,"(Bloch, 1790)",Chordata,Teleostei,Carangaria/misc,Latidae,demersal,1,1,1,200.0,TL,male,7050.0,False
+fb,2063,Latimeria chalumnae,"Smith, 1939",Chordata,Coelacanthi,Coelacanthiformes,Latimeriidae,demersal,0,0,1,200.0,TL,female,30865.0,False
+fb,1042,Lepidocybium flavobrunneum,"(Smith, 1843)",Chordata,Teleostei,Scombriformes,Gempylidae,benthopelagic,0,0,1,200.0,SL,male,6181.0,True
+fb,645,Lepidopus caudatus,"(Euphrasen, 1788)",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,210.0,TL,male,36731.0,True
+fb,3910,Lepidopus fitchi,"Rosenblatt & Wilson, 1987",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,210.0,SL,male,9351.0,True
+fb,692,Lichia amia,"(Linnaeus, 1758)",Chordata,Teleostei,Carangiformes,Carangidae,pelagic-neritic,0,1,1,200.0,TL,male,57392.0,True
+fb,450,Lithognathus lithognathus,"(Cuvier, 1829)",Chordata,Teleostei,Eupercaria/misc,Sparidae,benthopelagic,0,1,1,200.0,TL,male,3198.0,True
+fb,23247,Lophius litulon,"(Jordan, 1902)",Chordata,Teleostei,Lophiiformes,Lophiidae,bathydemersal,0,0,1,150.0,SL,male,559.0,False
+fb,716,Lophius piscatorius,"Linnaeus, 1758",Chordata,Teleostei,Lophiiformes,Lophiidae,bathydemersal,0,0,1,200.0,SL,male,4712.0,False
+fb,23358,Lophotus capellei,"Temminck & Schlegel, 1845",Chordata,Teleostei,Lampriformes,Lophotidae,bathypelagic,0,0,1,200.0,SL,male,559.0,True
+fb,3261,Lophotus lacepede,"Giorna, 1809",Chordata,Teleostei,Lampriformes,Lophotidae,bathypelagic,0,0,1,200.0,TL,male,4165.0,True
+fb,1427,Lutjanus cyanopterus,"(Cuvier, 1828)",Chordata,Teleostei,Eupercaria/misc,Lutjanidae,reef-associated,0,1,1,160.0,TL,male,55.0,False
+fb,169,Lutjanus novemfasciatus,"Gill, 1862",Chordata,Teleostei,Eupercaria/misc,Lutjanidae,reef-associated,0,1,1,170.0,TL,male,9313.0,False
+fb,1725,Luvarus imperialis,"Rafinesque, 1810",Chordata,Teleostei,Acanthuriformes,Luvaridae,pelagic-oceanic,0,0,1,200.0,TL,male,9314.0,True
+fb,13431,Macrospinosa cuja,"(Hamilton, 1822)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,benthopelagic,1,1,1,152.0,TL,male,1813.0,True
+fb,64149,Maculabatis astra,"(Last, Manjaji-Matsumoto & Pogonoski, 2008)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,benthopelagic,0,0,1,180.0,WD,male,76963.0,True
+fb,15483,Maculabatis gerrardi,"(Gray, 1851)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,1,1,200.0,TL,male,9840.0,False
+fb,69728,Maculabatis macrura,"(Bleeker, 1852)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,0,1,220.0,TL,male,114953.0,False
+fb,218,Makaira mazara,"(Jordan & Snyder, 1901)",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,500.0,TL,male,30874.0,True
+fb,216,Makaira nigricans,"Lacepède, 1802",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,500.0,TL,male,11441.0,True
+fb,10207,Masturus lanceolatus,"(Liénard, 1840)",Chordata,Teleostei,Tetraodontiformes,Molidae,bathypelagic,0,1,1,337.0,TL,male,6952.0,True
+fb,5909,Megachasma pelagios,"Taylor, Compagno & Struhsaker, 1983",Chordata,Elasmobranchii,Lamniformes,Megachasmidae,pelagic-oceanic,0,0,1,709.0,TL,female,85838.0,True
+fb,15920,Megalonibea fusca,"Chu, Lo & Wu, 1963",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,benthopelagic,0,0,1,143.0,SL,male,559.0,True
+fb,1079,Megalops atlanticus,"Valenciennes, 1847",Chordata,Teleostei,Elopiformes,Megalopidae,reef-associated,1,1,1,250.0,TL,male,2683.0,False
+fb,15391,Megatrygon microps,"(Annandale, 1908)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,benthopelagic,0,1,1,320.0,TL,male,9840.0,True
+fb,322,Merluccius australis,"(Hutton, 1872)",Chordata,Teleostei,Gadiformes,Merlucciidae,benthopelagic,0,0,1,155.0,SL,male,58452.0,True
+fb,3333,Mycteroperca jordani,"(Jenkins & Evermann, 1889)",Chordata,Teleostei,Perciformes/Serranoidei,Epinephelidae,reef-associated,0,0,1,198.0,TL,male,2850.0,False
+fb,5910,Mitsukurina owstoni,"Jordan, 1898",Chordata,Elasmobranchii,Lamniformes,Mitsukurinidae,bathydemersal,0,0,1,617.0,TL,male,83323.0,False
+fb,65179,Mobula alfredi,"(Krefft, 1868)",Chordata,Elasmobranchii,Myliobatiformes,Mobulidae,benthopelagic,1,0,1,450.0,WD,male,,True
+fb,2061,Mobula birostris,"(Walbaum, 1792)",Chordata,Elasmobranchii,Myliobatiformes,Mobulidae,reef-associated,0,0,1,910.0,WD,male,58048.0,False
+fb,2586,Mobula hypostoma,"(Bancroft, 1831)",Chordata,Elasmobranchii,Myliobatiformes,Mobulidae,pelagic-neritic,0,0,1,230.0,WD,male,126011.0,True
+fb,7618,Mobula mobular,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Myliobatiformes,Mobulidae,pelagic-neritic,0,0,1,520.0,WD,male,4442.0,True
+fb,13191,Mobula munkiana,"Notarbartolo-di-Sciara, 1987",Chordata,Elasmobranchii,Myliobatiformes,Mobulidae,pelagic-oceanic,0,0,1,220.0,WD,male,28023.0,True
+fb,13194,Mobula tarapacana,"(Philippi, 1892)",Chordata,Elasmobranchii,Myliobatiformes,Mobulidae,reef-associated,0,0,1,328.0,WD,male,58048.0,False
+fb,2588,Mobula thurstoni,"(Lloyd, 1908)",Chordata,Elasmobranchii,Myliobatiformes,Mobulidae,pelagic-oceanic,0,0,1,220.0,WD,male,2850.0,True
+fb,26423,Mola alexandrini,"(Ranzani, 1839)",Chordata,Teleostei,Tetraodontiformes,Molidae,pelagic-oceanic,0,0,1,330.0,TL,male,132224.0,True
+fb,1732,Mola mola,"(Linnaeus, 1758)",Chordata,Teleostei,Tetraodontiformes,Molidae,pelagic-oceanic,0,0,1,333.0,TL,male,26340.0,True
+fb,68302,Mola tecta,"Nyegaard, Sawai, Gemmell, Gillum, Loneragan, Yamanoue & Stewart, 2017",Chordata,Teleostei,Tetraodontiformes,Molidae,pelagic-oceanic,0,0,1,242.0,TL,male,115933.0,True
+fb,1383,Molva dypterygia,"(Pennant, 1784)",Chordata,Teleostei,Gadiformes,Lotidae,demersal,0,0,1,155.0,TL,male,1371.0,False
+fb,33,Molva molva,"(Linnaeus, 1758)",Chordata,Teleostei,Gadiformes,Lotidae,demersal,0,0,1,200.0,TL,male,1371.0,False
+fb,353,Morone saxatilis,"(Walbaum, 1792)",Chordata,Teleostei,Eupercaria/misc,Moronidae,demersal,1,1,1,200.0,TL,male,86798.0,False
+fb,5514,Muraenesox bagio,"(Hamilton, 1822)",Chordata,Teleostei,Anguilliformes,Muraenesocidae,demersal,0,1,1,200.0,TL,male,559.0,False
+fb,298,Muraenesox cinereus,"(Forsskål, 1775)",Chordata,Teleostei,Anguilliformes,Muraenesocidae,demersal,1,1,1,220.0,TL,male,559.0,False
+fb,5943,Mustelus antarcticus,"Günther, 1870",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,175.0,TL,female,244.0,False
+fb,5938,Mustelus asterias,"Cloquet, 1819",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,154.0,TL,male,86318.0,False
+fb,5933,Mustelus lenticulatus,"Phillipps, 1932",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,151.0,TL,female,9072.0,False
+fb,2541,Mustelus lunulatus,"Jordan & Gilbert, 1882",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,175.0,TL,male,96339.0,False
+fb,5941,Mustelus manazo,"Bleeker, 1854",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,220.0,TL,male,4883.0,False
+fb,4996,Mustelus mustelus,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,200.0,TL,male,27000.0,False
+fb,5936,Mustelus punctulatus,"Risso, 1827",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,190.0,TL,male,,False
+fb,4330,Myliobatis aquila,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Myliobatiformes,Myliobatidae,benthopelagic,0,1,1,183.0,WD,male,4440.0,True
+fb,2582,Myliobatis californica,"Gill, 1865",Chordata,Elasmobranchii,Myliobatiformes,Myliobatidae,demersal,0,0,1,180.0,WD,male,2850.0,False
+fb,5895,Nebrius ferrugineus,"(Lesson, 1831)",Chordata,Elasmobranchii,Orectolobiformes,Ginglymostomatidae,reef-associated,0,0,1,320.0,TL,male,247.0,False
+fb,896,Negaprion acutidens,"(Rüppell, 1837)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,1,1,380.0,TL,male,5213.0,False
+fb,897,Negaprion brevirostris,"(Poey, 1868)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,1,1,340.0,TL,male,26938.0,False
+fb,3550,Nematistius pectoralis,"Gill, 1862",Chordata,Teleostei,Carangiformes,Nematistiidae,demersal,0,0,1,163.0,FL,male,40637.0,False
+fb,59502,Nemichthys larseni,"Nielsen & Smith, 1978",Chordata,Teleostei,Anguilliformes,Nemichthyidae,bathypelagic,0,0,1,160.6999969482422,TL,male,40789.0,True
+fb,7573,Nesiarchus nasutus,"Johnson, 1862",Chordata,Teleostei,Scombriformes,Gempylidae,benthopelagic,0,0,1,130.0,SL,male,6181.0,True
+fb,10220,Netuma thalassina,"(Rüppell, 1837)",Chordata,Teleostei,Siluriformes,Ariidae,demersal,1,1,1,185.0,TL,male,30573.0,False
+fb,2531,Notorynchus cepedianus,"(Péron, 1807)",Chordata,Elasmobranchii,Hexanchiformes,Hexanchidae,demersal,0,1,1,300.0,TL,male,5578.0,False
+fb,749,Odontaspis ferox,"(Risso, 1810)",Chordata,Elasmobranchii,Lamniformes,Odontaspididae,benthopelagic,0,0,1,450.0,TL,male,89422.0,True
+fb,750,Odontaspis noronhai,"(Maul, 1955)",Chordata,Elasmobranchii,Lamniformes,Odontaspididae,pelagic-oceanic,0,0,1,367.0,TL,male,247.0,True
+fb,1105,Ophichthus ophis,"(Linnaeus, 1758)",Chordata,Teleostei,Anguilliformes,Ophichthidae,demersal,0,0,1,210.0,TL,male,26938.0,False
+fb,12008,Ophichthus rex,"Böhlke & Caruso, 1980",Chordata,Teleostei,Anguilliformes,Ophichthidae,demersal,0,0,1,211.0,TL,male,7251.0,False
+fb,509,Ophiodon elongatus,"Girard, 1854",Chordata,Teleostei,Perciformes/Cottoidei,Hexagrammidae,demersal,0,0,1,152.0,TL,male,2850.0,False
+fb,12980,Ophisurus macrorhynchos,"Bleeker, 1853",Chordata,Teleostei,Anguilliformes,Ophichthidae,demersal,0,0,1,207.0,TL,male,83530.0,False
+fb,1745,Ophisurus serpens,"(Linnaeus, 1758)",Chordata,Teleostei,Anguilliformes,Ophichthidae,demersal,0,1,1,250.0,TL,male,3972.0,False
+fb,108,Orcynopsis unicolor,"(Geoffroy Saint-Hilaire, 1817)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-neritic,0,1,1,130.0,FL,male,168.0,True
+fb,63715,Orectolobus halei,"Whitley, 1940",Chordata,Elasmobranchii,Orectolobiformes,Orectolobidae,demersal,0,0,1,256.0,TL,male,106604.0,False
+fb,758,Orectolobus maculatus,"(Bonnaterre, 1788)",Chordata,Elasmobranchii,Orectolobiformes,Orectolobidae,reef-associated,0,0,1,320.0,TL,male,247.0,False
+fb,759,Orectolobus ornatus,"(De Vis, 1883)",Chordata,Elasmobranchii,Orectolobiformes,Orectolobidae,reef-associated,0,0,1,290.0,TL,male,6871.0,False
+fb,4570,Otolithoides biauritus,"(Cantor, 1849)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,demersal,0,0,1,160.0,SL,male,9772.0,False
+fb,12056,Otolithoides pama,"(Hamilton, 1822)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,benthopelagic,1,1,1,160.0,TL,male,7050.0,True
+fb,9182,Parahucho perryi,"(Brevoort, 1856)",Chordata,Teleostei,Salmoniformes,Salmonidae,benthopelagic,1,1,1,200.0,TL,male,559.0,True
+fb,4228,Paralichthys californicus,"(Ayres, 1859)",Chordata,Teleostei,Pleuronectiformes,Paralichthyidae,demersal,0,1,1,152.0,TL,male,2850.0,False
+fb,69274,Parupeneus inayatae,"Uiblein & Fahmi, 2018",Chordata,Teleostei,Mulliformes,Mullidae,demersal,0,0,1,150.0,SL,male,119514.0,False
+fb,65900,Pastinachus ater,"(Macleay, 1883)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,reef-associated,0,1,1,200.0,WD,male,114953.0,False
+fb,8203,Pastinachus sephen,"(Fabricius, 1775)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,reef-associated,1,1,1,183.0,WD,male,37816.0,False
+fb,12587,Pateobatis fai,"(Jordan & Seale, 1906)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,reef-associated,0,0,1,183.0,TL,male,40637.0,False
+fb,447,Petrus rupestris,"(Valenciennes, 1830)",Chordata,Teleostei,Eupercaria/misc,Sparidae,demersal,0,1,1,200.0,TL,male,3198.0,False
+fb,7376,Plesiobatis daviesi,"(Wallace, 1967)",Chordata,Elasmobranchii,Myliobatiformes,Plesiobatidae,bathydemersal,0,0,1,270.0,TL,male,3263.0,False
+fb,720,Pliotrema warreni,"Regan, 1906",Chordata,Elasmobranchii,Pristiophoriformes,Pristiophoridae,demersal,0,0,1,170.0,TL,male,5578.0,False
+fb,65478,Poecilopsetta multiradiata,"Kawai, Amaoka & Séret, 2010",Chordata,Teleostei,Pleuronectiformes,Poecilopsettidae,bathydemersal,0,0,1,155.0,SL,male,84061.0,False
+fb,425,Pogonias cromis,"(Linnaeus, 1766)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,demersal,0,1,1,170.0,TL,male,7251.0,False
+fb,6427,Polydactylus macrochir,"(Günther, 1867)",Chordata,Teleostei,Carangaria/misc,Polynemidae,demersal,1,1,1,170.0,FL,male,6390.0,False
+fb,5002,Polydactylus quadrifilis,"(Cuvier, 1829)",Chordata,Teleostei,Carangaria/misc,Polynemidae,demersal,1,1,1,200.0,TL,male,57402.0,False
+fb,349,Polyprion americanus,"(Bloch & Schneider, 1801)",Chordata,Teleostei,Acropomatiformes,Polyprionidae,demersal,0,0,1,210.0,TL,male,7251.0,False
+fb,350,Polyprion oxygeneios,"(Schneider & Forster, 1801)",Chordata,Teleostei,Acropomatiformes,Polyprionidae,demersal,0,0,1,160.0,TL,male,89467.0,False
+fb,898,Prionace glauca,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,pelagic-oceanic,0,1,1,400.0,TL,male,35388.0,True
+fb,15378,Pristis clavata,"Garman, 1906",Chordata,Elasmobranchii,Rhinopristiformes,Pristidae,demersal,0,1,1,318.0,TL,male,116378.0,False
+fb,2546,Pristis microdon,"Latham, 1794",Chordata,Elasmobranchii,Rhinopristiformes,Pristidae,demersal,1,1,1,700.0,TL,male,58048.0,False
+fb,2057,Pristis pectinata,"Latham, 1794",Chordata,Elasmobranchii,Rhinopristiformes,Pristidae,demersal,1,1,1,760.0,TL,male,6871.0,False
+fb,51176,Pristis perotteti,"Müller & Henle, 1841",Chordata,Elasmobranchii,Rhinopristiformes,Pristidae,benthopelagic,1,1,1,650.0,TL,male,6902.0,True
+fb,8940,Pristis pristis,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Rhinopristiformes,Pristidae,demersal,1,1,1,750.0,TL,male,57708.0,False
+fb,7956,Pristis zijsron,"Bleeker, 1851",Chordata,Elasmobranchii,Rhinopristiformes,Pristidae,demersal,1,1,1,730.0,TL,male,5578.0,False
+fb,15184,Procetichthys kreffti,"Paxton, 1989",Chordata,Teleostei,Beryciformes,Cetomimidae,bathypelagic,0,0,1,237.0,SL,male,35509.0,True
+fb,4571,Protonibea diacanthus,"(Lacepède, 1802)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,demersal,0,1,1,165.0,TL,female,121653.0,False
+fb,4513,Psephurus gladius,"(Martens, 1862)",Chordata,Chondrostei,Acipenseriformes,Polyodontidae,demersal,1,1,1,300.0,TL,male,28581.0,False
+fb,2549,Pseudobatos productus,"(Ayres, 1854)",Chordata,Elasmobranchii,Rhinopristiformes,Rhinobatidae,demersal,0,1,1,170.0,TL,female,48844.0,False
+fb,5009,Pseudotolithus senegallus,"(Cuvier, 1830)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,demersal,0,1,1,230.0,TL,male,2683.0,False
+fb,2536,Pseudotriakis microdon,"de Brito Capello, 1868",Chordata,Elasmobranchii,Carcharhiniformes,Pseudotriakidae,bathydemersal,0,0,1,295.0,TL,female,244.0,False
+fb,3542,Rachycentron canadum,"(Linnaeus, 1766)",Chordata,Teleostei,Carangiformes,Rachycentridae,reef-associated,0,1,1,200.0,TL,male,10790.0,False
+fb,3267,Regalecus glesne,"Ascanius, 1772",Chordata,Teleostei,Lampriformes,Regalecidae,pelagic-oceanic,0,0,1,800.0,TL,male,92949.0,True
+fb,25038,Regalecus russellii,"(Cuvier, 1816)",Chordata,Teleostei,Lampriformes,Regalecidae,bathypelagic,0,0,1,800.0,TL,male,92949.0,True
+fb,8729,Rhina ancylostomus,"Bloch & Schneider, 1801",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,reef-associated,0,0,1,300.0,TL,male,58784.0,False
+fb,2081,Rhincodon typus,"Smith, 1828",Chordata,Elasmobranchii,Orectolobiformes,Rhincodontidae,pelagic-oceanic,0,0,1,2000.0,TL,female,48722.0,True
+fb,5016,Rhinobatos rhinobatos,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Rhinopristiformes,Rhinobatidae,demersal,0,1,1,185.0,TL,male,127374.0,False
+fb,22766,Rhinochimaera pacifica,"(Mitsukuri, 1895)",Chordata,Holocephali,Chimaeriformes,Rhinochimaeridae,bathydemersal,0,0,1,159.0,TL,male,122636.0,False
+fb,7971,Rhinoptera javanica,"Müller & Henle, 1841",Chordata,Elasmobranchii,Myliobatiformes,Rhinopteridae,reef-associated,0,1,1,165.0,WD,male,114953.0,False
+fb,8976,Rhinoptera marginata,"(Geoffroy Saint-Hilaire, 1817)",Chordata,Elasmobranchii,Myliobatiformes,Rhinopteridae,benthopelagic,0,0,1,200.0,WD,male,6678.0,True
+fb,899,Rhizoprionodon acutus,"(Rüppell, 1837)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,benthopelagic,1,1,1,175.0,TL,male,12693.0,True
+fb,901,Rhizoprionodon longurio,"(Jordan & Gilbert, 1882)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,benthopelagic,0,0,1,154.0,TL,female,244.0,True
+fb,15380,Rhynchobatus australiae,"Whitley, 1939",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,demersal,0,0,1,300.0,TL,female,114953.0,False
+fb,5503,Rhynchobatus djiddensis,"(Forsskål, 1775)",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,reef-associated,0,1,1,310.0,TL,male,5578.0,False
+fb,57375,Rhynchobatus laevis,"(Bloch & Schneider, 1801)",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,demersal,0,0,1,270.0,TL,male,106604.0,False
+fb,5017,Rhynchobatus luebberti,"Ehrenbaum, 1915",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,demersal,0,0,1,300.0,TL,male,2683.0,False
+fb,69253,Rhynchobatus mononoke,"Koeda, Itou, Yamada & Motomura, 2020",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,pelagic-neritic,0,0,1,200.0,TL,female,123186.0,True
+fb,64134,Rhynchobatus palpebratus,"Compagno & Last, 2008",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,demersal,0,0,1,262.0,TL,male,114953.0,False
+fb,65550,Rhynchobatus springeri,"Compagno & Last, 2010",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,pelagic-neritic,0,1,1,215.0,TL,male,84284.0,True
+fb,68213,Rhynchorhina mauritaniensis,"Séret & Naylor, 2016",Chordata,Elasmobranchii,Rhinopristiformes,Rhinidae,pelagic-neritic,0,0,1,224.0,TL,male,109576.0,True
+fb,7613,Rostroraja alba,"(Lacepède, 1803)",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,230.0,TL,male,11284.0,False
+fb,1044,Ruvettus pretiosus,"Cocco, 1833",Chordata,Teleostei,Scombriformes,Gempylidae,benthopelagic,0,0,1,300.0,TL,male,5951.0,True
+fb,9109,Saccopharynx ampullaceus,"(Harwood, 1827)",Chordata,Teleostei,Saccopharyngiformes,Saccopharyngidae,bathypelagic,0,0,1,161.0,TL,male,27000.0,True
+fb,238,Salmo trutta,"Linnaeus, 1758",Chordata,Teleostei,Salmoniformes,Salmonidae,pelagic-neritic,1,1,1,140.0,SL,male,682.0,True
+fb,112,Sarda australis,"(Macleay, 1881)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-neritic,0,0,1,180.0,FL,male,40637.0,True
+fb,60572,Schedophilus griseolineatus,"(Norman, 1937)",Chordata,Teleostei,Scombriformes,Centrolophidae,pelagic-oceanic,0,0,1,256.5,SL,male,35509.0,True
+fb,952,Sciades parkeri,"(Traill, 1832)",Chordata,Teleostei,Siluriformes,Ariidae,demersal,0,1,1,190.0,TL,male,86589.0,False
+fb,1191,Sciaenops ocellatus,"(Linnaeus, 1766)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,demersal,0,1,1,155.0,TL,male,3702.0,False
+fb,120,Scomberomorus cavalla,"(Cuvier, 1829)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-neritic,0,0,1,184.0,TL,male,9710.0,True
+fb,121,Scomberomorus commerson,"(Lacepède, 1800)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-neritic,0,0,1,240.0,FL,male,5765.0,True
+fb,124,Scomberomorus koreanus,"(Kishinouye, 1915)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-neritic,0,0,1,150.0,FL,male,168.0,True
+fb,134,Scomberomorus regalis,"(Bloch, 1793)",Chordata,Teleostei,Scombriformes,Scombridae,reef-associated,0,0,1,183.0,TL,male,26340.0,False
+fb,137,Scomberomorus sinensis,"(Lacepède, 1800)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-neritic,1,1,1,247.0,TL,male,83530.0,True
+fb,854,Scyliorhinus stellaris,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Carcharhiniformes,Scyliorhinidae,reef-associated,0,0,1,170.0,TL,male,26999.0,False
+fb,53991,Scymnodon ichiharai,"Yano & Tanaka, 1984",Chordata,Elasmobranchii,Squaliformes,Somniosidae,bathypelagic,0,0,1,151.10000610351562,TL,female,131163.0,True
+fb,665,Scymnodon macracanthus,"(Regan, 1906)",Chordata,Elasmobranchii,Squaliformes,Somniosidae,bathydemersal,0,0,1,170.0,TL,female,247.0,False
+fb,10,Scyris indica,"Rüppell, 1830",Chordata,Teleostei,Carangiformes,Carangidae,reef-associated,0,1,1,165.0,TL,male,9710.0,False
+fb,1005,Seriola dumerili,"(Risso, 1810)",Chordata,Teleostei,Carangiformes,Carangidae,reef-associated,0,0,1,190.0,TL,male,3397.0,False
+fb,382,Seriola lalandi,"Valenciennes, 1833",Chordata,Teleostei,Carangiformes,Carangidae,benthopelagic,0,1,1,250.0,TL,male,27865.0,True
+fb,1007,Seriola rivoliana,"Valenciennes, 1833",Chordata,Teleostei,Carangiformes,Carangidae,reef-associated,0,0,1,160.0,FL,male,40637.0,False
+fb,65976,Somniosus antarcticus,"Whitley, 1939",Chordata,Elasmobranchii,Squaliformes,Somniosidae,benthopelagic,0,0,1,438.0,TL,male,50224.0,True
+fb,138,Somniosus microcephalus,"(Bloch & Schneider, 1801)",Chordata,Elasmobranchii,Squaliformes,Somniosidae,benthopelagic,0,0,1,550.0,TL,female,247.0,True
+fb,2544,Somniosus pacificus,"Bigelow & Schroeder, 1944",Chordata,Elasmobranchii,Squaliformes,Somniosidae,benthopelagic,0,0,1,440.0,TL,male,247.0,True
+fb,66490,Stenodus nelma,"(Pallas, 1773)",Chordata,Teleostei,Salmoniformes,Salmonidae,benthopelagic,1,1,1,150.0,SL,male,59043.0,True
+fb,8991,Spectrunculus grandis,"(Günther, 1877)",Chordata,Teleostei,Ophidiiformes,Ophidiidae,bathydemersal,0,0,1,127.0,SL,male,34024.0,False
+fb,5030,Sphyraena afra,"Peters, 1844",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,pelagic-neritic,0,1,1,205.0,TL,male,57401.0,True
+fb,68665,Sphyraena arabiansis,"Abdussamad & Retheesh, 2015",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,pelagic-oceanic,0,0,1,142.0,SL,male,111545.0,True
+fb,3678,Sphyraena argentea,"Girard, 1854",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,pelagic-neritic,0,0,1,145.0,FL,male,40637.0,True
+fb,1235,Sphyraena barracuda,"(Edwards, 1771)",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,reef-associated,0,1,1,200.0,TL,male,7251.0,False
+fb,6405,Sphyraena ensis,"Jordan & Gilbert, 1882",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,pelagic-neritic,0,0,1,127.0,FL,male,40637.0,True
+fb,1236,Sphyraena guachancho,"Cuvier, 1829",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,pelagic-neritic,0,1,1,200.0,TL,male,27000.0,True
+fb,7939,Sphyraena qenie,"Klunzinger, 1870",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,reef-associated,0,0,1,170.0,TL,male,9710.0,False
+fb,1765,Sphyraena sphyraena,"(Linnaeus, 1758)",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,pelagic-neritic,0,0,1,165.0,TL,male,3397.0,True
+fb,10202,Sphyraena viridensis,"Cuvier, 1829",Chordata,Teleostei,Carangaria/misc,Sphyraenidae,pelagic-neritic,0,0,1,128.0,FL,male,40637.0,True
+fb,911,Sphyrna couardi,"Cadenat, 1951",Chordata,Elasmobranchii,Carcharhiniformes,Sphyrnidae,benthopelagic,0,0,1,300.0,TL,male,244.0,True
+fb,912,Sphyrna lewini,"(Griffith & Smith, 1834)",Chordata,Elasmobranchii,Carcharhiniformes,Sphyrnidae,pelagic-oceanic,0,1,1,430.0,TL,male,26938.0,True
+fb,914,Sphyrna mokarran,"(Rüppell, 1837)",Chordata,Elasmobranchii,Carcharhiniformes,Sphyrnidae,pelagic-oceanic,0,1,1,610.0,TL,male,244.0,True
+fb,917,Sphyrna zygaena,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Carcharhiniformes,Sphyrnidae,pelagic-oceanic,0,1,1,500.0,TL,male,35388.0,True
+fb,24086,Spiniraja whitleyi,"(Iredale, 1938)",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,200.0,TL,male,114953.0,False
+fb,139,Squalus acanthias,"Linnaeus, 1758",Chordata,Elasmobranchii,Squaliformes,Squalidae,bathydemersal,0,1,1,160.0,TL,male,119696.0,False
+fb,725,Squatina aculeata,"Cuvier, 1829",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,0,1,188.0,TL,male,247.0,False
+fb,727,Squatina argentina,"(Marini, 1930)",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,0,1,170.0,TL,male,247.0,False
+fb,728,Squatina australis,"Regan, 1906",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,0,1,152.0,TL,male,247.0,False
+fb,729,Squatina californica,"Ayres, 1859",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,0,1,152.0,TL,male,247.0,False
+fb,731,Squatina dumeril,"Lesueur, 1818",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,bathydemersal,0,0,1,152.0,TL,male,247.0,False
+fb,733,Squatina japonica,"Bleeker, 1858",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,0,1,200.0,TL,male,247.0,False
+fb,734,Squatina nebulosa,"Regan, 1906",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,0,1,163.0,TL,female,247.0,False
+fb,53931,Squatina occulta,"Vooren & da Silva, 1991",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,0,1,156.0,TL,female,128028.0,False
+fb,735,Squatina oculata,"Bonaparte, 1840",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,0,1,160.0,TL,male,247.0,False
+fb,736,Squatina squatina,"(Linnaeus, 1758)",Chordata,Elasmobranchii,Squatiniformes,Squatinidae,demersal,0,1,1,244.0,TL,female,247.0,False
+fb,5374,Stegostoma tigrinum,"(Forster, 1781)",Chordata,Elasmobranchii,Orectolobiformes,Stegostomatidae,reef-associated,0,1,1,354.0,TL,male,58048.0,False
+fb,23382,Stereolepis doederleini,"Lindberg & Krasyukova, 1969",Chordata,Teleostei,Acropomatiformes,Stereolepididae,bathydemersal,0,0,1,200.0,TL,male,559.0,False
+fb,3310,Stereolepis gigas,"Ayres, 1859",Chordata,Teleostei,Acropomatiformes,Stereolepididae,demersal,0,0,1,250.0,TL,male,40637.0,False
+fb,9023,Strongylura senegalensis,"(Valenciennes, 1846)",Chordata,Teleostei,Beloniformes,Belonidae,pelagic-neritic,0,1,1,150.0,SL,male,2683.0,True
+fb,8595,Strophidon sathete,"(Hamilton, 1822)",Chordata,Teleostei,Anguilliformes,Muraenidae,reef-associated,1,1,1,400.0,TL,male,3258.0,False
+fb,1249,Styracura schmardae,"(Werner, 1904)",Chordata,Elasmobranchii,Myliobatiformes,Potamotrygonidae,demersal,0,0,1,200.0,WD,male,5217.0,False
+fb,7476,Synaphobranchus affinis,"Günther, 1877",Chordata,Teleostei,Anguilliformes,Synaphobranchidae,benthopelagic,0,0,1,160.0,TL,male,26895.0,True
+fb,3264,Trachipterus altivelis,"Kner, 1859",Chordata,Teleostei,Lampriformes,Trachipteridae,pelagic-oceanic,0,0,1,183.0,TL,male,2850.0,True
+fb,3265,Trachipterus arcticus,"(Brünnich, 1788)",Chordata,Teleostei,Lampriformes,Trachipteridae,bathypelagic,0,0,1,300.0,TL,male,35388.0,True
+fb,23360,Trachipterus ishikawae,"Jordan & Snyder, 1901",Chordata,Teleostei,Lampriformes,Trachipteridae,pelagic-oceanic,0,0,1,270.0,SL,male,559.0,True
+fb,14241,Trachipterus jacksonensis,"(Ramsay, 1881)",Chordata,Teleostei,Lampriformes,Trachipteridae,bathypelagic,0,1,1,220.0,TL,male,47377.0,True
+fb,1777,Trachipterus trachypterus,"(Gmelin, 1789)",Chordata,Teleostei,Lampriformes,Trachipteridae,bathypelagic,0,0,1,300.0,TL,male,4506.0,True
+fb,8969,Taeniurops grabatus,"(Geoffroy Saint-Hilaire, 1817)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,demersal,0,0,1,250.0,TL,male,4438.0,False
+fb,6482,Taeniurops meyeni,"(Müller & Henle, 1841)",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,reef-associated,0,0,1,330.0,TL,male,30573.0,False
+fb,3915,Tetrapturus angustirostris,"Tanaka, 1915",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,230.0,TL,male,9308.0,True
+fb,1823,Tetrapturus belone,"Rafinesque, 1810",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,240.0,TL,male,4770.0,True
+fb,222,Tetrapturus georgii,"Lowe, 1841",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,184.0,FL,male,43.0,True
+fb,220,Tetrapturus pfluegeri,"Robins & de Sylva, 1963",Chordata,Teleostei,Carangiformes,Istiophoridae,pelagic-oceanic,0,0,1,254.0,FL,male,40637.0,True
+fb,2553,Tetronarce nobiliana,"(Bonaparte, 1835)",Chordata,Elasmobranchii,Torpediniformes,Torpedinidae,benthopelagic,0,0,1,180.0,TL,male,2803.0,True
+fb,68786,Tetronarce occidentalis,"(Storer, 1843)",Chordata,Elasmobranchii,Torpediniformes,Torpedinidae,benthopelagic,0,0,1,154.0,TL,male,114953.0,True
+fb,142,Thunnus alalunga,"(Bonnaterre, 1788)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-oceanic,0,0,1,140.0,FL,male,3669.0,True
+fb,143,Thunnus albacares,"(Bonnaterre, 1788)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-oceanic,0,1,1,239.0,FL,male,40637.0,True
+fb,145,Thunnus maccoyii,"(Castelnau, 1872)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-oceanic,0,0,1,245.0,FL,male,5203.0,True
+fb,146,Thunnus obesus,"(Lowe, 1839)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-oceanic,0,0,1,250.0,TL,male,27000.0,True
+fb,14290,Thunnus orientalis,"(Temminck & Schlegel, 1844)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-oceanic,0,1,1,300.0,FL,male,9340.0,True
+fb,147,Thunnus thynnus,"(Linnaeus, 1758)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-oceanic,0,1,1,458.0,TL,male,26340.0,True
+fb,148,Thunnus tonggol,"(Bleeker, 1851)",Chordata,Teleostei,Scombriformes,Scombridae,pelagic-neritic,0,0,1,145.0,FL,male,40637.0,True
+fb,489,Thyrsites atun,"(Euphrasen, 1791)",Chordata,Teleostei,Scombriformes,Gempylidae,benthopelagic,0,1,1,200.0,SL,male,3630.0,True
+fb,7698,Thyrsitoides marleyi,"Fowler, 1929",Chordata,Teleostei,Scombriformes,Gempylidae,benthopelagic,0,0,1,200.0,TL,male,4408.0,True
+fb,6317,Totoaba macdonaldi,"(Gilbert, 1890)",Chordata,Teleostei,Eupercaria/misc,Sciaenidae,benthopelagic,0,1,1,200.0,TL,male,9118.0,True
+fb,907,Triaenodon obesus,"(Rüppell, 1837)",Chordata,Elasmobranchii,Carcharhiniformes,Carcharhinidae,reef-associated,0,0,1,213.0,TL,male,244.0,False
+fb,5947,Triakis maculata,"Kner & Steindachner, 1867",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,180.0,TL,male,244.0,False
+fb,5948,Triakis megalopterus,"(Smith, 1839)",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,0,1,174.0,TL,female,244.0,False
+fb,2543,Triakis semifasciata,"Girard, 1855",Chordata,Elasmobranchii,Carcharhiniformes,Triakidae,demersal,0,1,1,198.0,TL,male,244.0,False
+fb,69710,Trichiurus japonicus,"Temminck & Schlegel, 1844",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,0,1,213.0,TL,male,7142.0,True
+fb,1288,Trichiurus lepturus,"Linnaeus, 1758",Chordata,Teleostei,Scombriformes,Trichiuridae,benthopelagic,0,1,1,234.0,TL,male,26340.0,True
+fb,976,Tylosurus acus,"(Lacepède, 1803)",Chordata,Teleostei,Beloniformes,Belonidae,reef-associated,0,0,1,153.0,TL,male,26340.0,False
+fb,9025,Tylosurus imperialis,"(Rafinesque, 1810)",Chordata,Teleostei,Beloniformes,Belonidae,pelagic-oceanic,0,0,1,140.0,SL,male,3397.0,True
+fb,68054,Urogymnus acanthobothrium,"Last, White & Kyne, 2016",Chordata,Elasmobranchii,Myliobatiformes,Dasyatidae,benthopelagic,0,1,1,161.0,WD,female,110274.0,True
+fb,226,Xiphias gladius,"Linnaeus, 1758",Chordata,Teleostei,Carangiformes,Xiphiidae,pelagic-oceanic,0,0,1,455.0,FL,male,40637.0,True
+fb,51636,Zearaja chilensis,"(Guichenot, 1848)",Chordata,Elasmobranchii,Rajiformes,Rajidae,demersal,0,0,1,152.0,TL,male,120403.0,False
+slb,83900,Aipysurus laevis,"Lacépède, 1804",Chordata,Reptilia,Squamata,Hydrophiidae,reef-associated,0,0,1,200.0,TL,male,2357.0,True
+slb,57844,Architeuthis dux,"Steenstrup, 1860",Mollusca,Cephalopoda,Teuthida,Architeuthidae,bathypelagic,0,0,1,2000.0,TL,male,122362.0,True
+slb,68958,Arctocephalus australis,"(Zimmermann, 1783)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,190.0,TL,male,1394.0,True
+slb,68956,Arctocephalus forsteri,"(Lesson, 1828)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,200.0,TL,male,1394.0,True
+slb,68959,Arctocephalus galapagoensis,"Heller, 1904",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,160.0,TL,male,1394.0,True
+slb,68955,Arctocephalus gazella,"(Peters, 1875)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,200.0,TL,male,1394.0,True
+slb,68960,Arctocephalus philippii,"(Peters, 1866)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,210.0,TL,male,1394.0,True
+slb,68954,Arctocephalus pusillus,"(Schreber, 1775)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,230.0,TL,male,1394.0,True
+slb,68961,Arctocephalus townsendi,"Merriam, 1897",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,190.0,TL,male,1394.0,True
+slb,68957,Arctocephalus tropicalis,"(Gray, 1872)",Chordata,Mammalia,Carnivora,Otariidae,pelagic,0,0,1,180.0,TL,male,1394.0,True
+slb,69009,Balaena mysticetus,"Linnaeus, 1758",Chordata,Mammalia,Cetartiodactyla,Balaenidae,pelagic,0,0,1,2000.0,TL,female,1394.0,True
+slb,69003,Balaenoptera acutorostrata,"Lacépède, 1804",Chordata,Mammalia,Cetartiodactyla,Balaenopteridae,pelagic-neritic,0,1,1,1070.0,TL,male,1394.0,True
+slb,70932,Balaenoptera bonaerensis,"Burmeister, 1867",Chordata,Mammalia,Cetartiodactyla,Balaenopteridae,pelagic-oceanic,0,0,1,890.0,TL,female,79551.0,True
+slb,69005,Balaenoptera borealis,"Lesson, 1828",Chordata,Mammalia,Cetartiodactyla,Balaenopteridae,pelagic,0,0,1,1800.0,TL,male,1394.0,True
+slb,70936,Balaenoptera brydei,"Olsen, 1913",Chordata,Mammalia,Cetartiodactyla,Balaenopteridae,pelagic-oceanic,0,0,1,1560.0,TL,female,1522.0,True
+slb,69004,Balaenoptera edeni,"Anderson, 1879",Chordata,Mammalia,Cetartiodactyla,Balaenopteridae,pelagic,0,0,1,1550.0,TL,male,1394.0,True
+slb,69007,Balaenoptera musculus,"(Linnaeus, 1758)",Chordata,Mammalia,Cetartiodactyla,Balaenopteridae,pelagic,0,0,1,3300.0,TL,male,99323.0,True
+slb,69006,Balaenoptera physalus,"(Linnaeus, 1758)",Chordata,Mammalia,Cetartiodactyla,Balaenopteridae,pelagic,0,0,1,2700.0,TL,male,1394.0,True
+slb,68885,Berardius arnuxii,"Duvernoy, 1851",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic-oceanic,0,0,1,975.0,TL,male,1394.0,True
+slb,68886,Berardius bairdii,"Stejneger, 1883",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,1280.0,TL,female,1394.0,True
+slb,69422,Callorhinus ursinus,"(Linnaeus, 1758)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,210.0,TL,male,1394.0,True
+slb,69010,Caperea marginata,"(Gray, 1846)",Chordata,Mammalia,Cetartiodactyla,Neobalaenidae,pelagic,0,0,1,650.0,TL,female,1394.0,True
+slb,69389,Cephalorhynchus commersonii,"(Lacépède, 1804)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,175.0,TL,male,1394.0,True
+slb,69390,Cephalorhynchus eutropia,"Gray, 1846",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,170.0,TL,male,1394.0,True
+slb,69391,Cephalorhynchus heavisidii,"(Gray, 1828)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,170.0,TL,male,1394.0,True
+slb,57960,Cirrothauma magna,"(Hoyle, 1885)",Mollusca,Cephalopoda,Octopoda,Cirroteuthidae,benthopelagic,0,0,1,170.0,TL,male,96968.0,True
+slb,67466,Crocodylus porosus,"Schneider, 1801",Chordata,Reptilia,Crocodilia,Crocodylidae,pelagic,1,0,1,615.0,TL,male,77094.0,True
+slb,44385,Cyanea capillata,"(Linnaeus, 1758)",Cnidaria,Scyphozoa,Semaeostomeae,Cyaneidae,pelagic,0,0,1,228.6,WD,male,99323.0,True
+slb,68967,Cystophora cristata,"(Erxleben, 1777)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,260.0,TL,male,1394.0,True
+slb,69408,Delphinapterus leucas,"(Pallas, 1776)",Chordata,Mammalia,Cetartiodactyla,Monodontidae,pelagic,0,1,1,550.0,TL,male,1394.0,True
+slb,69381,Delphinus delphis,"Linnaeus, 1758",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic-oceanic,0,0,1,260.0,TL,male,1394.0,True
+slb,67021,Dermochelys coriacea,"(Vandelli, 1761)",Chordata,Not assigned,Testudines,Dermochelyidae,benthopelagic,0,0,1,256.5,CL,male,1397.0,True
+slb,83916,Disteira kingii,"(Boulenger, 1896)",Chordata,Reptilia,Squamata,Hydrophiidae,demersal,0,0,1,165.0,SVL,male,74665.0,True
+slb,83917,Disteira major,"(Shaw, 1802)",Chordata,Reptilia,Squamata,Hydrophiidae,demersal,0,0,1,160.0,SVL,male,74665.0,True
+slb,58134,Dosidicus gigas,"(D'Orbigny, 1835)",Mollusca,Cephalopoda,Oegopsida,Ommastrephidae,pelagic,0,0,1,400.0,TL,male,275.0,True
+slb,69577,Dugong dugon,"(Müller, 1776)",Chordata,Mammalia,Sirenia,Dugongidae,benthopelagic,0,0,1,406.0,TL,male,91927.0,True
+slb,68966,Erignathus barbatus,"(Erxleben, 1777)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,250.0,TL,male,1394.0,True
+slb,69826,Eubalaena australis,"(Desmoulins, 1822)",Chordata,Mammalia,Cetartiodactyla,Balaenidae,pelagic,0,0,1,1700.0,TL,male,1394.0,True
+slb,69191,Eubalaena glacialis,"(Müller, 1776)",Chordata,Mammalia,Cetartiodactyla,Balaenidae,pelagic,0,0,1,1800.0,TL,male,1394.0,True
+slb,69002,Eschrichtius robustus,"(Lilljeborg, 1861)",Chordata,Mammalia,Cetartiodactyla,Eschrichtiidae,pelagic,0,0,1,1500.0,TL,male,1394.0,True
+slb,57716,Eucleoteuthis luminosa,"(Sasaki, 1915)",Mollusca,Cephalopoda,Oegopsida,Ommastrephidae,pelagic,0,0,1,180.0,ML,female,104052.0,True
+slb,69421,Eumetopias jubatus,"(Schreber, 1776)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,330.0,TL,male,1394.0,True
+slb,69397,Feresa attenuata,"Gray, 1874",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,260.0,TL,male,1394.0,True
+slb,69399,Globicephala macrorhynchus,"Gray, 1846",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,610.0,TL,male,1394.0,True
+slb,69721,Globicephala melas,"(Traill, 1809)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,670.0,TL,male,1394.0,True
+slb,69395,Grampus griseus,"(Cuvier, 1812)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,1,1,380.0,TL,male,1394.0,True
+slb,68965,Halichoerus grypus,"(Fabricius, 1791)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,230.0,TL,male,1394.0,True
+slb,71168,Histriophoca fasciata,"(Zimmermann, 1783)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,180.0,TL,male,1394.0,True
+slb,85122,Holothuria thomasi,"Pawson & Caycedo, 1980",Echinodermata,Holothuroidea,Holothuriida,Holothuriidae,reef-associated,0,0,1,200.0,TL,male,624.0,False
+slb,68890,Hyperoodon ampullatus,"(Forster, 1770)",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,980.0,TL,male,1394.0,True
+slb,83939,Hydrophis cyanocinctus,"Daudin, 1803",Chordata,Not assigned,Squamata,Elapidae,reef-associated,0,0,1,190.0,TL,male,801.0,False
+slb,83941,Hydrophis elegans,"Gray, 1842",Chordata,Not assigned,Squamata,Elapidae,demersal,0,0,1,234.0,SVL,female,74665.0,False
+slb,83954,Hydrophis ornatus,"Gray, 1842",Chordata,Not assigned,Squamata,Elapidae,reef-associated,0,0,1,163.0,SVL,male,78637.0,False
+slb,83955,Hydrophis pacificus,"Boulenger, 1896",Chordata,Not assigned,Squamata,Elapidae,demersal,0,0,1,185.0,SVL,male,74665.0,False
+slb,83959,Hydrophis spiralis,"Shaw, 1802",Chordata,Not assigned,Squamata,Elapidae,reef-associated,0,0,1,1745.0,TL,male,2352.0,False
+slb,83903,Hydrophis stokesii,"(Gray, 1846)",Chordata,Not assigned,Squamata,Elapidae,reef-associated,0,0,1,160.0,TL,male,801.0,False
+slb,69573,Hydrurga leptonyx,"(de Blainville, 1820)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,360.0,TL,female,1394.0,True
+slb,68891,Hyperoodon planifrons,"Flower, 1882",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,780.0,TL,female,1394.0,True
+slb,68883,Kogia breviceps,"(Blainville, 1838)",Chordata,Mammalia,Cetartiodactyla,Kogiidae,pelagic,0,0,1,340.0,TL,male,1394.0,True
+slb,68884,Kogia sima,"(Owen, 1866)",Chordata,Mammalia,Cetartiodactyla,Kogiidae,pelagic,0,0,1,270.0,TL,male,1394.0,True
+slb,69382,Lagenodelphis hosei,"Fraser, 1956",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,270.0,TL,male,1394.0,True
+slb,69384,Lagenorhynchus acutus,"(Gray, 1828)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,280.0,TL,male,1394.0,True
+slb,69383,Lagenorhynchus albirostris,"(Gray, 1846)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,320.0,TL,male,1394.0,True
+slb,69387,Lagenorhynchus australis,"(Peale, 1848)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,216.0,TL,male,1394.0,True
+slb,69388,Lagenorhynchus cruciger,"(Quoy & Gaimard, 1824)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,183.0,TL,female,1394.0,True
+slb,69385,Lagenorhynchus obliquidens,"Gill, 1865",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,1,1,250.0,TL,male,1394.0,True
+slb,69386,Lagenorhynchus obscurus,"(Gray, 1828)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,210.0,TL,male,1394.0,True
+slb,69574,Leptonychotes weddellii,"(Lesson, 1826)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,330.0,TL,female,1394.0,True
+slb,69393,Lissodelphis borealis,"(Peale, 1848)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,310.0,TL,male,1394.0,True
+slb,69394,Lissodelphis peronii,"(Lacépède, 1804)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,300.0,TL,male,1394.0,True
+slb,71170,Lobodon carcinophaga,"(Hombron & Jacquinot, 1842)",Chordata,Mammalia,Carnivora,Phocidae,pelagic-neritic,0,0,1,260.0,TL,male,1394.0,True
+slb,71068,Lutra lutra,"(Linnaeus, 1758)",Chordata,Mammalia,Carnivora,Mustelidae,pelagic,1,0,1,1070.0,TL,female,1005.0,True
+slb,69008,Megaptera novaeangliae,"(Borowski, 1781)",Chordata,Mammalia,Cetartiodactyla,Balaenopteridae,pelagic,0,0,1,1889.76,TL,male,936.0,True
+slb,57683,Mesonychoteuthis hamiltoni,"Robson, 1925",Mollusca,Cephalopoda,Oegopsida,Cranchiidae,pelagic,0,0,1,420.0,TL,male,99323.0,True
+slb,68999,Mesoplodon bidens,"(Sowerby, 1804)",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,550.0,TL,male,1394.0,True
+slb,68997,Mesoplodon bowdoini,"Andrews, 1908",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,470.0,TL,male,1394.0,True
+slb,68996,Mesoplodon carlhubbsi,"Moore, 1963",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,530.0,TL,male,1394.0,True
+slb,69001,Mesoplodon densirostris,"(Blainville, 1817)",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,470.0,TL,male,1394.0,True
+slb,68894,Mesoplodon europaeus,"(Gervais, 1855)",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,520.0,TL,female,1394.0,True
+slb,68895,Mesoplodon ginkgodens,"Nishiwaki & Kamiya, 1958",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,490.0,TL,female,1394.0,True
+slb,68896,Mesoplodon grayi,"Von Haast, 1876",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,560.0,TL,male,1394.0,True
+slb,68892,Mesoplodon hectori,"(Gray, 1871)",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,440.0,TL,female,1394.0,True
+slb,69000,Mesoplodon layardii,"(Gray, 1865)",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,620.0,TL,female,1394.0,True
+slb,68893,Mesoplodon mirus,"True, 1913",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,500.0,TL,male,1394.0,True
+slb,69827,Mesoplodon peruvianus,"Reyes, Mead & Van Waerebeek, 1991",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,370.0,TL,male,1394.0,True
+slb,68998,Mesoplodon stejnegeri,"True, 1885",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,530.0,TL,male,1394.0,True
+slb,44339,Millepora platyphylla,"Hemprich & Ehrenberg, 1834",Cnidaria,Hydrozoa,Anthoathecata,Milleporidae,reef-associated,0,0,1,300.0,WD,male,269.0,False
+slb,69576,Mirounga angustirostris,"(Gill, 1866)",Chordata,Mammalia,Carnivora,Phocidae,pelagic-neritic,0,0,1,500.0,TL,male,1394.0,True
+slb,69575,Mirounga leonina,"(Linnaeus, 1758)",Chordata,Mammalia,Carnivora,Phocidae,pelagic-neritic,0,0,1,685.0,TL,male,99323.0,True
+slb,69569,Monachus monachus,"(Hermann, 1779)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,280.0,TL,male,1394.0,True
+slb,69571,Monachus schauinslandi,"Matschie, 1905",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,240.0,TL,male,1394.0,True
+slb,69570,Monachus tropicalis,"(Gray, 1850)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,240.0,TL,male,1394.0,True
+slb,69409,Monodon monoceros,"Linnaeus, 1758",Chordata,Mammalia,Cetartiodactyla,Monodontidae,pelagic,0,0,1,470.0,TL,male,1394.0,True
+slb,89889,Nemopilema nomurai,"Kishinouye, 1922",Cnidaria,Scyphozoa,Rhizostomeae,Rhizostomatidae,pelagic,0,0,1,200.0,WD,male,99323.0,True
+slb,69420,Neophoca cinerea,"(Péron, 1816)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,250.0,TL,male,1394.0,True
+slb,69406,Neophocaena phocaenoides,"(Cuvier, 1829)",Chordata,Mammalia,Cetartiodactyla,Phocoenidae,pelagic,0,0,1,227.0,TL,male,81030.0,True
+slb,58190,Octopus vulgaris,"Cuvier, 1797",Mollusca,Cephalopoda,Octopoda,Octopodidae,reef-associated,0,0,1,180.0,TL,male,104052.0,False
+slb,68962,Odobenus rosmarus,"(Linnaeus, 1758)",Chordata,Mammalia,Carnivora,Odobenidae,bathydemersal,0,0,1,380.0,TL,male,99323.0,True
+slb,69572,Ommatophoca rossii,"Gray, 1844",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,240.0,TL,male,1394.0,True
+slb,155710,Onykia robusta,"(Verrill, 1876)",Mollusca,Cephalopoda,Oegopsida,Onychoteuthidae,pelagic,0,0,1,200.0,ML,male,275.0,True
+slb,69401,Orcaella brevirostris,"(Owen, 1866)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,1,1,1,275.0,TL,male,1394.0,True
+slb,81384,Orcaella heinsohni,"Beasley, Robertson & Arnold, 2005",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,270.0,TL,male,78832.0,True
+slb,69400,Orcinus orca,"(Linnaeus, 1758)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,980.0,TL,male,1394.0,True
+slb,69418,Otaria flavescens,"(Shaw, 1800)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,260.0,TL,male,1394.0,True
+slb,71169,Pagophilus groenlandicus,"(Erxleben, 1777)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,190.0,TL,male,1394.0,True
+slb,73584,Pelecanus conspicillatus,"Temminck, 1824",Chordata,Aves,Pelecaniformes,Pelecanidae,others,0,0,1,183.0,TL,male,8812.0,False
+slb,73585,Pelecanus crispus,"Bruch, 1832",Chordata,Aves,Pelecaniformes,Pelecanidae,others,0,1,1,180.0,TL,male,8812.0,False
+slb,73581,Pelecanus erythrorhynchos,"Gmelin, 1789",Chordata,Aves,Pelecaniformes,Pelecanidae,others,0,0,1,178.0,TL,male,8812.0,False
+slb,73586,Pelecanus onocrotalus,"Linnaeus, 1758",Chordata,Aves,Pelecaniformes,Pelecanidae,others,0,0,1,175.0,TL,male,8812.0,False
+slb,73587,Pelecanus philippensis,"Gmelin, 1789",Chordata,Aves,Pelecaniformes,Pelecanidae,others,0,0,1,152.0,TL,male,8812.0,False
+slb,84204,Pelecanus thagus,"Molina, 1782",Chordata,Aves,Pelecaniformes,Pelecanidae,others,0,0,1,152.0,TL,male,8812.0,False
+slb,69396,Peponocephala electra,"(Gray, 1846)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,275.0,TL,male,936.0,True
+slb,68963,Phoca largha,"Pallas, 1811",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,170.0,TL,male,1394.0,True
+slb,68964,Phoca vitulina,"Linnaeus, 1758",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,190.0,TL,male,1394.0,True
+slb,69417,Phocarctos hookeri,"(Gray, 1844)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,330.0,TL,male,1394.0,True
+slb,69404,Phocoena dioptrica,"(Lahille, 1912)",Chordata,Mammalia,Cetartiodactyla,Phocoenidae,pelagic,0,0,1,230.0,TL,male,1394.0,True
+slb,69402,Phocoena phocoena,"(Linnaeus, 1758)",Chordata,Mammalia,Cetartiodactyla,Phocoenidae,pelagic,0,0,1,200.0,TL,male,1394.0,True
+slb,69405,Phocoena spinipinnis,"Burmeister, 1865",Chordata,Mammalia,Cetartiodactyla,Phocoenidae,pelagic,0,0,1,200.0,TL,male,1394.0,True
+slb,69407,Phocoenoides dalli,"(True, 1885)",Chordata,Mammalia,Cetartiodactyla,Phocoenidae,pelagic,0,0,1,240.0,TL,male,1394.0,True
+slb,68882,Physeter macrocephalus,"Linnaeus, 1758",Chordata,Mammalia,Cetartiodactyla,Physeteridae,pelagic,0,0,1,2400.0,TL,male,99323.0,True
+slb,57384,Pinnoctopus cordiformis,"(Quoy & Gaimard, 1832)",Mollusca,Cephalopoda,Octopoda,Octopodidae,reef-associated,0,0,1,200.0,TL,male,122140.0,False
+slb,69370,Pontoporia blainvillei,"(Gervais & d'Orbigny, 1844)",Chordata,Mammalia,Cetartiodactyla,Iniidae,pelagic,0,1,1,177.0,TL,female,1394.0,True
+slb,69398,Pseudorca crassidens,"(Owen, 1846)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,600.0,TL,male,1394.0,True
+slb,71165,Pusa hispida,"(Schreber, 1775)",Chordata,Mammalia,Carnivora,Phocidae,bathydemersal,0,0,1,165.0,TL,male,1394.0,True
+slb,69375,Sotalia fluviatilis,"(Gervais & Deville, 1853)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic-neritic,1,0,1,210.0,TL,male,1394.0,True
+slb,69374,Sousa teuszii,"(Kükenthal, 1892)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,280.0,TL,male,1394.0,True
+slb,69372,Steno bredanensis,"(Cuvier, 1828)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic-oceanic,0,0,1,280.0,TL,male,1394.0,True
+slb,69378,Stenella attenuata,"(Gray, 1846)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,260.0,TL,male,1394.0,True
+slb,69380,Stenella clymene,"(Gray, 1850)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,200.0,TL,male,1394.0,True
+slb,69379,Stenella coeruleoalba,"(Meyen, 1833)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic-oceanic,0,0,1,260.0,TL,male,1394.0,True
+slb,69720,Stenella frontalis,"(Cuvier, 1829)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,230.0,TL,male,1394.0,True
+slb,69377,Stenella longirostris,"(Gray, 1828)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,240.0,TL,male,1394.0,True
+slb,57331,Taningia danae,"Joubin, 1931",Mollusca,Cephalopoda,Oegopsida,Octopoteuthidae,pelagic-oceanic,0,0,1,170.0,ML,male,97142.0,True
+slb,68888,Tasmacetus shepherdi,"Oliver, 1937",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,700.0,TL,male,1394.0,True
+slb,76566,Thalassarche chlororhynchos,"(Gmelin, 1789)",Chordata,Aves,Procellariiformes,Diomedeidae,others,0,0,1,256.0,TL,male,84934.0,False
+slb,58136,Thysanoteuthis rhombus,"Troschel, 1857",Mollusca,Cephalopoda,Oegopsida,Thysanoteuthidae,pelagic,0,0,1,130.0,ML,male,104052.0,True
+slb,69579,Trichechus manatus,"Linnaeus, 1758",Chordata,Mammalia,Sirenia,Trichechidae,demersal,1,1,1,390.0,TL,male,1394.0,True
+slb,69580,Trichechus senegalensis,"Link, 1795",Chordata,Mammalia,Sirenia,Trichechidae,demersal,1,1,1,400.0,TL,male,1394.0,True
+slb,70935,Tursiops aduncus,"(Ehrenberg, 1833)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic-oceanic,0,0,1,270.0,BL,male,104989.0,True
+slb,69376,Tursiops truncatus,"(Montagu, 1821)",Chordata,Mammalia,Cetartiodactyla,Delphinidae,pelagic,0,0,1,380.0,TL,male,1394.0,True
+slb,69192,Ursus maritimus,"Phipps, 1774",Chordata,Mammalia,Carnivora,Ursidae,demersal,0,0,1,250.0,TL,male,1394.0,True
+slb,51422,Xestospongia muta,"(Schmidt, 1870)",Porifera,Demospongiae,Haplosclerida,Petrosiidae,reef-associated,0,1,1,250.0,WD,male,99323.0,False
+slb,69419,Zalophus californianus,"(Lesson, 1828)",Chordata,Mammalia,Carnivora,Otariidae,bathydemersal,0,0,1,240.0,TL,male,1394.0,True
+slb,68887,Ziphius cavirostris,"Cuvier, 1823",Chordata,Mammalia,Cetartiodactyla,Ziphiidae,pelagic,0,0,1,750.0,TL,male,1394.0,True

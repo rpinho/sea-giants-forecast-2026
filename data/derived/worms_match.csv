@@ -1,0 +1,582 @@
+name,worms_found,match_type,status_in,aphia_valid,valid_name,valid_status,valid_authority,year,isMarine,isExtinct,worms_class,worms_order
+Acanthocybium solandri,True,exact,accepted,127014,Acanthocybium solandri,accepted,"(Cuvier, 1832)",1832,1,,Teleostei,Scombriformes
+Aetomylaeus bovinus,True,exact,accepted,871951,Aetomylaeus bovinus,accepted,"(Geoffroy Saint-Hilaire, 1817)",1817,1,0.0,Elasmobranchii,Myliobatiformes
+Aetomylaeus maculatus,True,exact,accepted,217428,Aetomylaeus maculatus,accepted,"(Gray, 1834)",1834,1,,Elasmobranchii,Myliobatiformes
+Aetomylaeus vespertilio,True,exact,accepted,217427,Aetomylaeus vespertilio,accepted,"(Bleeker, 1852)",1852,1,,Elasmobranchii,Myliobatiformes
+Achoerodus gouldii,True,exact,accepted,279497,Achoerodus gouldii,accepted,"(Richardson, 1843)",1843,1,,Teleostei,Labriformes
+Acipenser gueldenstaedtii,True,exact,accepted,126275,Acipenser gueldenstaedtii,accepted,"Brandt & Ratzeburg, 1833",1833,1,,Chondrostei,Acipenseriformes
+Acipenser medirostris,True,exact,accepted,271695,Acipenser medirostris,accepted,"Ayres, 1854",1854,1,,Chondrostei,Acipenseriformes
+Acipenser naccarii,True,exact,accepted,126276,Acipenser naccarii,accepted,"Bonaparte, 1836",1836,1,,Chondrostei,Acipenseriformes
+Acipenser nudiventris,True,exact,accepted,126277,Acipenser nudiventris,accepted,"Lovetsky, 1828",1828,1,,Chondrostei,Acipenseriformes
+Acipenser oxyrinchus,True,exact,accepted,151802,Acipenser oxyrinchus,accepted,"Mitchill, 1815",1815,1,,Chondrostei,Acipenseriformes
+Acipenser persicus,True,exact,accepted,238344,Acipenser persicus,accepted,"Borodin, 1897",1897,0,,Chondrostei,Acipenseriformes
+Acipenser schrenckii,True,exact,accepted,271698,Acipenser schrenckii,accepted,"Brandt, 1869",1869,1,,Chondrostei,Acipenseriformes
+Acipenser sinensis,True,exact,accepted,271699,Acipenser sinensis,accepted,"Gray, 1835",1835,1,,Chondrostei,Acipenseriformes
+Acipenser stellatus,True,exact,accepted,126278,Acipenser stellatus,accepted,"Pallas, 1771",1771,1,,Chondrostei,Acipenseriformes
+Acipenser sturio,True,exact,accepted,126279,Acipenser sturio,accepted,"Linnaeus, 1758",1758,1,,Chondrostei,Acipenseriformes
+Acipenser transmontanus,True,exact,accepted,238345,Acipenser transmontanus,accepted,"Richardson, 1836",1836,1,,Chondrostei,Acipenseriformes
+Aetobatus laticeps,True,exact,accepted,712980,Aetobatus laticeps,accepted,"Gill, 1865",1865,1,,Elasmobranchii,Myliobatiformes
+Aetobatus narinari,True,exact,accepted,217426,Aetobatus narinari,accepted,"(Euphrasen, 1790)",1790,1,,Elasmobranchii,Myliobatiformes
+Aetobatus ocellatus,True,exact,accepted,278243,Aetobatus ocellatus,accepted,"(Kuhl, 1823)",1823,1,,Elasmobranchii,Myliobatiformes
+Agrostichthys parkeri,True,exact,accepted,279523,Agrostichthys parkeri,accepted,"(Benham, 1904)",1904,1,,Teleostei,Lampriformes
+Albatrossia pectoralis,True,exact,superseded combination,300976,Coryphaenoides pectoralis,accepted,"(Gilbert, 1892)",1892,1,,Teleostei,Gadiformes
+Anarhichas minor,True,exact,accepted,126759,Anarhichas minor,accepted,"Olafsen, 1772",1772,1,,Teleostei,Perciformes
+Anarrhichthys ocellatus,True,exact,accepted,279605,Anarrhichthys ocellatus,accepted,"Ayres, 1855",1855,1,,Teleostei,Perciformes
+Alepisaurus ferox,True,exact,accepted,126333,Alepisaurus ferox,accepted,"Lowe, 1833",1833,1,,Teleostei,Aulopiformes
+Alopias pelagicus,True,exact,accepted,220019,Alopias pelagicus,accepted,"Nakamura, 1935",1935,1,,Elasmobranchii,Lamniformes
+Alopias superciliosus,True,exact,accepted,105835,Alopias superciliosus,accepted,"Lowe, 1841",1841,1,,Elasmobranchii,Lamniformes
+Alopias vulpinus,True,exact,accepted,105836,Alopias vulpinus,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Lamniformes
+Anarhichas denticulatus,True,exact,accepted,126757,Anarhichas denticulatus,accepted,"Krøyer, 1845",1845,1,,Teleostei,Perciformes
+Anguilla bengalensis,True,exact,accepted,217456,Anguilla bengalensis,accepted,"(Gray, 1831)",1831,1,,Teleostei,Anguilliformes
+Anguilla dieffenbachii,True,exact,accepted,271703,Anguilla dieffenbachii,accepted,"Gray, 1842",1842,1,,Teleostei,Anguilliformes
+Anguilla labiata,True,exact,accepted,299369,Anguilla labiata,accepted,"(Peters, 1852)",1852,1,,Teleostei,Anguilliformes
+Anguilla marmorata,True,exact,accepted,217457,Anguilla marmorata,accepted,"Quoy & Gaimard, 1824",1824,1,,Teleostei,Anguilliformes
+Anguilla megastoma,True,exact,accepted,271707,Anguilla megastoma,accepted,"Kaup, 1856",1856,1,,Teleostei,Anguilliformes
+Anguilla reinhardtii,True,exact,accepted,271711,Anguilla reinhardtii,accepted,"Steindachner, 1867",1867,1,,Teleostei,Anguilliformes
+Anguilla rostrata,True,exact,accepted,158562,Anguilla rostrata,accepted,"(Lesueur, 1817)",1817,1,,Teleostei,Anguilliformes
+Anoxypristis cuspidata,True,exact,accepted,217374,Anoxypristis cuspidata,accepted,"(Latham, 1794)",1794,1,,Elasmobranchii,Rhinopristiformes
+Aphanopus carbo,True,exact,accepted,127085,Aphanopus carbo,accepted,"Lowe, 1839",1839,1,,Teleostei,Scombriformes
+Apristurus gibbosus,True,exact,accepted,271337,Apristurus gibbosus,accepted,"Meng, Chu & Li, 1985",1985,1,,Elasmobranchii,Carcharhiniformes
+Argyrosomus coronus,True,exact,accepted,273782,Argyrosomus coronus,accepted,"Griffiths & Heemstra, 1995",1995,1,,Teleostei,Eupercaria incertae sedis1
+Argyrosomus hololepidotus,True,exact,accepted,218632,Argyrosomus hololepidotus,accepted,"(Lacepède, 1801)",1801,1,,Teleostei,Eupercaria incertae sedis1
+Argyrosomus japonicus,True,exact,accepted,218633,Argyrosomus japonicus,accepted,"(Temminck & Schlegel, 1843)",1843,1,,Teleostei,Eupercaria incertae sedis1
+Argyrosomus regius,True,exact,accepted,127007,Argyrosomus regius,accepted,"(Asso, 1801)",1801,1,,Teleostei,Eupercaria incertae sedis1
+Assurger anzac,True,exact,accepted,279766,Assurger anzac,accepted,"(Alexander, 1917)",1917,1,,Teleostei,Scombriformes
+Ateleopus edentatus,True,exact,accepted,1493224,Ateleopus edentatus,accepted,"Kaga, 2016",2016,1,,Teleostei,Ateleopodiformes
+Atractoscion nobilis,True,exact,accepted,278535,Atractoscion nobilis,accepted,"(Ayres, 1860)",1860,1,,Teleostei,Eupercaria incertae sedis1
+Bahaba taipingensis,True,exact,accepted,279858,Bahaba taipingensis,accepted,"(Herre, 1932)",1932,1,,Teleostei,Eupercaria incertae sedis1
+Bathyraja abyssicola,True,exact,accepted,271503,Bathyraja abyssicola,accepted,"(Gilbert, 1896)",1896,1,,Elasmobranchii,Rajiformes
+Bathyraja aleutica,True,exact,accepted,271506,Bathyraja aleutica,accepted,"(Gilbert, 1896)",1896,1,,Elasmobranchii,Rajiformes
+Bathyraja hesperafricana,True,exact,accepted,271513,Bathyraja hesperafricana,accepted,"Stehmann, 1995",1995,1,,Elasmobranchii,Rajiformes
+Bathyraja pallida,True,exact,accepted,105866,Bathyraja pallida,accepted,"(Forster, 1967)",1967,1,,Elasmobranchii,Rajiformes
+Bathyraja richardsoni,True,exact,accepted,105867,Bathyraja richardsoni,accepted,"(Garrick, 1961)",1961,1,,Elasmobranchii,Rajiformes
+Bathyraja spinicauda,True,exact,accepted,105868,Bathyraja spinicauda,accepted,"(Jensen, 1914)",1914,1,,Elasmobranchii,Rajiformes
+Bathyraja spinosissima,True,exact,accepted,271536,Bathyraja spinosissima,accepted,"(Beebe & Tee-Van, 1941)",1941,1,,Elasmobranchii,Rajiformes
+Bathytoshia brevicaudata,True,exact,accepted,316573,Bathytoshia brevicaudata,accepted,"(Hutton, 1875)",1875,1,,Elasmobranchii,Myliobatiformes
+Bathytoshia centroura,True,exact,accepted,1017389,Bathytoshia centroura,accepted,"(Mitchill, 1815)",1815,1,,Elasmobranchii,Myliobatiformes
+Bathytoshia lata,True,exact,accepted,1018707,Bathytoshia lata,accepted,"(Garman, 1880)",1880,1,,Elasmobranchii,Myliobatiformes
+Benthodesmus simonyi,True,exact,accepted,127087,Benthodesmus simonyi,accepted,"(Steindachner, 1891)",1891,1,,Teleostei,Scombriformes
+Benthodesmus tenuis,True,exact,accepted,159834,Benthodesmus tenuis,accepted,"(Günther, 1877)",1877,1,,Teleostei,Scombriformes
+Beringraja binoculata,True,exact,accepted,1021330,Beringraja binoculata,accepted,"(Girard, 1855)",1855,1,,Elasmobranchii,Rajiformes
+Brachysomophis cirrocheilos,True,exact,accepted,279125,Brachysomophis cirrocheilos,accepted,"(Bleeker, 1857)",1857,1,,Teleostei,Anguilliformes
+Carcharhinus acronotus,True,exact,accepted,158508,Carcharhinus acronotus,accepted,"(Poey, 1860)",1860,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus albimarginatus,True,exact,accepted,217352,Carcharhinus albimarginatus,accepted,"(Rüppell, 1837)",1837,1,,Elasmobranchii,Carcharhiniformes
+Bythaelurus tenuicephalus,True,exact,accepted,1006810,Bythaelurus tenuicephalus,accepted,"Kaschner, Weigmann & Thiel, 2015",2015,1,,Elasmobranchii,Carcharhiniformes
+Caliraja rhina,True,exact,accepted,1909036,Caliraja rhina,accepted,"(Jordan & Gilbert, 1880)",1880,1,,Elasmobranchii,Rajiformes
+Callechelys bilinearis,True,exact,accepted,275464,Callechelys bilinearis,accepted,"Kanazawa, 1952",1952,1,,Teleostei,Anguilliformes
+Caranx ignobilis,True,exact,accepted,218414,Caranx ignobilis,accepted,"(Forsskål, 1775)",1775,1,,Teleostei,Carangiformes
+Carcharhinus altimus,True,exact,accepted,105787,Carcharhinus altimus,accepted,"(Springer, 1950)",1950,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus amblyrhynchoides,True,exact,accepted,217350,Carcharhinus amblyrhynchoides,accepted,"(Whitley, 1934)",1934,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus amblyrhynchos,True,exact,accepted,217337,Carcharhinus amblyrhynchos,accepted,"(Bleeker, 1856)",1856,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus amboinensis,True,exact,accepted,217340,Carcharhinus amboinensis,accepted,"(Müller & Henle, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus brachyurus,True,exact,accepted,217341,Carcharhinus brachyurus,accepted,"(Günther, 1870)",1870,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus brevipinna,True,exact,accepted,105788,Carcharhinus brevipinna,accepted,"(Müller & Henle, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus falciformis,True,exact,accepted,105789,Carcharhinus falciformis,accepted,"(Müller & Henle, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus galapagensis,True,exact,accepted,105790,Carcharhinus galapagensis,accepted,"(Snodgrass & Heller, 1905)",1905,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus hemiodon,True,exact,accepted,271322,Carcharhinus hemiodon,accepted,"(Müller & Henle, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus isodon,True,exact,accepted,105791,Carcharhinus isodon,accepted,"(Valenciennes, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus leiodon,True,exact,accepted,271323,Carcharhinus leiodon,accepted,"Garrick, 1985",1985,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus leucas,True,exact,accepted,105792,Carcharhinus leucas,accepted,"(Valenciennes, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus limbatus,True,exact,accepted,105793,Carcharhinus limbatus,accepted,"(Valenciennes, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus longimanus,True,exact,accepted,105794,Carcharhinus longimanus,accepted,"(Poey, 1861)",1861,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus melanopterus,True,exact,accepted,105795,Carcharhinus melanopterus,accepted,"(Quoy & Gaimard, 1824)",1824,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus obscurus,True,exact,accepted,105796,Carcharhinus obscurus,accepted,"(Lesueur, 1818)",1818,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus perezii,True,exact,accepted,271324,Carcharhinus perezii,accepted,"(Poey, 1876)",1876,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus plumbeus,True,exact,accepted,105797,Carcharhinus plumbeus,accepted,"(Nardo, 1827)",1827,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus signatus,True,exact,accepted,105798,Carcharhinus signatus,accepted,"(Poey, 1868)",1868,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus sorrah,True,exact,accepted,217339,Carcharhinus sorrah,accepted,"(Valenciennes, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Carcharhinus tilstoni,True,exact,accepted,271325,Carcharhinus tilstoni,accepted,"(Whitley, 1950)",1950,1,,Elasmobranchii,Carcharhiniformes
+Carcharias taurus,True,exact,accepted,105843,Carcharias taurus,accepted,"Rafinesque, 1810",1810,1,,Elasmobranchii,Lamniformes
+Carcharias tricuspidatus,True,exact,accepted,209411,Carcharias tricuspidatus,accepted,"Day, 1878",1878,1,,Elasmobranchii,Lamniformes
+Carcharodon carcharias,True,exact,accepted,105838,Carcharodon carcharias,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Lamniformes
+Centrophorus lusitanicus,True,exact,accepted,105900,Centrophorus lusitanicus,accepted,"Barbosa du Bocage & de Brito Capello, 1864",1864,1,,Elasmobranchii,Squaliformes
+Centrophorus squamosus,True,exact,accepted,105901,Centrophorus squamosus,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Squaliformes
+Cetomimus compunctus,True,exact,accepted,272240,Cetomimus compunctus,accepted,"Abe, Marumo & Kawaguchi, 1965",1965,1,,Teleostei,Beryciformes
+Centrolophus niger,True,exact,accepted,126831,Centrolophus niger,accepted,"(Gmelin, 1789)",1789,1,,Teleostei,Scombriformes
+Centrophorus granulosus,True,exact,accepted,105899,Centrophorus granulosus,accepted,"(Bloch & Schneider, 1801)",1801,1,,Elasmobranchii,Squaliformes
+Cetorhinus maximus,True,exact,accepted,105837,Cetorhinus maximus,accepted,"(Gunnerus, 1765)",1765,1,,Elasmobranchii,Lamniformes
+Chanos chanos,True,exact,accepted,217625,Chanos chanos,accepted,"(Fabricius, 1775)",1775,1,,Teleostei,Gonorynchiformes
+Cheilinus undulatus,True,exact,accepted,218945,Cheilinus undulatus,accepted,"Rüppell, 1835",1835,1,,Teleostei,Labriformes
+Chirodactylus grandis,True,exact,accepted,218870,Chirodactylus grandis,accepted,"(Günther, 1860)",1860,1,,Teleostei,Centrarchiformes
+Chlamydoselachus anguineus,True,exact,accepted,105831,Chlamydoselachus anguineus,accepted,"Garman, 1884",1884,1,,Elasmobranchii,Hexanchiformes
+Coelorinchus shcherbachevi,True,exact,accepted,280338,Coelorinchus shcherbachevi,accepted,"Iwamoto & Merrett, 1997",1997,1,,Teleostei,Gadiformes
+Conger conger,True,exact,accepted,126285,Conger conger,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Anguilliformes
+Conger esculentus,True,exact,accepted,271742,Conger esculentus,accepted,"Poey, 1861",1861,1,,Teleostei,Anguilliformes
+Conger oceanicus,True,exact,accepted,158566,Conger oceanicus,accepted,"(Mitchill, 1818)",1818,1,,Teleostei,Anguilliformes
+Conger verreauxi,True,exact,accepted,271750,Conger verreauxi,accepted,"Kaup, 1856",1856,1,,Teleostei,Anguilliformes
+Congresox talabonoides,True,exact,accepted,220036,Congresox talabonoides,accepted,"(Bleeker, 1853)",1853,1,,Teleostei,Anguilliformes
+Coryphaena hippurus,True,exact,accepted,126846,Coryphaena hippurus,accepted,"Linnaeus, 1758",1758,1,,Teleostei,Carangiformes
+Cynoponticus coniceps,True,exact,accepted,271797,Cynoponticus coniceps,accepted,"(Jordan & Gilbert, 1882)",1882,1,,Teleostei,Anguilliformes
+Cynoponticus ferox,True,exact,accepted,126295,Cynoponticus ferox,accepted,"Costa, 1846",1846,1,,Teleostei,Anguilliformes
+Dalatias licha,True,exact,accepted,105910,Dalatias licha,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Squaliformes
+Dasyatis brevis,True,exact,superseded combination,1872982,Hypanus brevis,interim unpublished,"(Garman, 1880)",1880,1,,Elasmobranchii,Myliobatiformes
+Dasyatis gigantea,True,exact,accepted,271433,Dasyatis gigantea,accepted,"(Lindberg, 1930)",1930,1,,Elasmobranchii,Myliobatiformes
+Dissostichus eleginoides,True,exact,accepted,234700,Dissostichus eleginoides,accepted,"Smitt, 1898",1898,1,,Teleostei,Perciformes
+Dissostichus mawsoni,True,exact,accepted,234836,Dissostichus mawsoni,accepted,"Norman, 1937",1937,1,,Teleostei,Perciformes
+Echidna catenata,True,exact,accepted,278676,Echidna catenata,accepted,"(Bloch, 1795)",1795,1,,Teleostei,Anguilliformes
+Elagatis bipinnulata,True,exact,accepted,126809,Elagatis bipinnulata,accepted,"(Quoy & Gaimard, 1825)",1825,1,,Teleostei,Carangiformes
+Diastobranchus capensis,True,exact,accepted,158656,Diastobranchus capensis,accepted,"Barnard, 1923",1923,1,,Teleostei,Anguilliformes
+Dipturus batis,True,exact,accepted,105869,Dipturus batis,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Rajiformes
+Dipturus gigas,True,exact,accepted,271547,Dipturus gigas,accepted,"(Ishiyama, 1958)",1958,1,,Elasmobranchii,Rajiformes
+Dipturus gudgeri,True,exact,accepted,271548,Dipturus gudgeri,accepted,"(Whitley, 1940)",1940,1,,Elasmobranchii,Rajiformes
+Dipturus innominatus,True,exact,accepted,271549,Dipturus innominatus,accepted,"(Garrick & Paul, 1974)",1974,1,,Elasmobranchii,Rajiformes
+Dipturus intermedius,True,exact,accepted,711846,Dipturus intermedius,accepted,"(Parnell, 1837)",1837,1,,Elasmobranchii,Rajiformes
+Dipturus laevis,True,exact,accepted,158548,Dipturus laevis,accepted,"(Mitchill, 1818)",1818,1,,Elasmobranchii,Rajiformes
+Dipturus mennii,True,exact,accepted,271554,Dipturus mennii,accepted,"Gomes & Paragó, 2001",2001,1,,Elasmobranchii,Rajiformes
+Dipturus nidarosiensis,True,exact,accepted,105871,Dipturus nidarosiensis,accepted,"(Storm, 1881)",1881,1,,Elasmobranchii,Rajiformes
+Dipturus springeri,True,exact,accepted,217392,Dipturus springeri,accepted,"(Wallace, 1967)",1967,1,,Elasmobranchii,Rajiformes
+Dipturus trachyderma,True,exact,accepted,271562,Dipturus trachyderma,accepted,"(Krefft & Stehmann, 1975)",1975,1,,Elasmobranchii,Rajiformes
+Echinorhinus brucus,True,exact,accepted,105922,Echinorhinus brucus,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Echinorhiniformes
+Echinorhinus cookei,True,exact,accepted,271656,Echinorhinus cookei,accepted,"Pietschmann, 1928",1928,1,,Elasmobranchii,Echinorhiniformes
+Echiophis intertinctus,True,exact,accepted,158609,Echiophis intertinctus,accepted,"(Richardson, 1848)",1848,1,,Teleostei,Anguilliformes
+Echiophis punctifer,True,exact,accepted,158610,Echiophis punctifer,accepted,"(Kaup, 1859)",1859,1,,Teleostei,Anguilliformes
+Eleutheronema tetradactylum,True,exact,accepted,280639,Eleutheronema tetradactylum,accepted,"(Shaw, 1804)",1804,1,,Teleostei,Polynemiformes
+Enchelynassa canina,True,exact,accepted,217475,Enchelynassa canina,accepted,"(Quoy & Gaimard, 1824)",1824,1,,Teleostei,Anguilliformes
+Epinephelus malabaricus,True,exact,accepted,218206,Epinephelus malabaricus,accepted,"(Bloch & Schneider, 1801)",1801,1,,Teleostei,Perciformes
+Epinephelus caninus,True,exact,accepted,127033,Epinephelus caninus,accepted,"(Valenciennes, 1843)",1843,1,,Teleostei,Perciformes
+Epinephelus costae,True,exact,accepted,127034,Epinephelus costae,accepted,"(Steindachner, 1878)",1878,1,,Teleostei,Perciformes
+Epinephelus daemelii,True,exact,accepted,273846,Epinephelus daemelii,accepted,"(Günther, 1876)",1876,1,,Teleostei,Perciformes
+Epinephelus itajara,True,exact,accepted,159353,Epinephelus itajara,accepted,"(Lichtenstein, 1822)",1822,1,,Teleostei,Perciformes
+Epinephelus lanceolatus,True,exact,accepted,218224,Epinephelus lanceolatus,accepted,"(Bloch, 1790)",1790,1,,Teleostei,Perciformes
+Epinephelus latifasciatus,True,exact,accepted,218214,Epinephelus latifasciatus,accepted,"(Temminck & Schlegel, 1842)",1842,1,,Teleostei,Perciformes
+Epinephelus quinquefasciatus,True,exact,accepted,304761,Epinephelus quinquefasciatus,accepted,"(Bocourt, 1868)",1868,1,,Teleostei,Perciformes
+Epinephelus tukula,True,exact,accepted,218246,Epinephelus tukula,accepted,"Morgans, 1959",1959,1,,Teleostei,Perciformes
+Eridacnis barbouri,True,exact,accepted,278800,Eridacnis barbouri,accepted,"(Bigelow & Schroeder, 1944)",1944,1,,Elasmobranchii,Carcharhiniformes
+Erilepis zonifer,True,exact,accepted,280700,Erilepis zonifer,accepted,"(Lockington, 1880)",1880,1,,Teleostei,Perciformes
+Etelis carbunculus,True,exact,accepted,212545,Etelis carbunculus,accepted,"Cuvier, 1828",1828,1,,Teleostei,Eupercaria incertae sedis1
+Eucrossorhinus dasypogon,True,exact,accepted,298163,Eucrossorhinus dasypogon,accepted,"(Bleeker, 1867)",1867,1,,Elasmobranchii,Orectolobiformes
+Eusphyra blochii,True,exact,accepted,280757,Eusphyra blochii,accepted,"(Cuvier, 1816)",1816,1,,Elasmobranchii,Carcharhiniformes
+Evoxymetopon macrophthalmus,True,exact,accepted,276573,Evoxymetopon macrophthalmus,accepted,"Chakraborty, Yoshino & Iwatsuki, 2006",2006,1,,Teleostei,Scombriformes
+Evoxymetopon poeyi,True,exact,accepted,219704,Evoxymetopon poeyi,accepted,"Günther, 1887",1887,1,,Teleostei,Scombriformes
+Evoxymetopon taeniatum,True,exact,misspelling - incorrect subsequent spelling,159836,Evoxymetopon taeniatus,accepted,"Gill, 1863",1863,1,,Teleostei,Scombriformes
+Fistularia commersonii,True,exact,accepted,217966,Fistularia commersonii,accepted,"Rüppell, 1838",1838,1,,Teleostei,Syngnathiformes
+Fistularia petimba,True,exact,accepted,159439,Fistularia petimba,accepted,"Lacepède, 1803",1803,1,,Teleostei,Syngnathiformes
+Fistularia tabacaria,True,exact,accepted,159440,Fistularia tabacaria,accepted,"Linnaeus, 1758",1758,1,,Teleostei,Syngnathiformes
+Fontitrygon colarensis,True,exact,accepted,1042836,Fontitrygon colarensis,accepted,"(Santos, Gomes & Charvet-Almeida, 2004)",2004,1,,Elasmobranchii,Myliobatiformes
+Furgaleus macki,True,exact,accepted,280805,Furgaleus macki,accepted,"(Whitley, 1943)",1943,1,,Elasmobranchii,Carcharhiniformes
+Gadus morhua,True,exact,accepted,126436,Gadus morhua,accepted,"Linnaeus, 1758",1758,1,,Teleostei,Gadiformes
+Galeocerdo cuvier,True,exact,accepted,105799,Galeocerdo cuvier,accepted,"(Péron & Lesueur, 1822)",1822,1,,Elasmobranchii,Carcharhiniformes
+Galeorhinus galeus,True,exact,accepted,105820,Galeorhinus galeus,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Carcharhiniformes
+Gasterochisma melampus,True,exact,accepted,219709,Gasterochisma melampus,accepted,"Richardson, 1845",1845,1,,Teleostei,Scombriformes
+Genypterus blacodes,True,exact,accepted,278702,Genypterus blacodes,accepted,"(Forster, 1801)",1801,1,,Teleostei,Ophidiiformes
+Genypterus capensis,True,exact,accepted,217800,Genypterus capensis,accepted,"(Smith, 1847)",1847,1,,Teleostei,Ophidiiformes
+Genypterus chilensis,True,exact,accepted,278704,Genypterus chilensis,accepted,"(Guichenot, 1848)",1848,1,,Teleostei,Ophidiiformes
+Ginglymostoma cirratum,True,exact,accepted,105846,Ginglymostoma cirratum,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Orectolobiformes
+Ginglymostoma unami,True,exact,accepted,1006832,Ginglymostoma unami,accepted,"Del Moral-Flores, Ramírez-Antonio, Angulo & Pérez-Ponce de León, 2015",2015,1,,Elasmobranchii,Orectolobiformes
+Glaucostegus cemiculus,True,exact,accepted,1016062,Glaucostegus cemiculus,accepted,"(Geoffroy Saint-Hilaire, 1817)",1817,1,,Elasmobranchii,Rhinopristiformes
+Glaucostegus granulatus,True,exact,accepted,280873,Glaucostegus granulatus,accepted,"(Cuvier, 1829)",1829,1,,Elasmobranchii,Rhinopristiformes
+Glaucostegus thouin,True,exact,accepted,712954,Glaucostegus thouin,accepted,"(Anonymous [Lacepède], 1798)",1798,1,,Elasmobranchii,Rhinopristiformes
+Glaucostegus typus,True,exact,accepted,280875,Glaucostegus typus,accepted,"(Anonymous [Bennett], 1830)",1830,1,,Elasmobranchii,Rhinopristiformes
+Glyphis gangeticus,True,exact,accepted,277183,Glyphis gangeticus,accepted,"(Müller & Henle, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Glyphis garricki,True,exact,accepted,398263,Glyphis garricki,accepted,"Compagno, White & Last, 2008",2008,1,,Elasmobranchii,Carcharhiniformes
+Glyphis glyphis,True,exact,accepted,277184,Glyphis glyphis,accepted,"(Müller & Henle, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Guentherus altivela,True,exact,accepted,272023,Guentherus altivela,accepted,"Osório, 1917",1917,1,,Teleostei,Ateleopodiformes
+Gymnosarda unicolor,True,exact,accepted,219712,Gymnosarda unicolor,accepted,"(Rüppell, 1836)",1836,1,,Teleostei,Scombriformes
+Gymnothorax dovii,True,exact,accepted,271831,Gymnothorax dovii,accepted,"(Günther, 1870)",1870,1,,Teleostei,Anguilliformes
+Gymnothorax favagineus,True,exact,accepted,217509,Gymnothorax favagineus,accepted,"Bloch & Schneider, 1801",1801,1,,Teleostei,Anguilliformes
+Gymnothorax flavimarginatus,True,exact,accepted,217495,Gymnothorax flavimarginatus,accepted,"(Rüppell, 1830)",1830,1,,Teleostei,Anguilliformes
+Gymnothorax funebris,True,exact,accepted,158583,Gymnothorax funebris,accepted,"Ranzani, 1839",1839,1,,Teleostei,Anguilliformes
+Gymnothorax isingteena,True,exact,accepted,271842,Gymnothorax isingteena,accepted,"(Richardson, 1845)",1845,1,,Teleostei,Anguilliformes
+Gymnothorax javanicus,True,exact,accepted,217502,Gymnothorax javanicus,accepted,"(Bleeker, 1859)",1859,1,,Teleostei,Anguilliformes
+Gymnothorax mordax,True,exact,accepted,271856,Gymnothorax mordax,accepted,"(Ayres, 1859)",1859,1,,Teleostei,Anguilliformes
+Gymnothorax moringa,True,exact,accepted,158584,Gymnothorax moringa,accepted,"(Cuvier, 1829)",1829,1,,Teleostei,Anguilliformes
+Gymnothorax nudivomer,True,exact,accepted,217488,Gymnothorax nudivomer,accepted,"(Günther, 1867)",1867,1,,Teleostei,Anguilliformes
+Gymnothorax obesus,True,exact,accepted,271864,Gymnothorax obesus,accepted,"(Whitley, 1932)",1932,1,,Teleostei,Anguilliformes
+Gymnura altavela,True,exact,accepted,105856,Gymnura altavela,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Myliobatiformes
+Gymnura hirundo,True,exact,accepted,271478,Gymnura hirundo,accepted,"(Lowe, 1843)",1843,1,,Elasmobranchii,Myliobatiformes
+Gymnura natalensis,True,exact,accepted,215610,Gymnura natalensis,accepted,"(Gilchrist & Thompson, 1911)",1911,1,,Elasmobranchii,Myliobatiformes
+Gymnura poecilura,True,exact,accepted,215611,Gymnura poecilura,accepted,"(Shaw, 1804)",1804,1,,Elasmobranchii,Myliobatiformes
+Hemipristis elongata,True,exact,accepted,277427,Hemipristis elongata,accepted,"(Klunzinger, 1871)",1871,1,,Elasmobranchii,Carcharhiniformes
+Hemitrygon akajei,True,exact,accepted,1042845,Hemitrygon akajei,accepted,"(Müller & Henle, 1841)",1841,1,,Elasmobranchii,Myliobatiformes
+Heterodontus galeatus,True,exact,accepted,276695,Heterodontus galeatus,accepted,"(Günther, 1870)",1870,1,,Elasmobranchii,Heterodontiformes
+Heterodontus mexicanus,True,exact,accepted,276697,Heterodontus mexicanus,accepted,"Taylor & Castro-Aguirre, 1972",1972,1,,Elasmobranchii,Heterodontiformes
+Heterodontus portusjacksoni,True,exact,accepted,276699,Heterodontus portusjacksoni,accepted,"(Meyer, 1793)",1793,1,,Elasmobranchii,Heterodontiformes
+Hexanchus griseus,True,exact,accepted,105833,Hexanchus griseus,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Hexanchiformes
+Hexanchus nakamurai,True,exact,accepted,105834,Hexanchus nakamurai,accepted,"Teng, 1962",1962,1,,Elasmobranchii,Hexanchiformes
+Hexanchus vitulus,True,exact,accepted,217627,Hexanchus vitulus,accepted,"Springer & Waller, 1969",1969,1,,Elasmobranchii,Hexanchiformes
+Himantura marginata,True,exact,accepted,298785,Himantura marginata,accepted,"(Blyth, 1860)",1860,1,,Elasmobranchii,Myliobatiformes
+Himantura uarnak,True,exact,accepted,105854,Himantura uarnak,accepted,"(Gmelin, 1789)",1789,1,,Elasmobranchii,Myliobatiformes
+Himantura undulata,True,exact,accepted,217413,Himantura undulata,accepted,"(Bleeker, 1852)",1852,1,,Elasmobranchii,Myliobatiformes
+Hippoglossus hippoglossus,True,exact,accepted,127138,Hippoglossus hippoglossus,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Pleuronectiformes
+Hippoglossus stenolepis,True,exact,accepted,274290,Hippoglossus stenolepis,accepted,"Schmidt, 1904",1904,1,,Teleostei,Pleuronectiformes
+Huso dauricus,True,exact,superseded combination,299284,Acipenser dauricus,accepted,"Georgi, 1775",1775,1,,Chondrostei,Acipenseriformes
+Huso huso,True,exact,superseded combination,299295,Acipenser huso,accepted,"Linnaeus, 1758",1758,1,,Chondrostei,Acipenseriformes
+Hypanus americanus,True,exact,accepted,1042856,Hypanus americanus,accepted,"(Hildebrand & Schroeder, 1928)",1928,1,,Elasmobranchii,Myliobatiformes
+Hypanus dipterurus,True,exact,accepted,1042857,Hypanus dipterurus,accepted,"(Jordan & Gilbert, 1880)",1880,1,,Elasmobranchii,Myliobatiformes
+Hypanus guttatus,True,exact,accepted,1042858,Hypanus guttatus,accepted,"(Bloch & Schneider, 1801)",1801,1,,Elasmobranchii,Myliobatiformes
+Hypanus longus,True,exact,accepted,1042860,Hypanus longus,accepted,"(Garman, 1880)",1880,1,,Elasmobranchii,Myliobatiformes
+Hypanus rudis,True,exact,accepted,1042863,Hypanus rudis,accepted,"(Günther, 1870)",1870,1,,Elasmobranchii,Myliobatiformes
+Hyporthodus ergastularius,True,exact,accepted,475076,Hyporthodus ergastularius,accepted,"(Whitley, 1930)",1930,1,,Teleostei,Perciformes
+Hyporthodus mystacinus,True,exact,accepted,475099,Hyporthodus mystacinus,accepted,"(Poey, 1852)",1852,1,,Teleostei,Perciformes
+Hyporthodus nigritus,True,exact,accepted,475100,Hyporthodus nigritus,accepted,"(Holbrook, 1855)",1855,1,,Teleostei,Perciformes
+Hyporthodus septemfasciatus,True,exact,accepted,475102,Hyporthodus septemfasciatus,accepted,"(Thunberg, 1793)",1793,1,,Teleostei,Perciformes
+Icosteus aenigmaticus,True,exact,accepted,281153,Icosteus aenigmaticus,accepted,"Lockington, 1880",1880,1,,Teleostei,Scombriformes
+Ijimaia dofleini,True,exact,accepted,272024,Ijimaia dofleini,accepted,"Sauter, 1905",1905,1,,Teleostei,Ateleopodiformes
+Ijimaia loppei,True,exact,accepted,126330,Ijimaia loppei,accepted,"Roule, 1922",1922,1,,Teleostei,Ateleopodiformes
+Isogomphodon oxyrhynchus,True,exact,superseded combination,298437,Carcharhinus oxyrhynchus,accepted,"(Valenciennes, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Istiompax indica,True,exact,accepted,712905,Istiompax indica,accepted,"(Cuvier, 1832)",1832,1,,Teleostei,Carangiformes
+Istiophorus albicans,True,exact,accepted,126949,Istiophorus albicans,accepted,"(Latreille, 1804)",1804,1,,Teleostei,Carangiformes
+Istiophorus platypterus,True,exact,accepted,158812,Istiophorus platypterus,accepted,"(Shaw, 1792)",1792,1,,Teleostei,Carangiformes
+Isurus oxyrinchus,True,exact,accepted,105839,Isurus oxyrinchus,accepted,"Rafinesque, 1810",1810,1,,Elasmobranchii,Lamniformes
+Isurus paucus,True,exact,accepted,105840,Isurus paucus,accepted,"Guitart, 1966",1966,1,,Elasmobranchii,Lamniformes
+Kajikia albida,True,exact,accepted,712906,Kajikia albida,accepted,"(Poey, 1860)",1860,1,,Teleostei,Carangiformes
+Kajikia audax,True,exact,accepted,712907,Kajikia audax,accepted,"(Philippi, 1887)",1887,1,,Teleostei,Carangiformes
+Lamiopsis temminckii,True,exact,accepted,281270,Lamiopsis temminckii,accepted,"(Müller & Henle, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Lamna ditropis,True,exact,accepted,271421,Lamna ditropis,accepted,"Hubbs & Follett, 1947",1947,1,,Elasmobranchii,Lamniformes
+Lamna nasus,True,exact,accepted,105841,Lamna nasus,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Lamniformes
+Lamprogrammus shcherbachevi,True,exact,accepted,126673,Lamprogrammus shcherbachevi,accepted,"Cohen & Rohr, 1993",1993,1,,Teleostei,Ophidiiformes
+Lates calcarifer,True,exact,accepted,278957,Lates calcarifer,accepted,"(Bloch, 1790)",1790,1,,Teleostei,Sphyraeniformes
+Latimeria chalumnae,True,exact,accepted,217438,Latimeria chalumnae,accepted,"Smith, 1939",1939,1,,Actinistia,Coelacanthiformes
+Lepidocybium flavobrunneum,True,exact,accepted,126863,Lepidocybium flavobrunneum,accepted,"(Smith, 1843)",1843,1,,Teleostei,Scombriformes
+Lepidopus caudatus,True,exact,accepted,127088,Lepidopus caudatus,accepted,"(Euphrasen, 1788)",1788,1,,Teleostei,Scombriformes
+Lepidopus fitchi,True,exact,accepted,274018,Lepidopus fitchi,accepted,"Rosenblatt & Wilson, 1987",1987,1,,Teleostei,Scombriformes
+Lichia amia,True,exact,accepted,126810,Lichia amia,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Carangiformes
+Lithognathus lithognathus,True,exact,accepted,218604,Lithognathus lithognathus,accepted,"(Cuvier, 1829)",1829,1,,Teleostei,Spariformes
+Lophius litulon,True,exact,accepted,272600,Lophius litulon,accepted,"(Jordan, 1902)",1902,1,,Teleostei,Lophiiformes
+Lophius piscatorius,True,exact,accepted,126555,Lophius piscatorius,accepted,"Linnaeus, 1758",1758,1,,Teleostei,Lophiiformes
+Lophotus capellei,True,exact,accepted,272528,Lophotus capellei,accepted,"Temminck & Schlegel, 1845",1845,1,,Teleostei,Lampriformes
+Lophotus lacepede,True,exact,accepted,126523,Lophotus lacepede,accepted,"Giorna, 1809",1809,1,,Teleostei,Lampriformes
+Lutjanus cyanopterus,True,exact,accepted,159796,Lutjanus cyanopterus,accepted,"(Cuvier, 1828)",1828,1,,Teleostei,Eupercaria incertae sedis1
+Lutjanus novemfasciatus,True,exact,accepted,276544,Lutjanus novemfasciatus,accepted,"Gill, 1862",1862,1,,Teleostei,Eupercaria incertae sedis1
+Luvarus imperialis,True,exact,accepted,126974,Luvarus imperialis,accepted,"Rafinesque, 1810",1810,1,,Teleostei,Acanthuriformes
+Macrospinosa cuja,True,exact,accepted,281484,Macrospinosa cuja,accepted,"(Hamilton, 1822)",1822,1,,Teleostei,Eupercaria incertae sedis1
+Maculabatis astra,True,exact,accepted,1042866,Maculabatis astra,accepted,"(Last, Manjaji-Matsumoto & Pogonoski, 2008)",2008,1,,Elasmobranchii,Myliobatiformes
+Maculabatis gerrardi,True,exact,accepted,1042867,Maculabatis gerrardi,accepted,"(Gray, 1851)",1851,1,,Elasmobranchii,Myliobatiformes
+Maculabatis macrura,True,exact,accepted,1468723,Maculabatis macrura,accepted,"(Bleeker, 1852)",1852,1,,Elasmobranchii,Myliobatiformes
+Makaira mazara,True,exact,accepted,219729,Makaira mazara,accepted,"(Jordan & Snyder, 1901)",1901,1,,Teleostei,Carangiformes
+Makaira nigricans,True,exact,accepted,126950,Makaira nigricans,accepted,"Lacepède, 1802",1802,1,,Teleostei,Carangiformes
+Masturus lanceolatus,True,exact,accepted,127404,Masturus lanceolatus,accepted,"(Liénard, 1840)",1840,1,,Teleostei,Tetraodontiformes
+Megachasma pelagios,True,exact,accepted,281542,Megachasma pelagios,accepted,"Taylor, Compagno & Struhsaker, 1983",1983,1,,Elasmobranchii,Lamniformes
+Megalonibea fusca,True,exact,accepted,281544,Megalonibea fusca,accepted,"Chu, Lo & Wu, 1963",1963,1,,Teleostei,Eupercaria incertae sedis1
+Megalops atlanticus,True,exact,accepted,126430,Megalops atlanticus,accepted,"Valenciennes, 1847",1847,1,,Teleostei,Elopiformes
+Megatrygon microps,True,exact,accepted,1042870,Megatrygon microps,accepted,"(Annandale, 1908)",1908,1,,Elasmobranchii,Myliobatiformes
+Merluccius australis,True,exact,accepted,272452,Merluccius australis,accepted,"(Hutton, 1872)",1872,1,,Teleostei,Gadiformes
+Mycteroperca jordani,True,exact,accepted,273879,Mycteroperca jordani,accepted,"(Jenkins & Evermann, 1889)",1889,1,,Teleostei,Perciformes
+Mitsukurina owstoni,True,exact,accepted,105842,Mitsukurina owstoni,accepted,"Jordan, 1898",1898,1,,Elasmobranchii,Lamniformes
+Mobula alfredi,True,exact,accepted,1042871,Mobula alfredi,accepted,"(Krefft, 1868)",1868,1,,Elasmobranchii,Myliobatiformes
+Mobula birostris,True,exact,accepted,1026118,Mobula birostris,accepted,"(Walbaum, 1792)",1792,1,,Elasmobranchii,Myliobatiformes
+Mobula hypostoma,True,exact,accepted,158530,Mobula hypostoma,accepted,"(Bancroft, 1831)",1831,1,,Elasmobranchii,Myliobatiformes
+Mobula mobular,True,exact,accepted,105858,Mobula mobular,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Myliobatiformes
+Mobula munkiana,True,exact,accepted,271482,Mobula munkiana,accepted,"Notarbartolo-di-Sciara, 1987",1987,1,,Elasmobranchii,Myliobatiformes
+Mobula tarapacana,True,exact,accepted,105859,Mobula tarapacana,accepted,"(Philippi, 1892)",1892,1,,Elasmobranchii,Myliobatiformes
+Mobula thurstoni,True,exact,accepted,217430,Mobula thurstoni,accepted,"(Lloyd, 1908)",1908,1,,Elasmobranchii,Myliobatiformes
+Mola alexandrini,True,exact,accepted,1329867,Mola alexandrini,accepted,"(Ranzani, 1839)",1839,1,,Teleostei,Tetraodontiformes
+Mola mola,True,exact,accepted,127405,Mola mola,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Tetraodontiformes
+Mola tecta,True,exact,accepted,1042750,Mola tecta,accepted,"Nyegaard, Sawai, Gemmell, Gillum, Loneragan, Yamanoue & Stewart, 2017",2017,1,,Teleostei,Tetraodontiformes
+Molva dypterygia,True,exact,accepted,126459,Molva dypterygia,accepted,"(Pennant, 1784)",1784,1,,Teleostei,Gadiformes
+Molva molva,True,exact,accepted,126461,Molva molva,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Gadiformes
+Morone saxatilis,True,exact,accepted,151179,Morone saxatilis,accepted,"(Walbaum, 1792)",1792,1,,Teleostei,Moroniformes
+Muraenesox bagio,True,exact,accepted,220037,Muraenesox bagio,accepted,"(Hamilton, 1822)",1822,1,,Teleostei,Anguilliformes
+Muraenesox cinereus,True,exact,accepted,126296,Muraenesox cinereus,accepted,"(Forsskål, 1775)",1775,1,,Teleostei,Anguilliformes
+Mustelus antarcticus,True,exact,accepted,271380,Mustelus antarcticus,accepted,"Günther, 1870",1870,1,,Elasmobranchii,Carcharhiniformes
+Mustelus asterias,True,exact,accepted,105821,Mustelus asterias,accepted,"Cloquet, 1821",1821,1,,Elasmobranchii,Carcharhiniformes
+Mustelus lenticulatus,True,exact,accepted,271388,Mustelus lenticulatus,accepted,"Phillipps, 1932",1932,1,,Elasmobranchii,Carcharhiniformes
+Mustelus lunulatus,True,exact,accepted,271389,Mustelus lunulatus,accepted,"Jordan & Gilbert, 1882",1882,1,,Elasmobranchii,Carcharhiniformes
+Mustelus manazo,True,exact,accepted,214561,Mustelus manazo,accepted,"Bleeker, 1854",1854,1,,Elasmobranchii,Carcharhiniformes
+Mustelus mustelus,True,exact,accepted,105822,Mustelus mustelus,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Carcharhiniformes
+Mustelus punctulatus,True,exact,accepted,105823,Mustelus punctulatus,accepted,"Risso, 1827",1827,1,,Elasmobranchii,Carcharhiniformes
+Myliobatis aquila,True,exact,accepted,105860,Myliobatis aquila,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Myliobatiformes
+Myliobatis californica,True,exact,accepted,271485,Myliobatis californica,accepted,"Gill, 1865",1865,1,,Elasmobranchii,Myliobatiformes
+Nebrius ferrugineus,True,exact,accepted,220030,Nebrius ferrugineus,accepted,"(Lesson, 1831)",1831,1,,Elasmobranchii,Orectolobiformes
+Negaprion acutidens,True,exact,accepted,217356,Negaprion acutidens,accepted,"(Rüppell, 1837)",1837,1,,Elasmobranchii,Carcharhiniformes
+Negaprion brevirostris,True,exact,accepted,105800,Negaprion brevirostris,accepted,"(Poey, 1868)",1868,1,,Elasmobranchii,Carcharhiniformes
+Nematistius pectoralis,True,exact,accepted,281664,Nematistius pectoralis,accepted,"Gill, 1862",1862,1,,Teleostei,Carangiformes
+Nemichthys larseni,True,exact,accepted,271905,Nemichthys larseni,accepted,"Nielsen & Smith, 1978",1978,1,,Teleostei,Anguilliformes
+Nesiarchus nasutus,True,exact,accepted,126865,Nesiarchus nasutus,accepted,"Johnson, 1862",1862,1,,Teleostei,Scombriformes
+Netuma thalassina,True,exact,accepted,281745,Netuma thalassina,accepted,"(Rüppell, 1837)",1837,1,,Teleostei,Siluriformes
+Notorynchus cepedianus,True,exact,accepted,217628,Notorynchus cepedianus,accepted,"(Péron, 1807)",1807,1,,Elasmobranchii,Hexanchiformes
+Odontaspis ferox,True,exact,accepted,105844,Odontaspis ferox,accepted,"(Risso, 1810)",1810,1,,Elasmobranchii,Lamniformes
+Odontaspis noronhai,True,exact,accepted,105845,Odontaspis noronhai,accepted,"(Maul, 1955)",1955,1,,Elasmobranchii,Lamniformes
+Ophichthus ophis,True,exact,accepted,126315,Ophichthus ophis,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Anguilliformes
+Ophichthus rex,True,exact,accepted,271977,Ophichthus rex,accepted,"Böhlke & Caruso, 1980",1980,1,,Teleostei,Anguilliformes
+Ophiodon elongatus,True,exact,accepted,240745,Ophiodon elongatus,accepted,"Girard, 1854",1854,1,,Teleostei,Perciformes
+Ophisurus macrorhynchos,True,exact,accepted,271992,Ophisurus macrorhynchos,accepted,"Bleeker, 1853",1853,1,,Teleostei,Anguilliformes
+Ophisurus serpens,True,exact,accepted,126317,Ophisurus serpens,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Anguilliformes
+Orcynopsis unicolor,True,exact,accepted,127019,Orcynopsis unicolor,accepted,"(Geoffroy Saint-Hilaire, 1817)",1817,1,,Teleostei,Scombriformes
+Orectolobus halei,True,exact,accepted,398229,Orectolobus halei,accepted,"Whitley, 1940",1940,1,,Elasmobranchii,Orectolobiformes
+Orectolobus maculatus,True,exact,accepted,281931,Orectolobus maculatus,accepted,"(Bonnaterre, 1788)",1788,1,,Elasmobranchii,Orectolobiformes
+Orectolobus ornatus,True,exact,accepted,281932,Orectolobus ornatus,accepted,"(De Vis, 1883)",1883,1,,Elasmobranchii,Orectolobiformes
+Otolithoides biauritus,True,exact,accepted,281949,Otolithoides biauritus,accepted,"(Cantor, 1849)",1849,1,,Teleostei,Eupercaria incertae sedis1
+Otolithoides pama,True,exact,accepted,281950,Otolithoides pama,accepted,"(Hamilton, 1822)",1822,1,,Teleostei,Eupercaria incertae sedis1
+Parahucho perryi,True,exact,accepted,320038,Parahucho perryi,accepted,"(Brevoort, 1856)",1856,1,,Teleostei,Salmoniformes
+Paralichthys californicus,True,exact,accepted,275809,Paralichthys californicus,accepted,"(Ayres, 1859)",1859,1,,Teleostei,Pleuronectiformes
+Parupeneus inayatae,True,exact,accepted,1509650,Parupeneus inayatae,accepted,"Uiblein & Fahmi, 2018",2018,1,,Teleostei,Mulliformes
+Pastinachus ater,True,exact,accepted,1019891,Pastinachus ater,accepted,"(Macleay, 1883)",1883,1,,Elasmobranchii,Myliobatiformes
+Pastinachus sephen,True,exact,accepted,217419,Pastinachus sephen,accepted,"(Forsskål, 1775)",1775,1,,Elasmobranchii,Myliobatiformes
+Pateobatis fai,True,exact,accepted,1043416,Pateobatis fai,accepted,"(Jordan & Seale, 1906)",1906,1,,Elasmobranchii,Myliobatiformes
+Petrus rupestris,True,exact,accepted,218611,Petrus rupestris,accepted,"(Valenciennes, 1830)",1830,1,,Teleostei,Spariformes
+Plesiobatis daviesi,True,exact,accepted,220089,Plesiobatis daviesi,accepted,"(Wallace, 1967)",1967,1,,Elasmobranchii,Myliobatiformes
+Pliotrema warreni,True,exact,accepted,217372,Pliotrema warreni,accepted,"Regan, 1906",1906,1,,Elasmobranchii,Pristiophoriformes
+Poecilopsetta multiradiata,True,exact,accepted,475040,Poecilopsetta multiradiata,accepted,"Kawai, Amaoka & Séret, 2010",2010,1,,Teleostei,Pleuronectiformes
+Pogonias cromis,True,exact,accepted,159333,Pogonias cromis,accepted,"(Linnaeus, 1766)",1766,1,,Teleostei,Eupercaria incertae sedis1
+Polydactylus macrochir,True,exact,accepted,276590,Polydactylus macrochir,accepted,"(Günther, 1867)",1867,1,,Teleostei,Polynemiformes
+Polydactylus quadrifilis,True,exact,accepted,276599,Polydactylus quadrifilis,accepted,"(Cuvier, 1829)",1829,1,,Teleostei,Polynemiformes
+Polyprion americanus,True,exact,accepted,126998,Polyprion americanus,accepted,"(Bloch & Schneider, 1801)",1801,1,,Teleostei,Pempheriformes
+Polyprion oxygeneios,True,exact,accepted,221430,Polyprion oxygeneios,accepted,"(Schneider & Forster, 1801)",1801,1,,Teleostei,Pempheriformes
+Prionace glauca,True,exact,accepted,105801,Prionace glauca,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Carcharhiniformes
+Pristis clavata,True,exact,accepted,271422,Pristis clavata,accepted,"Garman, 1906",1906,1,,Elasmobranchii,Rhinopristiformes
+Pristis microdon,True,exact,junior subjective synonym,105849,Pristis pristis,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Rhinopristiformes
+Pristis pectinata,True,exact,accepted,105848,Pristis pectinata,accepted,"Latham, 1794",1794,1,,Elasmobranchii,Rhinopristiformes
+Pristis perotteti,True,exact,junior subjective synonym,105849,Pristis pristis,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Rhinopristiformes
+Pristis pristis,True,exact,accepted,105849,Pristis pristis,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Rhinopristiformes
+Pristis zijsron,True,exact,accepted,217375,Pristis zijsron,accepted,"Bleeker, 1851",1851,1,,Elasmobranchii,Rhinopristiformes
+Procetichthys kreffti,True,exact,junior subjective synonym,126410,Mirapinna esau,accepted,"Bertelsen & Marshall, 1956",1956,1,,Teleostei,Beryciformes
+Protonibea diacanthus,True,exact,accepted,282382,Protonibea diacanthus,accepted,"(Lacepède, 1802)",1802,1,,Teleostei,Eupercaria incertae sedis1
+Psephurus gladius,True,exact,accepted,1021135,Psephurus gladius,accepted,"(Martens, 1862)",1862,1,,Chondrostei,Acipenseriformes
+Pseudobatos productus,True,exact,accepted,1043469,Pseudobatos productus,accepted,"(Ayres, 1854)",1854,1,,Elasmobranchii,Rhinopristiformes
+Pseudotolithus senegallus,True,exact,accepted,273787,Pseudotolithus senegallus,accepted,"(Cuvier, 1830)",1830,1,,Teleostei,Eupercaria incertae sedis1
+Pseudotriakis microdon,True,exact,accepted,105805,Pseudotriakis microdon,accepted,"de Brito Capello, 1868",1868,1,,Elasmobranchii,Carcharhiniformes
+Rachycentron canadum,True,exact,accepted,127006,Rachycentron canadum,accepted,"(Linnaeus, 1766)",1766,1,,Teleostei,Carangiformes
+Regalecus glesne,True,exact,accepted,126525,Regalecus glesne,accepted,"Ascanius, 1772",1772,1,,Teleostei,Lampriformes
+Regalecus russellii,True,exact,accepted,400491,Regalecus russellii,accepted,"(Cuvier, 1816)",1816,1,,Teleostei,Lampriformes
+Rhina ancylostomus,True,exact,accepted,148846,Rhina ancylostomus,accepted,"Bloch & Schneider, 1801",1801,1,,Elasmobranchii,Rhinopristiformes
+Rhincodon typus,True,exact,accepted,105847,Rhincodon typus,accepted,"Smith, 1828",1828,1,,Elasmobranchii,Orectolobiformes
+Rhinobatos rhinobatos,True,exact,accepted,105898,Rhinobatos rhinobatos,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Rhinopristiformes
+Rhinochimaera pacifica,True,exact,accepted,271420,Rhinochimaera pacifica,accepted,"(Mitsukuri, 1895)",1895,1,,Holocephali,Chimaeriformes
+Rhinoptera javanica,True,exact,accepted,217429,Rhinoptera javanica,accepted,"Müller & Henle, 1841",1841,1,,Elasmobranchii,Myliobatiformes
+Rhinoptera marginata,True,exact,accepted,105862,Rhinoptera marginata,accepted,"(Geoffroy Saint-Hilaire, 1817)",1817,1,,Elasmobranchii,Myliobatiformes
+Rhizoprionodon acutus,True,exact,accepted,105802,Rhizoprionodon acutus,accepted,"(Rüppell, 1837)",1837,1,,Elasmobranchii,Carcharhiniformes
+Rhizoprionodon longurio,True,exact,accepted,271327,Rhizoprionodon longurio,accepted,"(Jordan & Gilbert, 1882)",1882,1,,Elasmobranchii,Carcharhiniformes
+Rhynchobatus australiae,True,exact,accepted,278217,Rhynchobatus australiae,accepted,"Whitley, 1939",1939,1,,Elasmobranchii,Rhinopristiformes
+Rhynchobatus djiddensis,True,exact,accepted,217378,Rhynchobatus djiddensis,accepted,"(Forsskål, 1775)",1775,1,,Elasmobranchii,Rhinopristiformes
+Rhynchobatus laevis,True,exact,accepted,278218,Rhynchobatus laevis,accepted,"(Bloch & Schneider, 1801)",1801,1,,Elasmobranchii,Rhinopristiformes
+Rhynchobatus luebberti,True,exact,accepted,278219,Rhynchobatus luebberti,accepted,"Ehrenbaum, 1915",1915,1,,Elasmobranchii,Rhinopristiformes
+Rhynchobatus mononoke,True,exact,accepted,1523828,Rhynchobatus mononoke,accepted,"Koeda, Itou, Yamada & Motomura, 2020",2020,1,,Elasmobranchii,Rhinopristiformes
+Rhynchobatus palpebratus,True,exact,accepted,398283,Rhynchobatus palpebratus,accepted,"Compagno & Last, 2008",2008,1,,Elasmobranchii,Rhinopristiformes
+Rhynchobatus springeri,True,exact,accepted,712388,Rhynchobatus springeri,accepted,"Compagno & Last, 2010",2010,1,,Elasmobranchii,Rhinopristiformes
+Rhynchorhina mauritaniensis,True,exact,accepted,1043636,Rhynchorhina mauritaniensis,accepted,"Séret & Naylor, 2016",2016,1,,Elasmobranchii,Rhinopristiformes
+Rostroraja alba,True,exact,accepted,105896,Rostroraja alba,accepted,"(Lacepède, 1803)",1803,1,,Elasmobranchii,Rajiformes
+Ruvettus pretiosus,True,exact,accepted,126867,Ruvettus pretiosus,accepted,"Cocco, 1833",1833,1,,Teleostei,Scombriformes
+Saccopharynx ampullaceus,True,exact,accepted,127171,Saccopharynx ampullaceus,accepted,"(Harwood, 1827)",1827,1,,Teleostei,Anguilliformes
+Salmo trutta,True,exact,accepted,127187,Salmo trutta,accepted,"Linnaeus, 1758",1758,1,,Teleostei,Salmoniformes
+Sarda australis,True,exact,accepted,273809,Sarda australis,accepted,"(MacLeay, 1881)",1881,1,,Teleostei,Scombriformes
+Schedophilus griseolineatus,True,exact,junior subjective synonym,282756,Seriolella caerulea,accepted,"Guichenot, 1848",1848,1,,Teleostei,Scombriformes
+Sciades parkeri,True,exact,accepted,712442,Sciades parkeri,accepted,"(Traill, 1832)",1832,1,,Teleostei,Siluriformes
+Sciaenops ocellatus,True,exact,accepted,159335,Sciaenops ocellatus,accepted,"(Linnaeus, 1766)",1766,1,,Teleostei,Eupercaria incertae sedis1
+Scomberomorus cavalla,True,exact,accepted,159340,Scomberomorus cavalla,accepted,"(Cuvier, 1829)",1829,1,,Teleostei,Scombriformes
+Scomberomorus commerson,True,exact,accepted,127024,Scomberomorus commerson,accepted,"(Lacepède, 1800)",1800,1,,Teleostei,Scombriformes
+Scomberomorus koreanus,True,exact,accepted,273813,Scomberomorus koreanus,accepted,"(Kishinouye, 1915)",1915,1,,Teleostei,Scombriformes
+Scomberomorus regalis,True,exact,accepted,273819,Scomberomorus regalis,accepted,"(Bloch, 1793)",1793,1,,Teleostei,Scombriformes
+Scomberomorus sinensis,True,exact,accepted,273822,Scomberomorus sinensis,accepted,"(Lacepède, 1800)",1800,1,,Teleostei,Scombriformes
+Scyliorhinus stellaris,True,exact,accepted,105815,Scyliorhinus stellaris,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Carcharhiniformes
+Scymnodon ichiharai,True,exact,accepted,299099,Scymnodon ichiharai,accepted,"Yano & Tanaka, 1984",1984,1,,Elasmobranchii,Squaliformes
+Scymnodon macracanthus,True,exact,accepted,299100,Scymnodon macracanthus,accepted,"(Regan, 1906)",1906,1,,Elasmobranchii,Squaliformes
+Scyris indica,True,exact,accepted,1888072,Scyris indica,accepted,"Rüppell, 1830",1830,1,,Teleostei,Carangiformes
+Seriola dumerili,True,exact,accepted,126816,Seriola dumerili,accepted,"(Risso, 1810)",1810,1,,Teleostei,Carangiformes
+Seriola lalandi,True,exact,accepted,218436,Seriola lalandi,accepted,"Valenciennes, 1833",1833,1,,Teleostei,Carangiformes
+Seriola rivoliana,True,exact,accepted,126818,Seriola rivoliana,accepted,"Valenciennes, 1833",1833,1,,Teleostei,Carangiformes
+Somniosus antarcticus,True,exact,accepted,344688,Somniosus antarcticus,accepted,"Whitley, 1939",1939,1,,Elasmobranchii,Squaliformes
+Somniosus microcephalus,True,exact,accepted,105919,Somniosus microcephalus,accepted,"(Bloch & Schneider, 1801)",1801,1,,Elasmobranchii,Squaliformes
+Somniosus pacificus,True,exact,accepted,271654,Somniosus pacificus,accepted,"Bigelow & Schroeder, 1944",1944,1,,Elasmobranchii,Squaliformes
+Stenodus nelma,True,exact,accepted,712454,Stenodus nelma,accepted,"(Pallas, 1773)",1773,1,,Teleostei,Salmoniformes
+Spectrunculus grandis,True,exact,accepted,126678,Spectrunculus grandis,accepted,"(Günther, 1877)",1877,1,,Teleostei,Ophidiiformes
+Sphyraena afra,True,exact,accepted,273977,Sphyraena afra,accepted,"Peters, 1844",1844,1,,Teleostei,Sphyraeniformes
+Sphyraena arabiansis,True,exact,accepted,1384933,Sphyraena arabiansis,accepted,"Abdussamad & Retheesh, 2015",2015,1,,Teleostei,Sphyraeniformes
+Sphyraena argentea,True,exact,accepted,273978,Sphyraena argentea,accepted,"Girard, 1854",1854,1,,Teleostei,Sphyraeniformes
+Sphyraena barracuda,True,exact,accepted,345843,Sphyraena barracuda,accepted,"(Edwards, 1771)",1771,1,,Teleostei,Sphyraeniformes
+Sphyraena ensis,True,exact,accepted,273979,Sphyraena ensis,accepted,"Jordan & Gilbert, 1882",1882,1,,Teleostei,Sphyraeniformes
+Sphyraena guachancho,True,exact,accepted,159814,Sphyraena guachancho,accepted,"Cuvier, 1829",1829,1,,Teleostei,Sphyraeniformes
+Sphyraena qenie,True,exact,accepted,212049,Sphyraena qenie,accepted,"Klunzinger, 1870",1870,1,,Teleostei,Sphyraeniformes
+Sphyraena sphyraena,True,exact,accepted,127068,Sphyraena sphyraena,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Sphyraeniformes
+Sphyraena viridensis,True,exact,accepted,127069,Sphyraena viridensis,accepted,"Cuvier, 1829",1829,1,,Teleostei,Sphyraeniformes
+Sphyrna couardi,True,exact,accepted,271378,Sphyrna couardi,accepted,"Cadenat, 1951",1951,1,,Elasmobranchii,Carcharhiniformes
+Sphyrna lewini,True,exact,accepted,105816,Sphyrna lewini,accepted,"(Griffith & Smith, 1834)",1834,1,,Elasmobranchii,Carcharhiniformes
+Sphyrna mokarran,True,exact,accepted,105817,Sphyrna mokarran,accepted,"(Rüppell, 1837)",1837,1,,Elasmobranchii,Carcharhiniformes
+Sphyrna zygaena,True,exact,accepted,105819,Sphyrna zygaena,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Carcharhiniformes
+Spiniraja whitleyi,True,exact,accepted,712958,Spiniraja whitleyi,accepted,"(Iredale, 1938)",1938,1,,Elasmobranchii,Rajiformes
+Squalus acanthias,True,exact,accepted,105923,Squalus acanthias,accepted,"Linnaeus, 1758",1758,1,,Elasmobranchii,Squaliformes
+Squatina aculeata,True,exact,accepted,105926,Squatina aculeata,accepted,"Cuvier, 1829",1829,1,,Elasmobranchii,Squatiniformes
+Squatina argentina,True,exact,accepted,271664,Squatina argentina,accepted,"(Marini, 1930)",1930,1,,Elasmobranchii,Squatiniformes
+Squatina australis,True,exact,accepted,271666,Squatina australis,accepted,"Regan, 1906",1906,1,,Elasmobranchii,Squatiniformes
+Squatina californica,True,exact,accepted,271667,Squatina californica,accepted,"Ayres, 1859",1859,1,,Elasmobranchii,Squatiniformes
+Squatina dumeril,True,exact,accepted,158525,Squatina dumeril,accepted,"Lesueur, 1818",1818,1,,Elasmobranchii,Squatiniformes
+Squatina japonica,True,exact,accepted,271670,Squatina japonica,accepted,"Bleeker, 1858",1858,1,,Elasmobranchii,Squatiniformes
+Squatina nebulosa,True,exact,accepted,271671,Squatina nebulosa,accepted,"Regan, 1906",1906,1,,Elasmobranchii,Squatiniformes
+Squatina occulta,True,exact,accepted,271672,Squatina occulta,accepted,"Vooren & da Silva, 1991",1991,1,,Elasmobranchii,Squatiniformes
+Squatina oculata,True,exact,accepted,105927,Squatina oculata,accepted,"Bonaparte, 1840",1840,1,,Elasmobranchii,Squatiniformes
+Squatina squatina,True,exact,accepted,105928,Squatina squatina,accepted,"(Linnaeus, 1758)",1758,1,,Elasmobranchii,Squatiniformes
+Stegostoma tigrinum,True,exact,accepted,313100,Stegostoma tigrinum,accepted,"(Forster, 1781)",1781,1,,Elasmobranchii,Orectolobiformes
+Stereolepis doederleini,True,exact,accepted,282883,Stereolepis doederleini,accepted,"Lindberg & Krasyukova, 1969",1969,1,,Teleostei,Pempheriformes
+Stereolepis gigas,True,exact,accepted,282884,Stereolepis gigas,accepted,"Ayres, 1859",1859,1,,Teleostei,Pempheriformes
+Strongylura senegalensis,True,exact,accepted,275985,Strongylura senegalensis,accepted,"(Valenciennes, 1846)",1846,1,,Teleostei,Beloniformes
+Strophidon sathete,True,exact,accepted,217536,Strophidon sathete,accepted,"(Hamilton, 1822)",1822,1,,Teleostei,Anguilliformes
+Styracura schmardae,True,exact,accepted,1297575,Styracura schmardae,accepted,"(Werner, 1904)",1904,1,,Elasmobranchii,Myliobatiformes
+Synaphobranchus affinis,True,exact,accepted,158665,Synaphobranchus affinis,accepted,"Günther, 1877",1877,1,,Teleostei,Anguilliformes
+Trachipterus altivelis,True,exact,accepted,272531,Trachipterus altivelis,accepted,"Kner, 1859",1859,1,,Teleostei,Lampriformes
+Trachipterus arcticus,True,exact,accepted,126527,Trachipterus arcticus,accepted,"(Brünnich, 1788)",1788,1,,Teleostei,Lampriformes
+Trachipterus ishikawae,True,exact,accepted,272533,Trachipterus ishikawae,accepted,"Jordan & Snyder, 1901",1901,1,,Teleostei,Lampriformes
+Trachipterus jacksonensis,True,exact,accepted,272534,Trachipterus jacksonensis,accepted,"(Ramsay, 1881)",1881,1,,Teleostei,Lampriformes
+Trachipterus trachypterus,True,exact,accepted,126528,Trachipterus trachypterus,accepted,"(Gmelin, 1789)",1789,1,,Teleostei,Lampriformes
+Taeniurops grabatus,True,exact,accepted,1605275,Taeniurops grabatus,accepted,"(Geoffroy Saint-Hilaire, 1817)",1817,1,,Elasmobranchii,Myliobatiformes
+Taeniurops meyeni,True,exact,accepted,712972,Taeniurops meyeni,accepted,"(Müller & Henle, 1841)",1841,1,,Elasmobranchii,Myliobatiformes
+Tetrapturus angustirostris,True,exact,accepted,219734,Tetrapturus angustirostris,accepted,"Tanaka, 1915",1915,1,,Teleostei,Carangiformes
+Tetrapturus belone,True,exact,accepted,126952,Tetrapturus belone,accepted,"Rafinesque, 1810",1810,1,,Teleostei,Carangiformes
+Tetrapturus georgii,True,exact,accepted,126953,Tetrapturus georgii,accepted,"Lowe, 1841",1841,1,,Teleostei,Carangiformes
+Tetrapturus pfluegeri,True,exact,accepted,126954,Tetrapturus pfluegeri,accepted,"Robins & de Sylva, 1963",1963,1,,Teleostei,Carangiformes
+Tetronarce nobiliana,True,exact,accepted,321911,Tetronarce nobiliana,accepted,"(Bonaparte, 1835)",1835,1,,Elasmobranchii,Torpediniformes
+Tetronarce occidentalis,True,exact,accepted,1418560,Tetronarce occidentalis,accepted,"(Storer, 1843)",1843,1,,Elasmobranchii,Torpediniformes
+Thunnus alalunga,True,exact,accepted,127026,Thunnus alalunga,accepted,"(Bonnaterre, 1788)",1788,1,,Teleostei,Scombriformes
+Thunnus albacares,True,exact,accepted,127027,Thunnus albacares,accepted,"(Bonnaterre, 1788)",1788,1,,Teleostei,Scombriformes
+Thunnus maccoyii,True,exact,accepted,219720,Thunnus maccoyii,accepted,"(Castelnau, 1872)",1872,1,,Teleostei,Scombriformes
+Thunnus obesus,True,exact,accepted,127028,Thunnus obesus,accepted,"(Lowe, 1839)",1839,1,,Teleostei,Scombriformes
+Thunnus orientalis,True,exact,accepted,273823,Thunnus orientalis,accepted,"(Temminck & Schlegel, 1844)",1844,1,,Teleostei,Scombriformes
+Thunnus thynnus,True,exact,accepted,127029,Thunnus thynnus,accepted,"(Linnaeus, 1758)",1758,1,,Teleostei,Scombriformes
+Thunnus tonggol,True,exact,accepted,219722,Thunnus tonggol,accepted,"(Bleeker, 1851)",1851,1,,Teleostei,Scombriformes
+Thyrsites atun,True,exact,superseded combination,318761,Leionura atun,accepted,"(Euphrasen, 1791)",1791,1,,Teleostei,Scombriformes
+Thyrsitoides marleyi,True,exact,accepted,219698,Thyrsitoides marleyi,accepted,"Fowler, 1929",1929,1,,Teleostei,Scombriformes
+Totoaba macdonaldi,True,exact,accepted,283019,Totoaba macdonaldi,accepted,"(Gilbert, 1890)",1890,1,,Teleostei,Eupercaria incertae sedis1
+Triaenodon obesus,True,exact,accepted,214557,Triaenodon obesus,accepted,"(Rüppell, 1837)",1837,1,,Elasmobranchii,Carcharhiniformes
+Triakis maculata,True,exact,accepted,279058,Triakis maculata,accepted,"Kner & Steindachner, 1867",1867,1,,Elasmobranchii,Carcharhiniformes
+Triakis megalopterus,True,exact,accepted,220023,Triakis megalopterus,accepted,"(Smith, 1839)",1839,1,,Elasmobranchii,Carcharhiniformes
+Triakis semifasciata,True,exact,accepted,279060,Triakis semifasciata,accepted,"Girard, 1855",1855,1,,Elasmobranchii,Carcharhiniformes
+Trichiurus japonicus,True,exact,accepted,305414,Trichiurus japonicus,accepted,"Temminck & Schlegel, 1844",1844,1,,Teleostei,Scombriformes
+Trichiurus lepturus,True,exact,accepted,127089,Trichiurus lepturus,accepted,"Linnaeus, 1758",1758,1,,Teleostei,Scombriformes
+Tylosurus acus,True,exact,accepted,126378,Tylosurus acus,accepted,"(Lacepède, 1803)",1803,1,,Teleostei,Beloniformes
+Tylosurus imperialis,True,exact,accepted,126380,Tylosurus imperialis,accepted,"(Rafinesque, 1810)",1810,1,,Teleostei,Beloniformes
+Urogymnus acanthobothrium,True,exact,accepted,1006793,Urogymnus acanthobothrium,accepted,"Last, White & Kyne, 2016",2016,1,,Elasmobranchii,Myliobatiformes
+Xiphias gladius,True,exact,accepted,127094,Xiphias gladius,accepted,"Linnaeus, 1758",1758,1,,Teleostei,Carangiformes
+Zearaja chilensis,True,exact,unaccepted,271542,Dipturus chilensis,accepted,"(Guichenot, 1848)",1848,1,,Elasmobranchii,Rajiformes
+Aipysurus laevis,True,exact,accepted,344638,Aipysurus laevis,accepted,"Lacépède, 1804",1804,1,,,Squamata
+Architeuthis dux,True,exact,accepted,342218,Architeuthis dux,accepted,"Steenstrup, 1857",1857,1,,Cephalopoda,Oegopsida
+Arctocephalus australis,True,exact,accepted,231435,Arctocephalus australis,accepted,"(Zimmermann, 1783)",1783,1,,Mammalia,Carnivora
+Arctocephalus forsteri,True,exact,unaccepted,477318,Arctocephalus australis forsteri,accepted,"(Lesson, 1828)",1828,1,,Mammalia,Carnivora
+Arctocephalus galapagoensis,True,exact,accepted,255008,Arctocephalus galapagoensis,accepted,"Heller, 1904",1904,1,,Mammalia,Carnivora
+Arctocephalus gazella,True,exact,accepted,231404,Arctocephalus gazella,accepted,"(Peters, 1875)",1875,1,,Mammalia,Carnivora
+Arctocephalus philippii,True,exact,accepted,255006,Arctocephalus philippii,accepted,"(Peters, 1866)",1866,1,,Mammalia,Carnivora
+Arctocephalus pusillus,True,exact,accepted,231410,Arctocephalus pusillus,accepted,"(Schreber, 1775)",1775,1,,Mammalia,Carnivora
+Arctocephalus townsendi,True,exact,unaccepted,477319,Arctocephalus philippii townsendi,accepted,"(Merriam, 1897)",1897,1,,Mammalia,Carnivora
+Arctocephalus tropicalis,True,exact,accepted,231432,Arctocephalus tropicalis,accepted,"(Gray, 1872)",1872,1,,Mammalia,Carnivora
+Balaena mysticetus,True,exact,accepted,137086,Balaena mysticetus,accepted,"Linnaeus, 1758",1758,1,,Mammalia,Cetartiodactyla
+Balaenoptera acutorostrata,True,exact,accepted,137087,Balaenoptera acutorostrata,accepted,"Lacépède, 1804",1804,1,,Mammalia,Cetartiodactyla
+Balaenoptera bonaerensis,True,exact,accepted,231405,Balaenoptera bonaerensis,accepted,"Burmeister, 1867",1867,1,,Mammalia,Cetartiodactyla
+Balaenoptera borealis,True,exact,accepted,137088,Balaenoptera borealis,accepted,"Lesson, 1828",1828,1,,Mammalia,Cetartiodactyla
+Balaenoptera brydei,True,exact,taxon inquirendum,242603,Balaenoptera brydei,taxon inquirendum,"Olsen, 1913",1913,1,,Mammalia,Cetartiodactyla
+Balaenoptera edeni,True,exact,accepted,137089,Balaenoptera edeni,accepted,"Anderson, 1878",1878,1,,Mammalia,Cetartiodactyla
+Balaenoptera musculus,True,exact,accepted,137090,Balaenoptera musculus,accepted,"(Linnaeus, 1758)",1758,1,,Mammalia,Cetartiodactyla
+Balaenoptera physalus,True,exact,accepted,137091,Balaenoptera physalus,accepted,"(Linnaeus, 1758)",1758,1,,Mammalia,Cetartiodactyla
+Berardius arnuxii,True,exact,accepted,242606,Berardius arnuxii,accepted,"Duvernoy, 1851",1851,1,,Mammalia,Cetartiodactyla
+Berardius bairdii,True,exact,accepted,242608,Berardius bairdii,accepted,"Stejneger, 1883",1883,1,,Mammalia,Cetartiodactyla
+Callorhinus ursinus,True,exact,accepted,254997,Callorhinus ursinus,accepted,"(Linnaeus, 1758)",1758,1,,Mammalia,Carnivora
+Caperea marginata,True,exact,accepted,231424,Caperea marginata,accepted,"(Gray, 1846)",1846,1,,Mammalia,Cetartiodactyla
+Cephalorhynchus commersonii,True,exact,accepted,254976,Cephalorhynchus commersonii,accepted,"(Lacépède, 1804)",1804,1,,Mammalia,Cetartiodactyla
+Cephalorhynchus eutropia,True,exact,accepted,254977,Cephalorhynchus eutropia,accepted,"Gray, 1846",1846,1,,Mammalia,Cetartiodactyla
+Cephalorhynchus heavisidii,True,exact,accepted,254978,Cephalorhynchus heavisidii,accepted,"(Gray, 1828)",1828,1,,Mammalia,Cetartiodactyla
+Cirrothauma magna,True,exact,superseded combination,1804324,Inopinoteuthis magna,accepted,"(Hoyle, 1885)",1885,1,,Cephalopoda,Octopoda
+Crocodylus porosus,True,exact,accepted,344030,Crocodylus porosus,accepted,"Schneider, 1801",1801,1,,Crocodylia,
+Cyanea capillata,True,exact,accepted,135301,Cyanea capillata,accepted,"(Linnaeus, 1758)",1758,1,,Scyphozoa,Semaeostomeae
+Cystophora cristata,True,exact,accepted,137078,Cystophora cristata,accepted,"(Erxleben, 1777)",1777,1,,Mammalia,Carnivora
+Delphinapterus leucas,True,exact,accepted,137115,Delphinapterus leucas,accepted,"(Pallas, 1776)",1776,1,,Mammalia,Cetartiodactyla
+Delphinus delphis,True,exact,accepted,137094,Delphinus delphis,accepted,"Linnaeus, 1758",1758,1,,Mammalia,Cetartiodactyla
+Dermochelys coriacea,True,exact,accepted,137209,Dermochelys coriacea,accepted,"(Vandelli, 1761)",1761,1,,,Testudines
+Disteira kingii,True,exact,unaccepted,1377423,Hydrophis kingii,accepted,"Boulenger, 1896",1896,1,,,Squamata
+Disteira major,True,exact,unaccepted,1377428,Hydrophis major,accepted,"(Shaw, 1802)",1802,1,,,Squamata
+Dosidicus gigas,True,exact,accepted,342291,Dosidicus gigas,accepted,"(A. d'Orbigny, 1835)",1835,1,,Cephalopoda,Oegopsida
+Dugong dugon,True,exact,accepted,220227,Dugong dugon,accepted,"(Müller, 1776) Palmer, 1895",1895,1,,Mammalia,Sirenia
+Erignathus barbatus,True,exact,accepted,137079,Erignathus barbatus,accepted,"(Erxleben, 1777)",1777,1,,Mammalia,Carnivora
+Eubalaena australis,True,exact,accepted,220222,Eubalaena australis,accepted,"(Desmoulins, 1822)",1822,1,,Mammalia,Cetartiodactyla
+Eubalaena glacialis,True,exact,accepted,159023,Eubalaena glacialis,accepted,"(Müller, 1776)",1776,1,,Mammalia,Cetartiodactyla
+Eschrichtius robustus,True,exact,accepted,137112,Eschrichtius robustus,accepted,"(Lilljeborg, 1861)",1861,1,,Mammalia,Cetartiodactyla
+Eucleoteuthis luminosa,True,exact,accepted,342313,Eucleoteuthis luminosa,accepted,"(M. Sasaki, 1915)",1915,1,,Cephalopoda,Oegopsida
+Eumetopias jubatus,True,exact,accepted,254999,Eumetopias jubatus,accepted,"(Schreber, 1776)",1776,1,,Mammalia,Carnivora
+Feresa attenuata,True,exact,accepted,137095,Feresa attenuata,accepted,"Gray, 1874",1874,1,,Mammalia,Cetartiodactyla
+Globicephala macrorhynchus,True,exact,accepted,137096,Globicephala macrorhynchus,accepted,"Gray, 1846",1846,1,,Mammalia,Cetartiodactyla
+Globicephala melas,True,exact,accepted,137097,Globicephala melas,accepted,"(Traill, 1809)",1809,1,,Mammalia,Cetartiodactyla
+Grampus griseus,True,exact,accepted,137098,Grampus griseus,accepted,"(G. Cuvier, 1812)",1812,1,,Mammalia,Cetartiodactyla
+Halichoerus grypus,True,exact,accepted,137080,Halichoerus grypus,accepted,"(Fabricius, 1791)",1791,1,,Mammalia,Carnivora
+Histriophoca fasciata,True,exact,accepted,255017,Histriophoca fasciata,accepted,"(Zimmermann, 1783)",1783,1,,Mammalia,Carnivora
+Holothuria thomasi,True,exact_subgenus,accepted,241876,Holothuria (Thymiosycia) thomasi,accepted,"Pawson & Caycedo, 1980",1980,1,,Holothuroidea,Holothuriida
+Hyperoodon ampullatus,True,exact,accepted,343899,Hyperoodon ampullatus,accepted,"(Forster, 1770)",1770,1,,Mammalia,Cetartiodactyla
+Hydrophis cyanocinctus,True,exact,accepted,344055,Hydrophis cyanocinctus,accepted,"Daudin, 1803",1803,1,,,Squamata
+Hydrophis elegans,True,exact,accepted,344057,Hydrophis elegans,accepted,"(Gray, 1842)",1842,1,,,Squamata
+Hydrophis ornatus,True,exact,accepted,344069,Hydrophis ornatus,accepted,"(Gray, 1842)",1842,1,,,Squamata
+Hydrophis pacificus,True,exact,accepted,344070,Hydrophis pacificus,accepted,"Boulenger, 1896",1896,1,,,Squamata
+Hydrophis spiralis,True,exact,accepted,344074,Hydrophis spiralis,accepted,"(Shaw, 1802)",1802,1,,,Squamata
+Hydrophis stokesii,True,exact,accepted,1377417,Hydrophis stokesii,accepted,"(Gray, 1846)",1846,1,,,Squamata
+Hydrurga leptonyx,True,exact,accepted,231417,Hydrurga leptonyx,accepted,"(Blainville, 1820)",1820,1,,Mammalia,Carnivora
+Hyperoodon planifrons,True,exact,accepted,343900,Hyperoodon planifrons,accepted,"Flower, 1882",1882,1,,Mammalia,Cetartiodactyla
+Kogia breviceps,True,exact,accepted,137113,Kogia breviceps,accepted,"(de Blainville, 1838)",1838,1,,Mammalia,Cetartiodactyla
+Kogia sima,True,exact,accepted,159025,Kogia sima,accepted,"(Owen, 1866)",1866,1,,Mammalia,Cetartiodactyla
+Lagenodelphis hosei,True,exact,accepted,137099,Lagenodelphis hosei,accepted,"Fraser, 1956",1956,1,,Mammalia,Cetartiodactyla
+Lagenorhynchus acutus,True,exact,junior objective synonym,1571853,Leucopleurus acutus,accepted,"(Gray, 1828)",1828,1,,Mammalia,Cetartiodactyla
+Lagenorhynchus albirostris,True,exact,accepted,137101,Lagenorhynchus albirostris,accepted,"Gray, 1846",1846,1,,Mammalia,Cetartiodactyla
+Lagenorhynchus australis,True,exact,junior objective synonym,1571884,Sagmatias australis,accepted,"(Peale, 1849)",1849,1,,Mammalia,Cetartiodactyla
+Lagenorhynchus cruciger,True,exact,junior subjective synonym,1571884,Sagmatias australis,accepted,"(Peale, 1849)",1849,1,,Mammalia,Cetartiodactyla
+Lagenorhynchus obliquidens,True,exact,junior objective synonym,1571909,Sagmatias obliquidens,accepted,"(Gill, 1865)",1865,1,,Mammalia,Cetartiodactyla
+Lagenorhynchus obscurus,True,exact,accepted,231434,Lagenorhynchus obscurus,accepted,"(Gray, 1828)",1828,1,,Mammalia,Cetartiodactyla
+Leptonychotes weddellii,True,exact,accepted,195932,Leptonychotes weddellii,accepted,"(Lesson, 1826)",1826,1,,Mammalia,Carnivora
+Lissodelphis borealis,True,exact,accepted,254975,Lissodelphis borealis,accepted,"(Peale, 1848)",1848,1,,Mammalia,Cetartiodactyla
+Lissodelphis peronii,True,exact,accepted,231414,Lissodelphis peronii,accepted,"(Lacépède, 1804)",1804,1,,Mammalia,Cetartiodactyla
+Lobodon carcinophaga,True,exact,unaccepted,344008,Lobodon carcinophagus,accepted,"(Hombron & Jacquinot, 1842)",1842,1,,Mammalia,Carnivora
+Lutra lutra,True,exact,accepted,137076,Lutra lutra,accepted,"(Linnaeus, 1758)",1758,1,,Mammalia,Carnivora
+Megaptera novaeangliae,True,exact,accepted,137092,Megaptera novaeangliae,accepted,"(Borowski, 1781)",1781,1,,Mammalia,Cetartiodactyla
+Mesonychoteuthis hamiltoni,True,exact,accepted,325299,Mesonychoteuthis hamiltoni,accepted,"G. C. Robson, 1925",1925,1,,Cephalopoda,Oegopsida
+Mesoplodon bidens,True,exact,accepted,137121,Mesoplodon bidens,accepted,"(Sowerby, 1804)",1804,1,,Mammalia,Cetartiodactyla
+Mesoplodon bowdoini,True,exact,accepted,231430,Mesoplodon bowdoini,accepted,"Andrews, 1908",1908,1,,Mammalia,Cetartiodactyla
+Mesoplodon carlhubbsi,True,exact,accepted,254990,Mesoplodon carlhubbsi,accepted,"Moore, 1963",1963,1,,Mammalia,Cetartiodactyla
+Mesoplodon densirostris,True,exact,accepted,137122,Mesoplodon densirostris,accepted,"(de Blainville, 1817)",1817,1,,Mammalia,Cetartiodactyla
+Mesoplodon europaeus,True,exact,accepted,137123,Mesoplodon europaeus,accepted,"(Gervais, 1855)",1855,1,,Mammalia,Cetartiodactyla
+Mesoplodon ginkgodens,True,exact,accepted,231407,Mesoplodon ginkgodens,accepted,"Nishiwaki & Kamiya, 1958",1958,1,,Mammalia,Cetartiodactyla
+Mesoplodon grayi,True,exact,accepted,137124,Mesoplodon grayi,accepted,"von Haast, 1876",1876,1,,Mammalia,Cetartiodactyla
+Mesoplodon hectori,True,exact,accepted,137125,Mesoplodon hectori,accepted,"(Gray, 1871)",1871,1,,Mammalia,Cetartiodactyla
+Mesoplodon layardii,True,exact,accepted,231429,Mesoplodon layardii,accepted,"(Gray, 1865)",1865,1,,Mammalia,Cetartiodactyla
+Mesoplodon mirus,True,exact,accepted,137126,Mesoplodon mirus,accepted,"True, 1913",1913,1,,Mammalia,Cetartiodactyla
+Mesoplodon peruvianus,True,exact,accepted,231409,Mesoplodon peruvianus,accepted,"Reyes, Mead & Van Waerebeek, 1991",1991,1,,Mammalia,Cetartiodactyla
+Mesoplodon stejnegeri,True,exact,accepted,254991,Mesoplodon stejnegeri,accepted,"True, 1885",1885,1,,Mammalia,Cetartiodactyla
+Millepora platyphylla,True,exact,accepted,210730,Millepora platyphylla,accepted,"Hemprich & Ehrenberg, 1834",1834,1,,Hydrozoa,Anthoathecata
+Mirounga angustirostris,True,exact,accepted,255018,Mirounga angustirostris,accepted,"(Gill, 1866)",1866,1,,Mammalia,Carnivora
+Mirounga leonina,True,exact,accepted,231413,Mirounga leonina,accepted,"(Linnaeus, 1758)",1758,1,,Mammalia,Carnivora
+Monachus monachus,True,exact,accepted,137081,Monachus monachus,accepted,"(Hermann, 1779)",1779,1,,Mammalia,Carnivora
+Monachus schauinslandi,True,exact,superseded combination,1663107,Neomonachus schauinslandi,accepted,"(Matschie, 1905)",1905,1,,Mammalia,Carnivora
+Monachus tropicalis,True,exact,superseded combination,1663105,Neomonachus tropicalis,accepted,"(J.E. Gray, 1850)",1850,1,,Mammalia,Carnivora
+Monodon monoceros,True,exact,accepted,137116,Monodon monoceros,accepted,"Linnaeus, 1758",1758,1,,Mammalia,Cetartiodactyla
+Nemopilema nomurai,True,exact,accepted,290453,Nemopilema nomurai,accepted,"Kishinouye, 1922",1922,1,0.0,Scyphozoa,Rhizostomeae
+Neophoca cinerea,True,exact,accepted,255001,Neophoca cinerea,accepted,"(Péron, 1816)",1816,1,,Mammalia,Carnivora
+Neophocaena phocaenoides,True,exact,accepted,254985,Neophocaena phocaenoides,accepted,"(Cuvier, 1829)",1829,1,,Mammalia,Cetartiodactyla
+Octopus vulgaris,True,exact,accepted,140605,Octopus vulgaris,accepted,"Cuvier, 1797",1797,1,,Cephalopoda,Octopoda
+Odobenus rosmarus,True,exact,accepted,137077,Odobenus rosmarus,accepted,"(Linnaeus, 1758)",1758,1,,Mammalia,Carnivora
+Ommatophoca rossii,True,exact,accepted,231412,Ommatophoca rossii,accepted,"Gray, 1844",1844,1,,Mammalia,Carnivora
+Onykia robusta,True,exact,accepted,410385,Onykia robusta,accepted,"(A. E. Verrill, 1876)",1876,1,,Cephalopoda,Oegopsida
+Orcaella brevirostris,True,exact,accepted,148732,Orcaella brevirostris,accepted,"(Owen in Gray, 1866)",1866,1,,Mammalia,Cetartiodactyla
+Orcaella heinsohni,True,exact,accepted,343990,Orcaella heinsohni,accepted,"Beasley, Robertson & Arnold, 2005",2005,1,,Mammalia,Cetartiodactyla
+Orcinus orca,True,exact,accepted,137102,Orcinus orca,accepted,"(Linnaeus, 1758)",1758,1,,Mammalia,Cetartiodactyla
+Otaria flavescens,True,exact,unaccepted,344630,Otaria byronia,accepted,"(de Blainville, 1820)",1820,1,,Mammalia,Carnivora
+Pagophilus groenlandicus,True,exact,accepted,159019,Pagophilus groenlandicus,accepted,"(Erxleben, 1777)",1777,1,,Mammalia,Carnivora
+Pelecanus conspicillatus,True,exact,accepted,343934,Pelecanus conspicillatus,accepted,"Temminck, 1824",1824,1,,Aves,Pelecaniformes
+Pelecanus crispus,True,exact,accepted,137175,Pelecanus crispus,accepted,"Bruch, 1832",1832,1,,Aves,Pelecaniformes
+Pelecanus erythrorhynchos,True,exact,accepted,159058,Pelecanus erythrorhynchos,accepted,"Gmelin, 1789",1789,1,,Aves,Pelecaniformes
+Pelecanus onocrotalus,True,exact,accepted,137176,Pelecanus onocrotalus,accepted,"Linnaeus, 1758",1758,1,,Aves,Pelecaniformes
+Pelecanus philippensis,True,exact,accepted,343936,Pelecanus philippensis,accepted,"Gmelin, 1789",1789,1,,Aves,Pelecaniformes
+Pelecanus thagus,True,exact,accepted,1298001,Pelecanus thagus,accepted,"Molina, 1782",1782,1,,Aves,Pelecaniformes
+Peponocephala electra,True,exact,accepted,137103,Peponocephala electra,accepted,"(Gray, 1846)",1846,1,,Mammalia,Cetartiodactyla
+Phoca largha,True,exact,accepted,255021,Phoca largha,accepted,"Pallas, 1811",1811,1,,Mammalia,Carnivora
+Phoca vitulina,True,exact,accepted,137084,Phoca vitulina,accepted,"Linnaeus, 1758",1758,1,,Mammalia,Carnivora
+Phocarctos hookeri,True,exact,accepted,231422,Phocarctos hookeri,accepted,"(Gray, 1844)",1844,1,,Mammalia,Carnivora
+Phocoena dioptrica,True,exact,accepted,254971,Phocoena dioptrica,accepted,"Lahille, 1912",1912,1,,Mammalia,Cetartiodactyla
+Phocoena phocoena,True,exact,accepted,137117,Phocoena phocoena,accepted,"(Linnaeus, 1758)",1758,1,,Mammalia,Cetartiodactyla
+Phocoena spinipinnis,True,exact,accepted,343898,Phocoena spinipinnis,accepted,"(Burmeister, 1865)",1865,1,,Mammalia,Cetartiodactyla
+Phocoenoides dalli,True,exact,accepted,254987,Phocoenoides dalli,accepted,"(True, 1885)",1885,1,,Mammalia,Cetartiodactyla
+Physeter macrocephalus,True,exact,accepted,137119,Physeter macrocephalus,accepted,"Linnaeus, 1758",1758,1,,Mammalia,Cetartiodactyla
+Pinnoctopus cordiformis,True,exact,accepted,342381,Pinnoctopus cordiformis,accepted,"(Quoy & Gaimard, 1832)",1832,1,0.0,Cephalopoda,Octopoda
+Pontoporia blainvillei,True,exact,accepted,254964,Pontoporia blainvillei,accepted,"(Gervais & d'Orbigny, 1844)",1844,1,,Mammalia,Cetartiodactyla
+Pseudorca crassidens,True,exact,accepted,137104,Pseudorca crassidens,accepted,"(Owen, 1846)",1846,1,,Mammalia,Cetartiodactyla
+Pusa hispida,True,exact,accepted,159021,Pusa hispida,accepted,"(Schreber, 1775)",1775,1,,Mammalia,Carnivora
+Sotalia fluviatilis,True,exact,accepted,254982,Sotalia fluviatilis,accepted,"(Gervais & Deville in Gervais, 1853)",1853,0,,Mammalia,Cetartiodactyla
+Sousa teuszii,True,exact,accepted,254970,Sousa teuszii,accepted,"(Kükenthal, 1892)",1892,1,,Mammalia,Cetartiodactyla
+Steno bredanensis,True,exact,accepted,137110,Steno bredanensis,accepted,"(G. Cuvier in Lesson, 1828)",1828,1,,Mammalia,Cetartiodactyla
+Stenella attenuata,True,exact,accepted,137105,Stenella attenuata,accepted,"(Gray, 1846)",1846,1,,Mammalia,Cetartiodactyla
+Stenella clymene,True,exact,accepted,137106,Stenella clymene,accepted,"(Gray, 1850)",1850,1,,Mammalia,Cetartiodactyla
+Stenella coeruleoalba,True,exact,accepted,137107,Stenella coeruleoalba,accepted,"(Meyen, 1833)",1833,1,,Mammalia,Cetartiodactyla
+Stenella frontalis,True,exact,accepted,137108,Stenella frontalis,accepted,"(Cuvier, 1829)",1829,1,,Mammalia,Cetartiodactyla
+Stenella longirostris,True,exact,accepted,137109,Stenella longirostris,accepted,"(Gray, 1828)",1828,1,,Mammalia,Cetartiodactyla
+Taningia danae,True,exact,accepted,140609,Taningia danae,accepted,"Joubin, 1931",1931,1,,Cephalopoda,Oegopsida
+Tasmacetus shepherdi,True,exact,accepted,231433,Tasmacetus shepherdi,accepted,"Oliver, 1937",1937,1,,Mammalia,Cetartiodactyla
+Thalassarche chlororhynchos,True,exact,accepted,159069,Thalassarche chlororhynchos,accepted,"(Gmelin, 1789)",1789,1,,Aves,Procellariiformes
+Thysanoteuthis rhombus,True,exact,accepted,141680,Thysanoteuthis rhombus,accepted,"Troschel, 1857",1857,1,,Cephalopoda,Oegopsida
+Trichechus manatus,True,exact,accepted,159509,Trichechus manatus,accepted,"Linnaeus, 1758",1758,1,0.0,Mammalia,Sirenia
+Trichechus senegalensis,True,exact,accepted,255027,Trichechus senegalensis,accepted,"Link, 1795",1795,1,,Mammalia,Sirenia
+Tursiops aduncus,True,exact,accepted,254983,Tursiops aduncus,accepted,"(Ehrenberg, 1832 [1833])",1833,1,,Mammalia,Cetartiodactyla
+Tursiops truncatus,True,exact,accepted,137111,Tursiops truncatus,accepted,"(Montagu, 1821)",1821,1,,Mammalia,Cetartiodactyla
+Ursus maritimus,True,exact,accepted,137085,Ursus maritimus,accepted,"Phipps, 1774",1774,1,,Mammalia,Carnivora
+Xestospongia muta,True,exact,accepted,166894,Xestospongia muta,accepted,"(Schmidt, 1870)",1870,1,0.0,Demospongiae,Haplosclerida
+Zalophus californianus,True,exact,accepted,255003,Zalophus californianus,accepted,"(Lesson, 1828)",1828,1,,Mammalia,Carnivora
+Ziphius cavirostris,True,exact,accepted,137127,Ziphius cavirostris,accepted,"Cuvier, 1823",1823,1,,Mammalia,Cetartiodactyla

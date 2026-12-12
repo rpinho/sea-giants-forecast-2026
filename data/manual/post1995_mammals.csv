@@ -1,0 +1,9 @@
+valid_name,year,include,maxlen_cm,ltype,set_b,taxgrp,kind,source,reason
+Mesoplodon perrini,2002,1,443,TL,True,mammals,new,"HMW via Plazi (390-443 cm); orig. Dalebout, Mead, Baker, Baker & van Helden 2002 Mar Mamm Sci",SMM-valid
+Balaenoptera omurai,2003,1,1150,TL,True,mammals,new,"Wada, Oishi & Yamada 2003 Nature 426:278 (11.5 m measured)",SMM-valid
+Orcaella heinsohni,2005,1,270,TL,True,mammals,new,"Arnold & Heinsohn 1996 via Wikipedia (2.7 m); ADW 2.4 m; orig. Beasley, Robertson & Arnold 2005 Mar Mamm Sci",SMM-valid; both sources > 2 m; coastal
+Sousa sahulensis,2014,1,270,TL,True,mammals,new,"WA government marine waters page (2.7 m); orig. Jefferson & Rosenbaum 2014 Mar Mamm Sci",SMM-valid; coastal
+Berardius minimus,2019,1,690,TL,True,mammals,new,"Yamada, Kitamura & Matsuishi 2019 Sci Rep 9:12723",SMM-valid
+Balaenoptera ricei,2021,1,1265,TL,True,mammals,new,"Rosel, Wilcox, Yamada & Mullin 2021 Mar Mamm Sci (Zenodo treatment, 12.65 m)",SMM-valid
+Mesoplodon eueu,2021,1,530,TL,True,mammals,new,"Carroll et al. 2021 Proc R Soc B 288:20211213",SMM-valid
+Tursiops australis,2011,0,278,TL,True,mammals,new,"Charlton-Robb et al. 2011 PLoS ONE 6:e24047",NOT on SMM list (I1)

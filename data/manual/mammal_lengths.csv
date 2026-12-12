@@ -1,0 +1,12 @@
+valid_name,year,maxlen_cm,source,authority
+Eubalaena japonica,1818,1950,NOAA Fisheries species page (64 ft),"(Lacepede, 1818)"
+Indopacetus pacificus,1926,649,NOAA Fisheries species page (21.3 ft),"(Longman, 1926)"
+Mesoplodon traversii,1874,550,Handbook of the Mammals of the World via Plazi (adult female 5.5 m),"(Gray, 1874)"
+Zalophus japonicus,1866,250,Animal Diversity Web (males ~2.5 m; skull-based estimates to 2.88 m PMC4111930),"(Peters, 1866)"
+Zalophus wollebaeki,1953,250,Animal Diversity Web (2.5 m),"Sivertsen, 1953"
+Sotalia guianensis,1864,210,Encyclopedia of Marine Mammals 2018 via Wikipedia (2.1 m; HMW gives 1.9 m),"(van Beneden, 1864)"
+Sousa chinensis,1765,280,Handbook of the Mammals of the World via Plazi (2.8 m),"(Osbeck, 1765)"
+Sousa plumbea,1829,280,Carwardine 1995 via Wikipedia (2.8 m; weak),"(G. Cuvier, 1829)"
+Mesoplodon hotaula,1963,450,HMW via Plazi (c. 4.0-4.5 m); revalidated Dalebout et al. 2014,"Deraniyagala, 1963"
+Tursiops erebennus,1865,286,Costa et al. 2022 Zool J Linn Soc 196:1608 (2.86 m); revalidated 2022,"(Cope, 1865)"
+Hydrodamalis gigas,1780,790,Animal Diversity Web citing Domning 1978 (7.9 m); extinct 1768 (historical),"(Zimmermann, 1780)"

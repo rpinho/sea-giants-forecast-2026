@@ -1,0 +1,136 @@
+FREEZE — sea_giants_1212
+Frozen 2026-12-12, before any species list, size-by-year table or description curve was built.
+What I had seen at freeze time: the published abstracts/text of Paxton 1998 (abstract only; full text
+paywalled) and Solow & Smith 2005 (full text, PMC1634964); the COLUMN NAMES and the category counts of
+DemersPelag and LTypeMaxM in FishBase/SeaLifeBase v25.04; one WoRMS record (Balaenoptera ricei) used to
+test the API. Nothing else. Any change after this commit goes in DEVIATIONS.md with its reason.
+
+QUESTION
+Q1. How many large (>2 m) open-water marine animals were formally described in 1996-2026, and how does that
+    compare with the published forecasts made on Paxton's 1828-1995 record?
+Q2. Does the description-curve method itself work? (hindcasts, below)
+Q3. New forecast: how many remain undescribed, and how many will be described 2027-2056?
+
+WHAT WAS FORECAST (correcting the scout card)
+- Paxton 1998 (JMBA 78:1389): a hyperbola fitted to the cumulative description record 1830-1995 of
+  "open water marine fauna in excess of 2 m long in the major axis of the body". Published: "a maximum of
+  some 47 species awaiting formal scientific description", current rate about one new species per 5.3 years.
+- Solow & Smith 2005 (Proc R Soc B 272:285), on Paxton's record (n = 117 descriptions 1829-1995; 100 before
+  1828): about 10 undescribed (m-hat 10.2), upper ~0.95 bound 16; theta-hat 52.6, beta-hat 0.013, t0 = 169.
+- The "about 10" in the scout card is Solow & Smith's number on Paxton's data, not Paxton's own (47).
+  Both are scored.
+
+DATA
+- FishBase and SeaLifeBase v25.04 (rfishbase parquet mirror, huggingface.co/datasets/cboettig/fishbase),
+  tables species, families, popchar. SHA-256 in data/SHA256_fishbase.txt.
+- WoRMS REST API (marinespecies.org/rest), queried 2026-12-12: accepted status, authority, isMarine,
+  isExtinct, for every candidate. Raw JSON cached under data/raw/worms/.
+- SMM Committee on Taxonomy list of marine mammal species (current online version, fetched 2026-12-12):
+  decides which marine mammal species are valid.
+- Literature for every species with a description year >= 1996 (original description, size source).
+
+INCLUSION RULES (species set S)
+I1 Animal species, accepted in WoRMS (status "accepted"); for marine mammals, also on the SMM list.
+   Subspecies, ecotypes and unnamed forms are excluded.
+I2 Marine: WoRMS isMarine = 1, and in FishBase/SLB Saltwater = 1. Diadromous species count (they are
+   marine for part of life). Freshwater-only species are excluded.
+I3 Large: reported maximum length > 200 cm (strictly) in FishBase/SLB "Length", whatever its length type
+   (TL, SL, FL, WD = disc width, ML, DL, ...), because every type is a lower bound on the major axis of the
+   body. Excluded types: colony length (COLD) and shell measures (SHL, ShL, ShH, SHH, H), and colonial
+   animals (Siphonophorae, Pyrosomatida). For marine mammals and turtles: SLB Length; if missing, the
+   SMM/literature maximum adult length.
+   Primary uses the male value, or the female value if larger.
+I4 Open water: free-swimming. FishBase DemersPelag in {pelagic, pelagic-neritic, pelagic-oceanic,
+   bathypelagic, benthopelagic, demersal, reef-associated, bathydemersal} (all fish), SLB DemersPelag not
+   in {benthic, sessile, host, epiphytic}. All Cetacea, Pinnipedia, Sirenia (marine), Cheloniidae and
+   Dermochelyidae are in. Polar bear and sea otter are out (not open-water / <2 m).
+I5 Fossil-only species are out (WoRMS isExtinct with no historical record); species that went extinct in
+   historical times (e.g. Steller's sea cow) are in.
+I6 Description year = the year in the WoRMS authority of the accepted name (parentheses ignored). If WoRMS
+   has no year, the FishBase/SLB Author year. Ties keep the year.
+I7 Window counts use the description year only. A species recognised after 1995 under an older name
+   (resurrection, e.g. a name from 1868 revalidated in 2009) keeps its old year: it is NOT a new
+   description in the primary count. Such resurrections are listed and counted in sensitivity S4.
+
+Candidate sets (all declared now):
+  SET_A (primary for the self-contained tests): I1-I7 as above (all free-swimming marine animals >2 m).
+  SET_B: as SET_A but fish restricted to DemersPelag in {pelagic, pelagic-neritic, pelagic-oceanic,
+         bathypelagic, benthopelagic}; invertebrates restricted to SLB "pelagic*"/bathypelagic/
+         benthopelagic; mammals and turtles unchanged.
+Choice of the set used to score the PUBLISHED forecasts (frozen rule, uses pre-1996 data only):
+  the set with the smaller D = |N(<=1828) - 100| + |N(1829-1995) - 117|. Ties: SET_A.
+  The other set is reported as a sensitivity.
+
+VERIFICATION OF POST-1995 SPECIES
+Every species in S with description year 1996-2026 is checked by hand: the original description
+(journal, year), current validity (WoRMS/SMM, plus any published synonymisation), and a cited maximum
+size > 2 m (database value plus the description or a later measurement). A species that fails any check
+is dropped and listed with the reason. The scout's memory list (Mesoplodon perrini 2002, M. hotaula 2014,
+Berardius minimus 2019, M. eueu 2021, Balaenoptera omurai 2003, B. ricei 2021, the 2009 manta split) is
+verified the same way; it does not add species by itself.
+Lag sweep: FishBase/SLB v25.04 can miss species described 2024-2026. Before the main count I search for
+large (>2 m) marine species described 2024-2026 (WoRMS records of genera already in S; SMM list;
+Shark-References new-species lists; literature search). Any found and verified are added and flagged.
+
+MODELS (both fitted to each set, the same way every time)
+Time: t = year - 1828 (species described in year y have t = y - 1828); a fit "through year T" uses all
+descriptions with 1829 <= year <= T and t0 = T + 1 - 1828. Species described <= 1828 are the fixed
+pre-window stock N0 (not modelled, as in Solow & Smith).
+M1 Solow & Smith 2005, exactly as published: non-stationary Poisson discovery, exponential mixing, g(t) =
+   exp(beta t). P(t) = 1 - theta/(theta + (exp(beta t)-1)/beta); p(t) = dP/dt; likelihood
+   prod p(t_j)/P(t0); ML by Nelder-Mead on (log theta, beta) from several starts. m-hat = n(1-P(t0))/P(t0);
+   upper bound m_u from eq. (3.3) with alpha = 0.05.
+   Expected descriptions in (T, T2]: E = (n + m-hat)(P(t2) - P(t0)), t2 = T2 + 1 - 1828.
+   95% predictive interval: parametric bootstrap, B = 2000, seed 20261212: simulate n+round(m-hat)
+   discovery times from the fitted model, keep those <= t0 as a record, refit, then draw the future count
+   as Binomial(round(m-hat_b), (P_b(t2)-P_b(t0))/(1-P_b(t0))). PI = 2.5% and 97.5% quantiles.
+M2 Paxton-style hyperbola: C(t) = N0 + a t/(b + t) fitted by least squares to the annual cumulative
+   count (t = 1..t0-1) (least squares = Gaussian ML, the stated method; Paxton's exact error model is
+   unpublished). Remaining = a - (C(t0-1) - N0). Expected in (T, T2]: a t2'/(b+t2') - a t0'/(b+t0') with
+   t' = last year index. 95% PI: moving-block bootstrap of annual increments (block 10 y, B = 2000, same
+   seed), refit, then a Poisson draw around each replicate's expectation.
+Published forecasts are also scored as published (no refit):
+   P-SS: Solow & Smith parameters theta 52.6, beta 0.013, n 117, m 10.2, t0 169; expected count in the
+         31 years 1996-2026 = (n+m)(P(200)-P(169)); interval = Binomial(10, q) 2.5-97.5%, q =
+         (P(200)-P(169))/(1-P(169)). Plus their total: no more than 16 remain.
+   P-PAX: one per 5.3 years -> 31/5.3 = 5.85 expected in 1996-2026, Poisson 95% interval. Plus the
+         ceiling of 47.
+
+CONTROLS (run first, in this order)
+C0 Synthetic recovery (M1 code check): 500 simulated records from M1 with theta 52.6, beta 0.013,
+   N = 127 species undiscovered at 1828, t0 = 169. PASS if the median m-hat is within 7-14 (truth ~10)
+   and the true number left is <= m_u in at least 80% of runs (the paper warns coverage < 95%).
+   Failure stops the lane until the code is fixed (logged).
+C1 Hindcast 1950 (positive control): fit M1 and M2 through 1950 on each set; predict descriptions
+   1951-1995. PASS for a model if the observed count is inside its 95% PI.
+C2 Hindcast 1995: fit through 1995; predict 1996-2026 (to Dec 2026). PASS as in C1. This is the main
+   test of the method on our own data.
+C3 Fidelity to Paxton's record: for the scoring set, PASS if N(1829-1995) is within 117 +/- 25%
+   (88-146) and M1 through 1995 gives m-hat in [5, 20]. A FAIL is reported and the published-forecast
+   verdicts carry the caveat "rebuilt set differs from Paxton's".
+
+VERDICTS (frozen wording)
+V1 For each of P-SS and P-PAX: N_obs (scoring set, new descriptions 1996-2026, verified) is
+   BELOW / CONSISTENT / ABOVE the 95% interval.
+V2 Totals: if N_obs > 16, "more were described in 30 years than Solow & Smith's upper bound for ALL that
+   remained". If N_obs > 47, the same for Paxton's ceiling. Otherwise "not exceeded".
+V3 Method: C1 and C2 PASS/FAIL for M1 and M2 on SET_A and SET_B.
+V4 New forecast (fit through 2026 on the scoring set): M1 m-hat and m_u, and expected descriptions
+   2027-2056 with 95% PI; M2 likewise. The headline new forecast is M1 if M1 passed both C1 and C2 on the
+   scoring set; otherwise both are shown with the label "the method failed its own hindcast" and no
+   single headline number.
+
+SENSITIVITIES (reported, no verdicts)
+S1 size cut > 150 cm and > 300 cm. S2 SET_B vs SET_A (whichever is not the scoring set).
+S3 SL/FL/ML/DL values multiplied by 1.2 before the 200 cm cut (approx. conversion to the major axis).
+S4 resurrected names counted as recognitions in their revalidation year. S5 taxon groups separately
+   (mammals; elasmobranchs; bony fish; invertebrates). S6 drop the last 3 years (2024-2026) as possibly
+   incomplete.
+
+LIMITS KNOWN NOW
+Paxton's own species list is not public; the set is rebuilt from today's databases and today's taxonomy,
+so lumping, splitting and size revisions since 1998 change the record. Description != discovery.
+"Max length" in FishBase/SLB is a single reported maximum, sometimes old or doubtful; every post-1995
+species is checked by hand, earlier ones are not.
+
+COMPUTE: laptop-scale; nice 15, < 12 GB.

@@ -1,0 +1,5 @@
+.venv/
+data/raw/fb/
+data/raw/slb/
+data/raw/smm/smm_list.*
+__pycache__/
